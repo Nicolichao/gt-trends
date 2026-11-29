@@ -1,25 +1,25 @@
 预热首页 HTTP 200，cookies=['NID']
-HK 关键词: ['八达通', '中 年 好 聲音 4', '屯門', '鄧萃雯']
-explore[八达通] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-multiline[八达通] HTTP 429 限流，等 45s 重试
-OK 八达通: 43 点, 峰值 100
-explore[中 年 好 聲音 4] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 中 年 好 聲音 4: 3 点, 峰值 100
-explore[屯門] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 屯門: 168 点, 峰值 100
-explore[鄧萃雯] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 鄧萃雯: 11 点, 峰值 100
-写出 data/iot/HK-2026-11-28.csv (225 行)
-写出 data/iot/latest-hk.csv (225 行)
-US 关键词: ['gordon ramsay', '開票', 'prisoners', 'ocelot jugular gta 6']
-explore[gordon ramsay] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK gordon ramsay: 169 点, 峰值 100
-explore[開票] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 開票: 17 点, 峰值 100
-explore[prisoners] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK prisoners: 169 点, 峰值 100
-explore[ocelot jugular gta 6] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK ocelot jugular gta 6: 164 点, 峰值 100
-写出 data/iot/US-2026-11-28.csv (519 行)
-写出 data/iot/latest-us.csv (519 行)
-完成，共 744 行
+HK 关键词: ['周志文', '黃偉綸', 'arrest', '食環署']
+explore[周志文] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 周志文: 23 点, 峰值 100
+explore[黃偉綸] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+multiline[黃偉綸] HTTP 429 限流，等 45s 重试
+OK 黃偉綸: 12 点, 峰值 100
+explore[arrest] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK arrest: 18 点, 峰值 100
+explore[食環署] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 食環署: 68 点, 峰值 100
+写出 data/iot/HK-2026-11-29.csv (121 行)
+写出 data/iot/latest-hk.csv (121 行)
+US 关键词: ['elon musk starlink iran', 'qantas boeing 787', 'alexandra daddario', 'powerball lottery']
+explore[elon musk starlink iran] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK elon musk starlink iran: 10 点, 峰值 100
+explore[qantas boeing 787] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK qantas boeing 787: 7 点, 峰值 100
+explore[alexandra daddario] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK alexandra daddario: 168 点, 峰值 100
+explore[powerball lottery] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK powerball lottery: 164 点, 峰值 100
+写出 data/iot/US-2026-11-29.csv (349 行)
+写出 data/iot/latest-us.csv (349 行)
+完成，共 470 行
