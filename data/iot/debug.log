@@ -1,25 +1,31 @@
 预热首页 HTTP 200，cookies=['NID']
-HK 关键词: ['周志文', '黃偉綸', 'arrest', '食環署']
-explore[周志文] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 周志文: 23 点, 峰值 100
-explore[黃偉綸] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-multiline[黃偉綸] HTTP 429 限流，等 45s 重试
-OK 黃偉綸: 12 点, 峰值 100
-explore[arrest] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK arrest: 18 点, 峰值 100
-explore[食環署] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 食環署: 68 点, 峰值 100
-写出 data/iot/HK-2026-11-29.csv (121 行)
-写出 data/iot/latest-hk.csv (121 行)
-US 关键词: ['elon musk starlink iran', 'qantas boeing 787', 'alexandra daddario', 'powerball lottery']
-explore[elon musk starlink iran] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK elon musk starlink iran: 10 点, 峰值 100
-explore[qantas boeing 787] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK qantas boeing 787: 7 点, 峰值 100
-explore[alexandra daddario] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK alexandra daddario: 168 点, 峰值 100
-explore[powerball lottery] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK powerball lottery: 164 点, 峰值 100
-写出 data/iot/US-2026-11-29.csv (349 行)
-写出 data/iot/latest-us.csv (349 行)
-完成，共 470 行
+HK 关键词: ['蔡天鳳', '高橋洋子', '港元', '肝癌']
+explore[蔡天鳳] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+multiline[蔡天鳳] HTTP 429 限流，等 45s 重试
+OK 蔡天鳳: 145 点, 峰值 100
+explore[高橋洋子] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 高橋洋子: 5 点, 峰值 100
+explore[港元] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 港元: 161 点, 峰值 100
+explore[肝癌] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+multiline[肝癌] HTTP 429 限流，等 45s 重试
+multiline[肝癌] HTTP 429 限流，等 45s 重试
+multiline[肝癌] 重试次数用尽
+FAIL 肝癌: 无数据点
+写出 data/iot/HK-2026-11-30.csv (311 行)
+写出 data/iot/latest-hk.csv (311 行)
+US 关键词: ['bank', 'allison saul boulder city', 'housing authority', 'delimitation bill']
+explore[bank] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK bank: 169 点, 峰值 100
+explore[allison saul boulder city] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+multiline[allison saul boulder city] HTTP 429 限流，等 45s 重试
+multiline[allison saul boulder city] HTTP 429 限流，等 45s 重试
+multiline[allison saul boulder city] 重试次数用尽
+FAIL allison saul boulder city: 无数据点
+explore[housing authority] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK housing authority: 168 点, 峰值 100
+explore[delimitation bill] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK delimitation bill: 81 点, 峰值 100
+写出 data/iot/US-2026-11-30.csv (418 行)
+写出 data/iot/latest-us.csv (418 行)
+完成，共 729 行
