@@ -1,419 +1,392 @@
 keyword,geo,timeframe,point_time,formatted_time,value
-bank,US,now 7-d,2026-11-23T09:00:00+00:00,"Nov 23, 2026 at 5:00 PM",45
-bank,US,now 7-d,2026-11-23T10:00:00+00:00,"Nov 23, 2026 at 6:00 PM",61
-bank,US,now 7-d,2026-11-23T11:00:00+00:00,"Nov 23, 2026 at 7:00 PM",62
-bank,US,now 7-d,2026-11-23T12:00:00+00:00,"Nov 23, 2026 at 8:00 PM",71
-bank,US,now 7-d,2026-11-23T13:00:00+00:00,"Nov 23, 2026 at 9:00 PM",82
-bank,US,now 7-d,2026-11-23T14:00:00+00:00,"Nov 23, 2026 at 10:00 PM",85
-bank,US,now 7-d,2026-11-23T15:00:00+00:00,"Nov 23, 2026 at 11:00 PM",89
-bank,US,now 7-d,2026-11-23T16:00:00+00:00,"Nov 24, 2026 at 12:00 AM",90
-bank,US,now 7-d,2026-11-23T17:00:00+00:00,"Nov 24, 2026 at 1:00 AM",89
-bank,US,now 7-d,2026-11-23T18:00:00+00:00,"Nov 24, 2026 at 2:00 AM",82
-bank,US,now 7-d,2026-11-23T19:00:00+00:00,"Nov 24, 2026 at 3:00 AM",79
-bank,US,now 7-d,2026-11-23T20:00:00+00:00,"Nov 24, 2026 at 4:00 AM",83
-bank,US,now 7-d,2026-11-23T21:00:00+00:00,"Nov 24, 2026 at 5:00 AM",82
-bank,US,now 7-d,2026-11-23T22:00:00+00:00,"Nov 24, 2026 at 6:00 AM",69
-bank,US,now 7-d,2026-11-23T23:00:00+00:00,"Nov 24, 2026 at 7:00 AM",59
-bank,US,now 7-d,2026-11-24T00:00:00+00:00,"Nov 24, 2026 at 8:00 AM",53
-bank,US,now 7-d,2026-11-24T01:00:00+00:00,"Nov 24, 2026 at 9:00 AM",48
-bank,US,now 7-d,2026-11-24T02:00:00+00:00,"Nov 24, 2026 at 10:00 AM",44
-bank,US,now 7-d,2026-11-24T03:00:00+00:00,"Nov 24, 2026 at 11:00 AM",43
-bank,US,now 7-d,2026-11-24T04:00:00+00:00,"Nov 24, 2026 at 12:00 PM",44
-bank,US,now 7-d,2026-11-24T05:00:00+00:00,"Nov 24, 2026 at 1:00 PM",43
-bank,US,now 7-d,2026-11-24T06:00:00+00:00,"Nov 24, 2026 at 2:00 PM",43
-bank,US,now 7-d,2026-11-24T07:00:00+00:00,"Nov 24, 2026 at 3:00 PM",45
-bank,US,now 7-d,2026-11-24T08:00:00+00:00,"Nov 24, 2026 at 4:00 PM",51
-bank,US,now 7-d,2026-11-24T09:00:00+00:00,"Nov 24, 2026 at 5:00 PM",50
-bank,US,now 7-d,2026-11-24T10:00:00+00:00,"Nov 24, 2026 at 6:00 PM",61
-bank,US,now 7-d,2026-11-24T11:00:00+00:00,"Nov 24, 2026 at 7:00 PM",67
-bank,US,now 7-d,2026-11-24T12:00:00+00:00,"Nov 24, 2026 at 8:00 PM",73
-bank,US,now 7-d,2026-11-24T13:00:00+00:00,"Nov 24, 2026 at 9:00 PM",82
-bank,US,now 7-d,2026-11-24T14:00:00+00:00,"Nov 24, 2026 at 10:00 PM",89
-bank,US,now 7-d,2026-11-24T15:00:00+00:00,"Nov 24, 2026 at 11:00 PM",90
-bank,US,now 7-d,2026-11-24T16:00:00+00:00,"Nov 25, 2026 at 12:00 AM",86
-bank,US,now 7-d,2026-11-24T17:00:00+00:00,"Nov 25, 2026 at 1:00 AM",85
-bank,US,now 7-d,2026-11-24T18:00:00+00:00,"Nov 25, 2026 at 2:00 AM",81
-bank,US,now 7-d,2026-11-24T19:00:00+00:00,"Nov 25, 2026 at 3:00 AM",79
-bank,US,now 7-d,2026-11-24T20:00:00+00:00,"Nov 25, 2026 at 4:00 AM",79
-bank,US,now 7-d,2026-11-24T21:00:00+00:00,"Nov 25, 2026 at 5:00 AM",78
-bank,US,now 7-d,2026-11-24T22:00:00+00:00,"Nov 25, 2026 at 6:00 AM",68
-bank,US,now 7-d,2026-11-24T23:00:00+00:00,"Nov 25, 2026 at 7:00 AM",55
-bank,US,now 7-d,2026-11-25T00:00:00+00:00,"Nov 25, 2026 at 8:00 AM",51
-bank,US,now 7-d,2026-11-25T01:00:00+00:00,"Nov 25, 2026 at 9:00 AM",44
-bank,US,now 7-d,2026-11-25T02:00:00+00:00,"Nov 25, 2026 at 10:00 AM",43
-bank,US,now 7-d,2026-11-25T03:00:00+00:00,"Nov 25, 2026 at 11:00 AM",41
-bank,US,now 7-d,2026-11-25T04:00:00+00:00,"Nov 25, 2026 at 12:00 PM",42
-bank,US,now 7-d,2026-11-25T05:00:00+00:00,"Nov 25, 2026 at 1:00 PM",43
-bank,US,now 7-d,2026-11-25T06:00:00+00:00,"Nov 25, 2026 at 2:00 PM",47
-bank,US,now 7-d,2026-11-25T07:00:00+00:00,"Nov 25, 2026 at 3:00 PM",45
-bank,US,now 7-d,2026-11-25T08:00:00+00:00,"Nov 25, 2026 at 4:00 PM",48
-bank,US,now 7-d,2026-11-25T09:00:00+00:00,"Nov 25, 2026 at 5:00 PM",59
-bank,US,now 7-d,2026-11-25T10:00:00+00:00,"Nov 25, 2026 at 6:00 PM",66
-bank,US,now 7-d,2026-11-25T11:00:00+00:00,"Nov 25, 2026 at 7:00 PM",77
-bank,US,now 7-d,2026-11-25T12:00:00+00:00,"Nov 25, 2026 at 8:00 PM",82
-bank,US,now 7-d,2026-11-25T13:00:00+00:00,"Nov 25, 2026 at 9:00 PM",98
-bank,US,now 7-d,2026-11-25T14:00:00+00:00,"Nov 25, 2026 at 10:00 PM",96
-bank,US,now 7-d,2026-11-25T15:00:00+00:00,"Nov 25, 2026 at 11:00 PM",95
-bank,US,now 7-d,2026-11-25T16:00:00+00:00,"Nov 26, 2026 at 12:00 AM",90
-bank,US,now 7-d,2026-11-25T17:00:00+00:00,"Nov 26, 2026 at 1:00 AM",90
-bank,US,now 7-d,2026-11-25T18:00:00+00:00,"Nov 26, 2026 at 2:00 AM",84
-bank,US,now 7-d,2026-11-25T19:00:00+00:00,"Nov 26, 2026 at 3:00 AM",81
-bank,US,now 7-d,2026-11-25T20:00:00+00:00,"Nov 26, 2026 at 4:00 AM",78
-bank,US,now 7-d,2026-11-25T21:00:00+00:00,"Nov 26, 2026 at 5:00 AM",75
-bank,US,now 7-d,2026-11-25T22:00:00+00:00,"Nov 26, 2026 at 6:00 AM",59
-bank,US,now 7-d,2026-11-25T23:00:00+00:00,"Nov 26, 2026 at 7:00 AM",51
-bank,US,now 7-d,2026-11-26T00:00:00+00:00,"Nov 26, 2026 at 8:00 AM",42
-bank,US,now 7-d,2026-11-26T01:00:00+00:00,"Nov 26, 2026 at 9:00 AM",37
-bank,US,now 7-d,2026-11-26T02:00:00+00:00,"Nov 26, 2026 at 10:00 AM",36
-bank,US,now 7-d,2026-11-26T03:00:00+00:00,"Nov 26, 2026 at 11:00 AM",33
-bank,US,now 7-d,2026-11-26T04:00:00+00:00,"Nov 26, 2026 at 12:00 PM",35
-bank,US,now 7-d,2026-11-26T05:00:00+00:00,"Nov 26, 2026 at 1:00 PM",37
-bank,US,now 7-d,2026-11-26T06:00:00+00:00,"Nov 26, 2026 at 2:00 PM",37
-bank,US,now 7-d,2026-11-26T07:00:00+00:00,"Nov 26, 2026 at 3:00 PM",39
-bank,US,now 7-d,2026-11-26T08:00:00+00:00,"Nov 26, 2026 at 4:00 PM",41
-bank,US,now 7-d,2026-11-26T09:00:00+00:00,"Nov 26, 2026 at 5:00 PM",40
-bank,US,now 7-d,2026-11-26T10:00:00+00:00,"Nov 26, 2026 at 6:00 PM",47
-bank,US,now 7-d,2026-11-26T11:00:00+00:00,"Nov 26, 2026 at 7:00 PM",50
-bank,US,now 7-d,2026-11-26T12:00:00+00:00,"Nov 26, 2026 at 8:00 PM",51
-bank,US,now 7-d,2026-11-26T13:00:00+00:00,"Nov 26, 2026 at 9:00 PM",48
-bank,US,now 7-d,2026-11-26T14:00:00+00:00,"Nov 26, 2026 at 10:00 PM",45
-bank,US,now 7-d,2026-11-26T15:00:00+00:00,"Nov 26, 2026 at 11:00 PM",44
-bank,US,now 7-d,2026-11-26T16:00:00+00:00,"Nov 27, 2026 at 12:00 AM",41
-bank,US,now 7-d,2026-11-26T17:00:00+00:00,"Nov 27, 2026 at 1:00 AM",39
-bank,US,now 7-d,2026-11-26T18:00:00+00:00,"Nov 27, 2026 at 2:00 AM",36
-bank,US,now 7-d,2026-11-26T19:00:00+00:00,"Nov 27, 2026 at 3:00 AM",33
-bank,US,now 7-d,2026-11-26T20:00:00+00:00,"Nov 27, 2026 at 4:00 AM",32
-bank,US,now 7-d,2026-11-26T21:00:00+00:00,"Nov 27, 2026 at 5:00 AM",30
-bank,US,now 7-d,2026-11-26T22:00:00+00:00,"Nov 27, 2026 at 6:00 AM",32
-bank,US,now 7-d,2026-11-26T23:00:00+00:00,"Nov 27, 2026 at 7:00 AM",30
-bank,US,now 7-d,2026-11-27T00:00:00+00:00,"Nov 27, 2026 at 8:00 AM",31
-bank,US,now 7-d,2026-11-27T01:00:00+00:00,"Nov 27, 2026 at 9:00 AM",29
-bank,US,now 7-d,2026-11-27T02:00:00+00:00,"Nov 27, 2026 at 10:00 AM",32
-bank,US,now 7-d,2026-11-27T03:00:00+00:00,"Nov 27, 2026 at 11:00 AM",32
-bank,US,now 7-d,2026-11-27T04:00:00+00:00,"Nov 27, 2026 at 12:00 PM",33
-bank,US,now 7-d,2026-11-27T05:00:00+00:00,"Nov 27, 2026 at 1:00 PM",37
-bank,US,now 7-d,2026-11-27T06:00:00+00:00,"Nov 27, 2026 at 2:00 PM",40
-bank,US,now 7-d,2026-11-27T07:00:00+00:00,"Nov 27, 2026 at 3:00 PM",44
-bank,US,now 7-d,2026-11-27T08:00:00+00:00,"Nov 27, 2026 at 4:00 PM",46
-bank,US,now 7-d,2026-11-27T09:00:00+00:00,"Nov 27, 2026 at 5:00 PM",53
-bank,US,now 7-d,2026-11-27T10:00:00+00:00,"Nov 27, 2026 at 6:00 PM",58
-bank,US,now 7-d,2026-11-27T11:00:00+00:00,"Nov 27, 2026 at 7:00 PM",68
-bank,US,now 7-d,2026-11-27T12:00:00+00:00,"Nov 27, 2026 at 8:00 PM",79
-bank,US,now 7-d,2026-11-27T13:00:00+00:00,"Nov 27, 2026 at 9:00 PM",92
-bank,US,now 7-d,2026-11-27T14:00:00+00:00,"Nov 27, 2026 at 10:00 PM",100
-bank,US,now 7-d,2026-11-27T15:00:00+00:00,"Nov 27, 2026 at 11:00 PM",98
-bank,US,now 7-d,2026-11-27T16:00:00+00:00,"Nov 28, 2026 at 12:00 AM",92
-bank,US,now 7-d,2026-11-27T17:00:00+00:00,"Nov 28, 2026 at 1:00 AM",83
-bank,US,now 7-d,2026-11-27T18:00:00+00:00,"Nov 28, 2026 at 2:00 AM",81
-bank,US,now 7-d,2026-11-27T19:00:00+00:00,"Nov 28, 2026 at 3:00 AM",76
-bank,US,now 7-d,2026-11-27T20:00:00+00:00,"Nov 28, 2026 at 4:00 AM",74
-bank,US,now 7-d,2026-11-27T21:00:00+00:00,"Nov 28, 2026 at 5:00 AM",65
-bank,US,now 7-d,2026-11-27T22:00:00+00:00,"Nov 28, 2026 at 6:00 AM",57
-bank,US,now 7-d,2026-11-27T23:00:00+00:00,"Nov 28, 2026 at 7:00 AM",50
-bank,US,now 7-d,2026-11-28T00:00:00+00:00,"Nov 28, 2026 at 8:00 AM",46
-bank,US,now 7-d,2026-11-28T01:00:00+00:00,"Nov 28, 2026 at 9:00 AM",41
-bank,US,now 7-d,2026-11-28T02:00:00+00:00,"Nov 28, 2026 at 10:00 AM",37
-bank,US,now 7-d,2026-11-28T03:00:00+00:00,"Nov 28, 2026 at 11:00 AM",37
-bank,US,now 7-d,2026-11-28T04:00:00+00:00,"Nov 28, 2026 at 12:00 PM",39
-bank,US,now 7-d,2026-11-28T05:00:00+00:00,"Nov 28, 2026 at 1:00 PM",42
-bank,US,now 7-d,2026-11-28T06:00:00+00:00,"Nov 28, 2026 at 2:00 PM",45
-bank,US,now 7-d,2026-11-28T07:00:00+00:00,"Nov 28, 2026 at 3:00 PM",48
-bank,US,now 7-d,2026-11-28T08:00:00+00:00,"Nov 28, 2026 at 4:00 PM",54
-bank,US,now 7-d,2026-11-28T09:00:00+00:00,"Nov 28, 2026 at 5:00 PM",50
-bank,US,now 7-d,2026-11-28T10:00:00+00:00,"Nov 28, 2026 at 6:00 PM",62
-bank,US,now 7-d,2026-11-28T11:00:00+00:00,"Nov 28, 2026 at 7:00 PM",70
-bank,US,now 7-d,2026-11-28T12:00:00+00:00,"Nov 28, 2026 at 8:00 PM",80
-bank,US,now 7-d,2026-11-28T13:00:00+00:00,"Nov 28, 2026 at 9:00 PM",84
-bank,US,now 7-d,2026-11-28T14:00:00+00:00,"Nov 28, 2026 at 10:00 PM",90
-bank,US,now 7-d,2026-11-28T15:00:00+00:00,"Nov 28, 2026 at 11:00 PM",88
-bank,US,now 7-d,2026-11-28T16:00:00+00:00,"Nov 29, 2026 at 12:00 AM",80
-bank,US,now 7-d,2026-11-28T17:00:00+00:00,"Nov 29, 2026 at 1:00 AM",67
-bank,US,now 7-d,2026-11-28T18:00:00+00:00,"Nov 29, 2026 at 2:00 AM",65
-bank,US,now 7-d,2026-11-28T19:00:00+00:00,"Nov 29, 2026 at 3:00 AM",60
-bank,US,now 7-d,2026-11-28T20:00:00+00:00,"Nov 29, 2026 at 4:00 AM",55
-bank,US,now 7-d,2026-11-28T21:00:00+00:00,"Nov 29, 2026 at 5:00 AM",51
-bank,US,now 7-d,2026-11-28T22:00:00+00:00,"Nov 29, 2026 at 6:00 AM",45
-bank,US,now 7-d,2026-11-28T23:00:00+00:00,"Nov 29, 2026 at 7:00 AM",44
-bank,US,now 7-d,2026-11-29T00:00:00+00:00,"Nov 29, 2026 at 8:00 AM",41
-bank,US,now 7-d,2026-11-29T01:00:00+00:00,"Nov 29, 2026 at 9:00 AM",41
-bank,US,now 7-d,2026-11-29T02:00:00+00:00,"Nov 29, 2026 at 10:00 AM",38
-bank,US,now 7-d,2026-11-29T03:00:00+00:00,"Nov 29, 2026 at 11:00 AM",36
-bank,US,now 7-d,2026-11-29T04:00:00+00:00,"Nov 29, 2026 at 12:00 PM",33
-bank,US,now 7-d,2026-11-29T05:00:00+00:00,"Nov 29, 2026 at 1:00 PM",40
-bank,US,now 7-d,2026-11-29T06:00:00+00:00,"Nov 29, 2026 at 2:00 PM",39
-bank,US,now 7-d,2026-11-29T07:00:00+00:00,"Nov 29, 2026 at 3:00 PM",40
-bank,US,now 7-d,2026-11-29T08:00:00+00:00,"Nov 29, 2026 at 4:00 PM",45
-bank,US,now 7-d,2026-11-29T09:00:00+00:00,"Nov 29, 2026 at 5:00 PM",48
-bank,US,now 7-d,2026-11-29T10:00:00+00:00,"Nov 29, 2026 at 6:00 PM",48
-bank,US,now 7-d,2026-11-29T11:00:00+00:00,"Nov 29, 2026 at 7:00 PM",48
-bank,US,now 7-d,2026-11-29T12:00:00+00:00,"Nov 29, 2026 at 8:00 PM",52
-bank,US,now 7-d,2026-11-29T13:00:00+00:00,"Nov 29, 2026 at 9:00 PM",55
-bank,US,now 7-d,2026-11-29T14:00:00+00:00,"Nov 29, 2026 at 10:00 PM",56
-bank,US,now 7-d,2026-11-29T15:00:00+00:00,"Nov 29, 2026 at 11:00 PM",55
-bank,US,now 7-d,2026-11-29T16:00:00+00:00,"Nov 30, 2026 at 12:00 AM",54
-bank,US,now 7-d,2026-11-29T17:00:00+00:00,"Nov 30, 2026 at 1:00 AM",50
-bank,US,now 7-d,2026-11-29T18:00:00+00:00,"Nov 30, 2026 at 2:00 AM",46
-bank,US,now 7-d,2026-11-29T19:00:00+00:00,"Nov 30, 2026 at 3:00 AM",47
-bank,US,now 7-d,2026-11-29T20:00:00+00:00,"Nov 30, 2026 at 4:00 AM",47
-bank,US,now 7-d,2026-11-29T21:00:00+00:00,"Nov 30, 2026 at 5:00 AM",44
-bank,US,now 7-d,2026-11-29T22:00:00+00:00,"Nov 30, 2026 at 6:00 AM",43
-bank,US,now 7-d,2026-11-29T23:00:00+00:00,"Nov 30, 2026 at 7:00 AM",41
-bank,US,now 7-d,2026-11-30T00:00:00+00:00,"Nov 30, 2026 at 8:00 AM",42
-bank,US,now 7-d,2026-11-30T01:00:00+00:00,"Nov 30, 2026 at 9:00 AM",42
-bank,US,now 7-d,2026-11-30T02:00:00+00:00,"Nov 30, 2026 at 10:00 AM",39
-bank,US,now 7-d,2026-11-30T03:00:00+00:00,"Nov 30, 2026 at 11:00 AM",39
-bank,US,now 7-d,2026-11-30T04:00:00+00:00,"Nov 30, 2026 at 12:00 PM",38
-bank,US,now 7-d,2026-11-30T05:00:00+00:00,"Nov 30, 2026 at 1:00 PM",42
-bank,US,now 7-d,2026-11-30T06:00:00+00:00,"Nov 30, 2026 at 2:00 PM",39
-bank,US,now 7-d,2026-11-30T07:00:00+00:00,"Nov 30, 2026 at 3:00 PM",41
-bank,US,now 7-d,2026-11-30T08:00:00+00:00,"Nov 30, 2026 at 4:00 PM",50
-bank,US,now 7-d,2026-11-30T09:00:00+00:00,"Nov 30, 2026 at 5:00 PM",51
-housing authority,US,now 7-d,2026-11-23T09:00:00+00:00,"Nov 23, 2026 at 5:00 PM",38
-housing authority,US,now 7-d,2026-11-23T10:00:00+00:00,"Nov 23, 2026 at 6:00 PM",44
-housing authority,US,now 7-d,2026-11-23T11:00:00+00:00,"Nov 23, 2026 at 7:00 PM",41
-housing authority,US,now 7-d,2026-11-23T12:00:00+00:00,"Nov 23, 2026 at 8:00 PM",48
-housing authority,US,now 7-d,2026-11-23T13:00:00+00:00,"Nov 23, 2026 at 9:00 PM",80
-housing authority,US,now 7-d,2026-11-23T14:00:00+00:00,"Nov 23, 2026 at 10:00 PM",97
-housing authority,US,now 7-d,2026-11-23T15:00:00+00:00,"Nov 23, 2026 at 11:00 PM",98
-housing authority,US,now 7-d,2026-11-23T16:00:00+00:00,"Nov 24, 2026 at 12:00 AM",100
-housing authority,US,now 7-d,2026-11-23T17:00:00+00:00,"Nov 24, 2026 at 1:00 AM",85
-housing authority,US,now 7-d,2026-11-23T18:00:00+00:00,"Nov 24, 2026 at 2:00 AM",91
-housing authority,US,now 7-d,2026-11-23T19:00:00+00:00,"Nov 24, 2026 at 3:00 AM",86
-housing authority,US,now 7-d,2026-11-23T20:00:00+00:00,"Nov 24, 2026 at 4:00 AM",79
-housing authority,US,now 7-d,2026-11-23T21:00:00+00:00,"Nov 24, 2026 at 5:00 AM",67
-housing authority,US,now 7-d,2026-11-23T22:00:00+00:00,"Nov 24, 2026 at 6:00 AM",57
-housing authority,US,now 7-d,2026-11-23T23:00:00+00:00,"Nov 24, 2026 at 7:00 AM",43
-housing authority,US,now 7-d,2026-11-24T00:00:00+00:00,"Nov 24, 2026 at 8:00 AM",38
-housing authority,US,now 7-d,2026-11-24T01:00:00+00:00,"Nov 24, 2026 at 9:00 AM",28
-housing authority,US,now 7-d,2026-11-24T02:00:00+00:00,"Nov 24, 2026 at 10:00 AM",30
-housing authority,US,now 7-d,2026-11-24T03:00:00+00:00,"Nov 24, 2026 at 11:00 AM",30
-housing authority,US,now 7-d,2026-11-24T04:00:00+00:00,"Nov 24, 2026 at 12:00 PM",26
-housing authority,US,now 7-d,2026-11-24T05:00:00+00:00,"Nov 24, 2026 at 1:00 PM",32
-housing authority,US,now 7-d,2026-11-24T06:00:00+00:00,"Nov 24, 2026 at 2:00 PM",34
-housing authority,US,now 7-d,2026-11-24T07:00:00+00:00,"Nov 24, 2026 at 3:00 PM",35
-housing authority,US,now 7-d,2026-11-24T08:00:00+00:00,"Nov 24, 2026 at 4:00 PM",38
-housing authority,US,now 7-d,2026-11-24T09:00:00+00:00,"Nov 24, 2026 at 5:00 PM",34
-housing authority,US,now 7-d,2026-11-24T10:00:00+00:00,"Nov 24, 2026 at 6:00 PM",39
-housing authority,US,now 7-d,2026-11-24T11:00:00+00:00,"Nov 24, 2026 at 7:00 PM",34
-housing authority,US,now 7-d,2026-11-24T12:00:00+00:00,"Nov 24, 2026 at 8:00 PM",37
-housing authority,US,now 7-d,2026-11-24T13:00:00+00:00,"Nov 24, 2026 at 9:00 PM",55
-housing authority,US,now 7-d,2026-11-24T14:00:00+00:00,"Nov 24, 2026 at 10:00 PM",73
-housing authority,US,now 7-d,2026-11-24T15:00:00+00:00,"Nov 24, 2026 at 11:00 PM",79
-housing authority,US,now 7-d,2026-11-24T16:00:00+00:00,"Nov 25, 2026 at 12:00 AM",86
-housing authority,US,now 7-d,2026-11-24T17:00:00+00:00,"Nov 25, 2026 at 1:00 AM",77
-housing authority,US,now 7-d,2026-11-24T18:00:00+00:00,"Nov 25, 2026 at 2:00 AM",81
-housing authority,US,now 7-d,2026-11-24T19:00:00+00:00,"Nov 25, 2026 at 3:00 AM",77
-housing authority,US,now 7-d,2026-11-24T20:00:00+00:00,"Nov 25, 2026 at 4:00 AM",73
-housing authority,US,now 7-d,2026-11-24T21:00:00+00:00,"Nov 25, 2026 at 5:00 AM",63
-housing authority,US,now 7-d,2026-11-24T22:00:00+00:00,"Nov 25, 2026 at 6:00 AM",47
-housing authority,US,now 7-d,2026-11-24T23:00:00+00:00,"Nov 25, 2026 at 7:00 AM",38
-housing authority,US,now 7-d,2026-11-25T00:00:00+00:00,"Nov 25, 2026 at 8:00 AM",30
-housing authority,US,now 7-d,2026-11-25T01:00:00+00:00,"Nov 25, 2026 at 9:00 AM",23
-housing authority,US,now 7-d,2026-11-25T02:00:00+00:00,"Nov 25, 2026 at 10:00 AM",27
-housing authority,US,now 7-d,2026-11-25T03:00:00+00:00,"Nov 25, 2026 at 11:00 AM",25
-housing authority,US,now 7-d,2026-11-25T04:00:00+00:00,"Nov 25, 2026 at 12:00 PM",31
-housing authority,US,now 7-d,2026-11-25T05:00:00+00:00,"Nov 25, 2026 at 1:00 PM",26
-housing authority,US,now 7-d,2026-11-25T06:00:00+00:00,"Nov 25, 2026 at 2:00 PM",27
-housing authority,US,now 7-d,2026-11-25T07:00:00+00:00,"Nov 25, 2026 at 3:00 PM",35
-housing authority,US,now 7-d,2026-11-25T08:00:00+00:00,"Nov 25, 2026 at 4:00 PM",37
-housing authority,US,now 7-d,2026-11-25T09:00:00+00:00,"Nov 25, 2026 at 5:00 PM",28
-housing authority,US,now 7-d,2026-11-25T10:00:00+00:00,"Nov 25, 2026 at 6:00 PM",48
-housing authority,US,now 7-d,2026-11-25T11:00:00+00:00,"Nov 25, 2026 at 7:00 PM",35
-housing authority,US,now 7-d,2026-11-25T12:00:00+00:00,"Nov 25, 2026 at 8:00 PM",31
-housing authority,US,now 7-d,2026-11-25T13:00:00+00:00,"Nov 25, 2026 at 9:00 PM",55
-housing authority,US,now 7-d,2026-11-25T14:00:00+00:00,"Nov 25, 2026 at 10:00 PM",66
-housing authority,US,now 7-d,2026-11-25T15:00:00+00:00,"Nov 25, 2026 at 11:00 PM",66
-housing authority,US,now 7-d,2026-11-25T16:00:00+00:00,"Nov 26, 2026 at 12:00 AM",59
-housing authority,US,now 7-d,2026-11-25T17:00:00+00:00,"Nov 26, 2026 at 1:00 AM",60
-housing authority,US,now 7-d,2026-11-25T18:00:00+00:00,"Nov 26, 2026 at 2:00 AM",57
-housing authority,US,now 7-d,2026-11-25T19:00:00+00:00,"Nov 26, 2026 at 3:00 AM",52
-housing authority,US,now 7-d,2026-11-25T20:00:00+00:00,"Nov 26, 2026 at 4:00 AM",47
-housing authority,US,now 7-d,2026-11-25T21:00:00+00:00,"Nov 26, 2026 at 5:00 AM",41
-housing authority,US,now 7-d,2026-11-25T22:00:00+00:00,"Nov 26, 2026 at 6:00 AM",32
-housing authority,US,now 7-d,2026-11-25T23:00:00+00:00,"Nov 26, 2026 at 7:00 AM",23
-housing authority,US,now 7-d,2026-11-26T00:00:00+00:00,"Nov 26, 2026 at 8:00 AM",21
-housing authority,US,now 7-d,2026-11-26T01:00:00+00:00,"Nov 26, 2026 at 9:00 AM",20
-housing authority,US,now 7-d,2026-11-26T02:00:00+00:00,"Nov 26, 2026 at 10:00 AM",19
-housing authority,US,now 7-d,2026-11-26T03:00:00+00:00,"Nov 26, 2026 at 11:00 AM",16
-housing authority,US,now 7-d,2026-11-26T04:00:00+00:00,"Nov 26, 2026 at 12:00 PM",23
-housing authority,US,now 7-d,2026-11-26T05:00:00+00:00,"Nov 26, 2026 at 1:00 PM",19
-housing authority,US,now 7-d,2026-11-26T06:00:00+00:00,"Nov 26, 2026 at 2:00 PM",22
-housing authority,US,now 7-d,2026-11-26T07:00:00+00:00,"Nov 26, 2026 at 3:00 PM",27
-housing authority,US,now 7-d,2026-11-26T08:00:00+00:00,"Nov 26, 2026 at 4:00 PM",28
-housing authority,US,now 7-d,2026-11-26T09:00:00+00:00,"Nov 26, 2026 at 5:00 PM",29
-housing authority,US,now 7-d,2026-11-26T10:00:00+00:00,"Nov 26, 2026 at 6:00 PM",22
-housing authority,US,now 7-d,2026-11-26T11:00:00+00:00,"Nov 26, 2026 at 7:00 PM",28
-housing authority,US,now 7-d,2026-11-26T12:00:00+00:00,"Nov 26, 2026 at 8:00 PM",23
-housing authority,US,now 7-d,2026-11-26T13:00:00+00:00,"Nov 26, 2026 at 9:00 PM",19
-housing authority,US,now 7-d,2026-11-26T14:00:00+00:00,"Nov 26, 2026 at 10:00 PM",17
-housing authority,US,now 7-d,2026-11-26T15:00:00+00:00,"Nov 26, 2026 at 11:00 PM",16
-housing authority,US,now 7-d,2026-11-26T16:00:00+00:00,"Nov 27, 2026 at 12:00 AM",17
-housing authority,US,now 7-d,2026-11-26T17:00:00+00:00,"Nov 27, 2026 at 1:00 AM",15
-housing authority,US,now 7-d,2026-11-26T18:00:00+00:00,"Nov 27, 2026 at 2:00 AM",16
-housing authority,US,now 7-d,2026-11-26T19:00:00+00:00,"Nov 27, 2026 at 3:00 AM",14
-housing authority,US,now 7-d,2026-11-26T20:00:00+00:00,"Nov 27, 2026 at 4:00 AM",15
-housing authority,US,now 7-d,2026-11-26T21:00:00+00:00,"Nov 27, 2026 at 5:00 AM",15
-housing authority,US,now 7-d,2026-11-26T22:00:00+00:00,"Nov 27, 2026 at 6:00 AM",18
-housing authority,US,now 7-d,2026-11-26T23:00:00+00:00,"Nov 27, 2026 at 7:00 AM",15
-housing authority,US,now 7-d,2026-11-27T00:00:00+00:00,"Nov 27, 2026 at 8:00 AM",14
-housing authority,US,now 7-d,2026-11-27T01:00:00+00:00,"Nov 27, 2026 at 9:00 AM",14
-housing authority,US,now 7-d,2026-11-27T02:00:00+00:00,"Nov 27, 2026 at 10:00 AM",16
-housing authority,US,now 7-d,2026-11-27T03:00:00+00:00,"Nov 27, 2026 at 11:00 AM",19
-housing authority,US,now 7-d,2026-11-27T04:00:00+00:00,"Nov 27, 2026 at 12:00 PM",17
-housing authority,US,now 7-d,2026-11-27T05:00:00+00:00,"Nov 27, 2026 at 1:00 PM",19
-housing authority,US,now 7-d,2026-11-27T06:00:00+00:00,"Nov 27, 2026 at 2:00 PM",21
-housing authority,US,now 7-d,2026-11-27T07:00:00+00:00,"Nov 27, 2026 at 3:00 PM",27
-housing authority,US,now 7-d,2026-11-27T08:00:00+00:00,"Nov 27, 2026 at 4:00 PM",35
-housing authority,US,now 7-d,2026-11-27T09:00:00+00:00,"Nov 27, 2026 at 5:00 PM",33
-housing authority,US,now 7-d,2026-11-27T10:00:00+00:00,"Nov 27, 2026 at 6:00 PM",31
-housing authority,US,now 7-d,2026-11-27T11:00:00+00:00,"Nov 27, 2026 at 7:00 PM",32
-housing authority,US,now 7-d,2026-11-27T12:00:00+00:00,"Nov 27, 2026 at 8:00 PM",34
-housing authority,US,now 7-d,2026-11-27T13:00:00+00:00,"Nov 27, 2026 at 9:00 PM",43
-housing authority,US,now 7-d,2026-11-27T14:00:00+00:00,"Nov 27, 2026 at 10:00 PM",41
-housing authority,US,now 7-d,2026-11-27T15:00:00+00:00,"Nov 27, 2026 at 11:00 PM",45
-housing authority,US,now 7-d,2026-11-27T16:00:00+00:00,"Nov 28, 2026 at 12:00 AM",44
-housing authority,US,now 7-d,2026-11-27T17:00:00+00:00,"Nov 28, 2026 at 1:00 AM",37
-housing authority,US,now 7-d,2026-11-27T18:00:00+00:00,"Nov 28, 2026 at 2:00 AM",36
-housing authority,US,now 7-d,2026-11-27T19:00:00+00:00,"Nov 28, 2026 at 3:00 AM",34
-housing authority,US,now 7-d,2026-11-27T20:00:00+00:00,"Nov 28, 2026 at 4:00 AM",33
-housing authority,US,now 7-d,2026-11-27T21:00:00+00:00,"Nov 28, 2026 at 5:00 AM",27
-housing authority,US,now 7-d,2026-11-27T22:00:00+00:00,"Nov 28, 2026 at 6:00 AM",23
-housing authority,US,now 7-d,2026-11-27T23:00:00+00:00,"Nov 28, 2026 at 7:00 AM",21
-housing authority,US,now 7-d,2026-11-28T00:00:00+00:00,"Nov 28, 2026 at 8:00 AM",19
-housing authority,US,now 7-d,2026-11-28T01:00:00+00:00,"Nov 28, 2026 at 9:00 AM",16
-housing authority,US,now 7-d,2026-11-28T02:00:00+00:00,"Nov 28, 2026 at 10:00 AM",19
-housing authority,US,now 7-d,2026-11-28T03:00:00+00:00,"Nov 28, 2026 at 11:00 AM",18
-housing authority,US,now 7-d,2026-11-28T04:00:00+00:00,"Nov 28, 2026 at 12:00 PM",21
-housing authority,US,now 7-d,2026-11-28T05:00:00+00:00,"Nov 28, 2026 at 1:00 PM",20
-housing authority,US,now 7-d,2026-11-28T06:00:00+00:00,"Nov 28, 2026 at 2:00 PM",22
-housing authority,US,now 7-d,2026-11-28T07:00:00+00:00,"Nov 28, 2026 at 3:00 PM",20
-housing authority,US,now 7-d,2026-11-28T08:00:00+00:00,"Nov 28, 2026 at 4:00 PM",29
-housing authority,US,now 7-d,2026-11-28T09:00:00+00:00,"Nov 28, 2026 at 5:00 PM",26
-housing authority,US,now 7-d,2026-11-28T10:00:00+00:00,"Nov 28, 2026 at 6:00 PM",30
-housing authority,US,now 7-d,2026-11-28T11:00:00+00:00,"Nov 28, 2026 at 7:00 PM",29
-housing authority,US,now 7-d,2026-11-28T12:00:00+00:00,"Nov 28, 2026 at 8:00 PM",28
-housing authority,US,now 7-d,2026-11-28T13:00:00+00:00,"Nov 28, 2026 at 9:00 PM",26
-housing authority,US,now 7-d,2026-11-28T14:00:00+00:00,"Nov 28, 2026 at 10:00 PM",25
-housing authority,US,now 7-d,2026-11-28T15:00:00+00:00,"Nov 28, 2026 at 11:00 PM",25
-housing authority,US,now 7-d,2026-11-28T16:00:00+00:00,"Nov 29, 2026 at 12:00 AM",24
-housing authority,US,now 7-d,2026-11-28T17:00:00+00:00,"Nov 29, 2026 at 1:00 AM",20
-housing authority,US,now 7-d,2026-11-28T18:00:00+00:00,"Nov 29, 2026 at 2:00 AM",22
-housing authority,US,now 7-d,2026-11-28T19:00:00+00:00,"Nov 29, 2026 at 3:00 AM",24
-housing authority,US,now 7-d,2026-11-28T20:00:00+00:00,"Nov 29, 2026 at 4:00 AM",22
-housing authority,US,now 7-d,2026-11-28T21:00:00+00:00,"Nov 29, 2026 at 5:00 AM",20
-housing authority,US,now 7-d,2026-11-28T22:00:00+00:00,"Nov 29, 2026 at 6:00 AM",21
-housing authority,US,now 7-d,2026-11-28T23:00:00+00:00,"Nov 29, 2026 at 7:00 AM",19
-housing authority,US,now 7-d,2026-11-29T00:00:00+00:00,"Nov 29, 2026 at 8:00 AM",20
-housing authority,US,now 7-d,2026-11-29T01:00:00+00:00,"Nov 29, 2026 at 9:00 AM",20
-housing authority,US,now 7-d,2026-11-29T02:00:00+00:00,"Nov 29, 2026 at 10:00 AM",18
-housing authority,US,now 7-d,2026-11-29T03:00:00+00:00,"Nov 29, 2026 at 11:00 AM",17
-housing authority,US,now 7-d,2026-11-29T04:00:00+00:00,"Nov 29, 2026 at 12:00 PM",18
-housing authority,US,now 7-d,2026-11-29T05:00:00+00:00,"Nov 29, 2026 at 1:00 PM",23
-housing authority,US,now 7-d,2026-11-29T06:00:00+00:00,"Nov 29, 2026 at 2:00 PM",22
-housing authority,US,now 7-d,2026-11-29T07:00:00+00:00,"Nov 29, 2026 at 3:00 PM",24
-housing authority,US,now 7-d,2026-11-29T08:00:00+00:00,"Nov 29, 2026 at 4:00 PM",30
-housing authority,US,now 7-d,2026-11-29T09:00:00+00:00,"Nov 29, 2026 at 5:00 PM",24
-housing authority,US,now 7-d,2026-11-29T10:00:00+00:00,"Nov 29, 2026 at 6:00 PM",29
-housing authority,US,now 7-d,2026-11-29T11:00:00+00:00,"Nov 29, 2026 at 7:00 PM",27
-housing authority,US,now 7-d,2026-11-29T12:00:00+00:00,"Nov 29, 2026 at 8:00 PM",24
-housing authority,US,now 7-d,2026-11-29T13:00:00+00:00,"Nov 29, 2026 at 9:00 PM",24
-housing authority,US,now 7-d,2026-11-29T14:00:00+00:00,"Nov 29, 2026 at 10:00 PM",25
-housing authority,US,now 7-d,2026-11-29T15:00:00+00:00,"Nov 29, 2026 at 11:00 PM",22
-housing authority,US,now 7-d,2026-11-29T16:00:00+00:00,"Nov 30, 2026 at 12:00 AM",23
-housing authority,US,now 7-d,2026-11-29T17:00:00+00:00,"Nov 30, 2026 at 1:00 AM",22
-housing authority,US,now 7-d,2026-11-29T18:00:00+00:00,"Nov 30, 2026 at 2:00 AM",20
-housing authority,US,now 7-d,2026-11-29T19:00:00+00:00,"Nov 30, 2026 at 3:00 AM",21
-housing authority,US,now 7-d,2026-11-29T20:00:00+00:00,"Nov 30, 2026 at 4:00 AM",20
-housing authority,US,now 7-d,2026-11-29T21:00:00+00:00,"Nov 30, 2026 at 5:00 AM",21
-housing authority,US,now 7-d,2026-11-29T22:00:00+00:00,"Nov 30, 2026 at 6:00 AM",20
-housing authority,US,now 7-d,2026-11-29T23:00:00+00:00,"Nov 30, 2026 at 7:00 AM",16
-housing authority,US,now 7-d,2026-11-30T00:00:00+00:00,"Nov 30, 2026 at 8:00 AM",18
-housing authority,US,now 7-d,2026-11-30T01:00:00+00:00,"Nov 30, 2026 at 9:00 AM",20
-housing authority,US,now 7-d,2026-11-30T02:00:00+00:00,"Nov 30, 2026 at 10:00 AM",21
-housing authority,US,now 7-d,2026-11-30T03:00:00+00:00,"Nov 30, 2026 at 11:00 AM",23
-housing authority,US,now 7-d,2026-11-30T04:00:00+00:00,"Nov 30, 2026 at 12:00 PM",24
-housing authority,US,now 7-d,2026-11-30T05:00:00+00:00,"Nov 30, 2026 at 1:00 PM",23
-housing authority,US,now 7-d,2026-11-30T06:00:00+00:00,"Nov 30, 2026 at 2:00 PM",33
-housing authority,US,now 7-d,2026-11-30T07:00:00+00:00,"Nov 30, 2026 at 3:00 PM",35
-housing authority,US,now 7-d,2026-11-30T08:00:00+00:00,"Nov 30, 2026 at 4:00 PM",92
-delimitation bill,US,now 7-d,2026-11-25T19:00:00+00:00,"Nov 26, 2026 at 3:00 AM",3
-delimitation bill,US,now 7-d,2026-11-26T16:00:00+00:00,"Nov 27, 2026 at 12:00 AM",3
-delimitation bill,US,now 7-d,2026-11-26T17:00:00+00:00,"Nov 27, 2026 at 1:00 AM",4
-delimitation bill,US,now 7-d,2026-11-26T19:00:00+00:00,"Nov 27, 2026 at 3:00 AM",3
-delimitation bill,US,now 7-d,2026-11-26T20:00:00+00:00,"Nov 27, 2026 at 4:00 AM",4
-delimitation bill,US,now 7-d,2026-11-26T21:00:00+00:00,"Nov 27, 2026 at 5:00 AM",3
-delimitation bill,US,now 7-d,2026-11-27T02:00:00+00:00,"Nov 27, 2026 at 10:00 AM",3
-delimitation bill,US,now 7-d,2026-11-27T05:00:00+00:00,"Nov 27, 2026 at 1:00 PM",6
-delimitation bill,US,now 7-d,2026-11-27T06:00:00+00:00,"Nov 27, 2026 at 2:00 PM",8
-delimitation bill,US,now 7-d,2026-11-27T07:00:00+00:00,"Nov 27, 2026 at 3:00 PM",14
-delimitation bill,US,now 7-d,2026-11-27T10:00:00+00:00,"Nov 27, 2026 at 6:00 PM",14
-delimitation bill,US,now 7-d,2026-11-27T12:00:00+00:00,"Nov 27, 2026 at 8:00 PM",9
-delimitation bill,US,now 7-d,2026-11-27T13:00:00+00:00,"Nov 27, 2026 at 9:00 PM",13
-delimitation bill,US,now 7-d,2026-11-27T14:00:00+00:00,"Nov 27, 2026 at 10:00 PM",16
-delimitation bill,US,now 7-d,2026-11-27T15:00:00+00:00,"Nov 27, 2026 at 11:00 PM",12
-delimitation bill,US,now 7-d,2026-11-27T16:00:00+00:00,"Nov 28, 2026 at 12:00 AM",8
-delimitation bill,US,now 7-d,2026-11-27T17:00:00+00:00,"Nov 28, 2026 at 1:00 AM",8
-delimitation bill,US,now 7-d,2026-11-27T18:00:00+00:00,"Nov 28, 2026 at 2:00 AM",9
-delimitation bill,US,now 7-d,2026-11-27T19:00:00+00:00,"Nov 28, 2026 at 3:00 AM",9
-delimitation bill,US,now 7-d,2026-11-27T20:00:00+00:00,"Nov 28, 2026 at 4:00 AM",9
-delimitation bill,US,now 7-d,2026-11-27T21:00:00+00:00,"Nov 28, 2026 at 5:00 AM",11
-delimitation bill,US,now 7-d,2026-11-27T22:00:00+00:00,"Nov 28, 2026 at 6:00 AM",10
-delimitation bill,US,now 7-d,2026-11-27T23:00:00+00:00,"Nov 28, 2026 at 7:00 AM",8
-delimitation bill,US,now 7-d,2026-11-28T00:00:00+00:00,"Nov 28, 2026 at 8:00 AM",8
-delimitation bill,US,now 7-d,2026-11-28T01:00:00+00:00,"Nov 28, 2026 at 9:00 AM",5
-delimitation bill,US,now 7-d,2026-11-28T02:00:00+00:00,"Nov 28, 2026 at 10:00 AM",8
-delimitation bill,US,now 7-d,2026-11-28T03:00:00+00:00,"Nov 28, 2026 at 11:00 AM",11
-delimitation bill,US,now 7-d,2026-11-28T04:00:00+00:00,"Nov 28, 2026 at 12:00 PM",10
-delimitation bill,US,now 7-d,2026-11-28T05:00:00+00:00,"Nov 28, 2026 at 1:00 PM",14
-delimitation bill,US,now 7-d,2026-11-28T06:00:00+00:00,"Nov 28, 2026 at 2:00 PM",24
-delimitation bill,US,now 7-d,2026-11-28T07:00:00+00:00,"Nov 28, 2026 at 3:00 PM",22
-delimitation bill,US,now 7-d,2026-11-28T08:00:00+00:00,"Nov 28, 2026 at 4:00 PM",15
-delimitation bill,US,now 7-d,2026-11-28T09:00:00+00:00,"Nov 28, 2026 at 5:00 PM",25
-delimitation bill,US,now 7-d,2026-11-28T10:00:00+00:00,"Nov 28, 2026 at 6:00 PM",15
-delimitation bill,US,now 7-d,2026-11-28T11:00:00+00:00,"Nov 28, 2026 at 7:00 PM",24
-delimitation bill,US,now 7-d,2026-11-28T12:00:00+00:00,"Nov 28, 2026 at 8:00 PM",27
-delimitation bill,US,now 7-d,2026-11-28T13:00:00+00:00,"Nov 28, 2026 at 9:00 PM",28
-delimitation bill,US,now 7-d,2026-11-28T14:00:00+00:00,"Nov 28, 2026 at 10:00 PM",23
-delimitation bill,US,now 7-d,2026-11-28T15:00:00+00:00,"Nov 28, 2026 at 11:00 PM",22
-delimitation bill,US,now 7-d,2026-11-28T16:00:00+00:00,"Nov 29, 2026 at 12:00 AM",20
-delimitation bill,US,now 7-d,2026-11-28T17:00:00+00:00,"Nov 29, 2026 at 1:00 AM",17
-delimitation bill,US,now 7-d,2026-11-28T18:00:00+00:00,"Nov 29, 2026 at 2:00 AM",19
-delimitation bill,US,now 7-d,2026-11-28T19:00:00+00:00,"Nov 29, 2026 at 3:00 AM",15
-delimitation bill,US,now 7-d,2026-11-28T20:00:00+00:00,"Nov 29, 2026 at 4:00 AM",10
-delimitation bill,US,now 7-d,2026-11-28T21:00:00+00:00,"Nov 29, 2026 at 5:00 AM",16
-delimitation bill,US,now 7-d,2026-11-28T22:00:00+00:00,"Nov 29, 2026 at 6:00 AM",11
-delimitation bill,US,now 7-d,2026-11-28T23:00:00+00:00,"Nov 29, 2026 at 7:00 AM",14
-delimitation bill,US,now 7-d,2026-11-29T00:00:00+00:00,"Nov 29, 2026 at 8:00 AM",11
-delimitation bill,US,now 7-d,2026-11-29T01:00:00+00:00,"Nov 29, 2026 at 9:00 AM",11
-delimitation bill,US,now 7-d,2026-11-29T02:00:00+00:00,"Nov 29, 2026 at 10:00 AM",11
-delimitation bill,US,now 7-d,2026-11-29T03:00:00+00:00,"Nov 29, 2026 at 11:00 AM",15
-delimitation bill,US,now 7-d,2026-11-29T04:00:00+00:00,"Nov 29, 2026 at 12:00 PM",14
-delimitation bill,US,now 7-d,2026-11-29T05:00:00+00:00,"Nov 29, 2026 at 1:00 PM",17
-delimitation bill,US,now 7-d,2026-11-29T06:00:00+00:00,"Nov 29, 2026 at 2:00 PM",23
-delimitation bill,US,now 7-d,2026-11-29T07:00:00+00:00,"Nov 29, 2026 at 3:00 PM",33
-delimitation bill,US,now 7-d,2026-11-29T08:00:00+00:00,"Nov 29, 2026 at 4:00 PM",30
-delimitation bill,US,now 7-d,2026-11-29T09:00:00+00:00,"Nov 29, 2026 at 5:00 PM",38
-delimitation bill,US,now 7-d,2026-11-29T10:00:00+00:00,"Nov 29, 2026 at 6:00 PM",53
-delimitation bill,US,now 7-d,2026-11-29T11:00:00+00:00,"Nov 29, 2026 at 7:00 PM",41
-delimitation bill,US,now 7-d,2026-11-29T12:00:00+00:00,"Nov 29, 2026 at 8:00 PM",49
-delimitation bill,US,now 7-d,2026-11-29T13:00:00+00:00,"Nov 29, 2026 at 9:00 PM",54
-delimitation bill,US,now 7-d,2026-11-29T14:00:00+00:00,"Nov 29, 2026 at 10:00 PM",52
-delimitation bill,US,now 7-d,2026-11-29T15:00:00+00:00,"Nov 29, 2026 at 11:00 PM",42
-delimitation bill,US,now 7-d,2026-11-29T16:00:00+00:00,"Nov 30, 2026 at 12:00 AM",43
-delimitation bill,US,now 7-d,2026-11-29T17:00:00+00:00,"Nov 30, 2026 at 1:00 AM",32
-delimitation bill,US,now 7-d,2026-11-29T18:00:00+00:00,"Nov 30, 2026 at 2:00 AM",36
-delimitation bill,US,now 7-d,2026-11-29T19:00:00+00:00,"Nov 30, 2026 at 3:00 AM",30
-delimitation bill,US,now 7-d,2026-11-29T20:00:00+00:00,"Nov 30, 2026 at 4:00 AM",27
-delimitation bill,US,now 7-d,2026-11-29T21:00:00+00:00,"Nov 30, 2026 at 5:00 AM",21
-delimitation bill,US,now 7-d,2026-11-29T22:00:00+00:00,"Nov 30, 2026 at 6:00 AM",20
-delimitation bill,US,now 7-d,2026-11-29T23:00:00+00:00,"Nov 30, 2026 at 7:00 AM",20
-delimitation bill,US,now 7-d,2026-11-30T00:00:00+00:00,"Nov 30, 2026 at 8:00 AM",20
-delimitation bill,US,now 7-d,2026-11-30T01:00:00+00:00,"Nov 30, 2026 at 9:00 AM",27
-delimitation bill,US,now 7-d,2026-11-30T02:00:00+00:00,"Nov 30, 2026 at 10:00 AM",22
-delimitation bill,US,now 7-d,2026-11-30T03:00:00+00:00,"Nov 30, 2026 at 11:00 AM",38
-delimitation bill,US,now 7-d,2026-11-30T04:00:00+00:00,"Nov 30, 2026 at 12:00 PM",41
-delimitation bill,US,now 7-d,2026-11-30T05:00:00+00:00,"Nov 30, 2026 at 1:00 PM",56
-delimitation bill,US,now 7-d,2026-11-30T06:00:00+00:00,"Nov 30, 2026 at 2:00 PM",83
-delimitation bill,US,now 7-d,2026-11-30T07:00:00+00:00,"Nov 30, 2026 at 3:00 PM",93
-delimitation bill,US,now 7-d,2026-11-30T08:00:00+00:00,"Nov 30, 2026 at 4:00 PM",100
-delimitation bill,US,now 7-d,2026-11-30T09:00:00+00:00,"Nov 30, 2026 at 5:00 PM",89
+chuck schumer,US,now 7-d,2026-11-24T16:00:00+00:00,"Nov 25, 2026 at 12:00 AM",3
+chuck schumer,US,now 7-d,2026-11-24T17:00:00+00:00,"Nov 25, 2026 at 1:00 AM",2
+chuck schumer,US,now 7-d,2026-11-24T18:00:00+00:00,"Nov 25, 2026 at 2:00 AM",2
+chuck schumer,US,now 7-d,2026-11-24T19:00:00+00:00,"Nov 25, 2026 at 3:00 AM",2
+chuck schumer,US,now 7-d,2026-11-24T20:00:00+00:00,"Nov 25, 2026 at 4:00 AM",4
+chuck schumer,US,now 7-d,2026-11-24T21:00:00+00:00,"Nov 25, 2026 at 5:00 AM",4
+chuck schumer,US,now 7-d,2026-11-24T22:00:00+00:00,"Nov 25, 2026 at 6:00 AM",5
+chuck schumer,US,now 7-d,2026-11-24T23:00:00+00:00,"Nov 25, 2026 at 7:00 AM",3
+chuck schumer,US,now 7-d,2026-11-25T00:00:00+00:00,"Nov 25, 2026 at 8:00 AM",3
+chuck schumer,US,now 7-d,2026-11-25T01:00:00+00:00,"Nov 25, 2026 at 9:00 AM",2
+chuck schumer,US,now 7-d,2026-11-25T02:00:00+00:00,"Nov 25, 2026 at 10:00 AM",3
+chuck schumer,US,now 7-d,2026-11-25T03:00:00+00:00,"Nov 25, 2026 at 11:00 AM",3
+chuck schumer,US,now 7-d,2026-11-25T04:00:00+00:00,"Nov 25, 2026 at 12:00 PM",3
+chuck schumer,US,now 7-d,2026-11-25T05:00:00+00:00,"Nov 25, 2026 at 1:00 PM",3
+chuck schumer,US,now 7-d,2026-11-25T06:00:00+00:00,"Nov 25, 2026 at 2:00 PM",3
+chuck schumer,US,now 7-d,2026-11-25T07:00:00+00:00,"Nov 25, 2026 at 3:00 PM",3
+chuck schumer,US,now 7-d,2026-11-25T08:00:00+00:00,"Nov 25, 2026 at 4:00 PM",3
+chuck schumer,US,now 7-d,2026-11-25T09:00:00+00:00,"Nov 25, 2026 at 5:00 PM",3
+chuck schumer,US,now 7-d,2026-11-25T10:00:00+00:00,"Nov 25, 2026 at 6:00 PM",2
+chuck schumer,US,now 7-d,2026-11-25T11:00:00+00:00,"Nov 25, 2026 at 7:00 PM",3
+chuck schumer,US,now 7-d,2026-11-25T12:00:00+00:00,"Nov 25, 2026 at 8:00 PM",3
+chuck schumer,US,now 7-d,2026-11-25T13:00:00+00:00,"Nov 25, 2026 at 9:00 PM",2
+chuck schumer,US,now 7-d,2026-11-25T14:00:00+00:00,"Nov 25, 2026 at 10:00 PM",2
+chuck schumer,US,now 7-d,2026-11-25T15:00:00+00:00,"Nov 25, 2026 at 11:00 PM",2
+chuck schumer,US,now 7-d,2026-11-25T16:00:00+00:00,"Nov 26, 2026 at 12:00 AM",2
+chuck schumer,US,now 7-d,2026-11-25T17:00:00+00:00,"Nov 26, 2026 at 1:00 AM",2
+chuck schumer,US,now 7-d,2026-11-25T18:00:00+00:00,"Nov 26, 2026 at 2:00 AM",1
+chuck schumer,US,now 7-d,2026-11-25T19:00:00+00:00,"Nov 26, 2026 at 3:00 AM",1
+chuck schumer,US,now 7-d,2026-11-25T20:00:00+00:00,"Nov 26, 2026 at 4:00 AM",1
+chuck schumer,US,now 7-d,2026-11-25T21:00:00+00:00,"Nov 26, 2026 at 5:00 AM",1
+chuck schumer,US,now 7-d,2026-11-25T22:00:00+00:00,"Nov 26, 2026 at 6:00 AM",4
+chuck schumer,US,now 7-d,2026-11-25T23:00:00+00:00,"Nov 26, 2026 at 7:00 AM",2
+chuck schumer,US,now 7-d,2026-11-26T00:00:00+00:00,"Nov 26, 2026 at 8:00 AM",1
+chuck schumer,US,now 7-d,2026-11-26T01:00:00+00:00,"Nov 26, 2026 at 9:00 AM",1
+chuck schumer,US,now 7-d,2026-11-26T02:00:00+00:00,"Nov 26, 2026 at 10:00 AM",1
+chuck schumer,US,now 7-d,2026-11-26T03:00:00+00:00,"Nov 26, 2026 at 11:00 AM",2
+chuck schumer,US,now 7-d,2026-11-26T04:00:00+00:00,"Nov 26, 2026 at 12:00 PM",1
+chuck schumer,US,now 7-d,2026-11-26T05:00:00+00:00,"Nov 26, 2026 at 1:00 PM",2
+chuck schumer,US,now 7-d,2026-11-26T06:00:00+00:00,"Nov 26, 2026 at 2:00 PM",1
+chuck schumer,US,now 7-d,2026-11-26T07:00:00+00:00,"Nov 26, 2026 at 3:00 PM",2
+chuck schumer,US,now 7-d,2026-11-26T08:00:00+00:00,"Nov 26, 2026 at 4:00 PM",1
+chuck schumer,US,now 7-d,2026-11-26T09:00:00+00:00,"Nov 26, 2026 at 5:00 PM",1
+chuck schumer,US,now 7-d,2026-11-26T10:00:00+00:00,"Nov 26, 2026 at 6:00 PM",1
+chuck schumer,US,now 7-d,2026-11-26T11:00:00+00:00,"Nov 26, 2026 at 7:00 PM",2
+chuck schumer,US,now 7-d,2026-11-26T12:00:00+00:00,"Nov 26, 2026 at 8:00 PM",1
+chuck schumer,US,now 7-d,2026-11-26T13:00:00+00:00,"Nov 26, 2026 at 9:00 PM",1
+chuck schumer,US,now 7-d,2026-11-26T14:00:00+00:00,"Nov 26, 2026 at 10:00 PM",2
+chuck schumer,US,now 7-d,2026-11-26T15:00:00+00:00,"Nov 26, 2026 at 11:00 PM",1
+chuck schumer,US,now 7-d,2026-11-26T16:00:00+00:00,"Nov 27, 2026 at 12:00 AM",2
+chuck schumer,US,now 7-d,2026-11-26T17:00:00+00:00,"Nov 27, 2026 at 1:00 AM",1
+chuck schumer,US,now 7-d,2026-11-26T18:00:00+00:00,"Nov 27, 2026 at 2:00 AM",1
+chuck schumer,US,now 7-d,2026-11-26T19:00:00+00:00,"Nov 27, 2026 at 3:00 AM",1
+chuck schumer,US,now 7-d,2026-11-26T20:00:00+00:00,"Nov 27, 2026 at 4:00 AM",1
+chuck schumer,US,now 7-d,2026-11-26T21:00:00+00:00,"Nov 27, 2026 at 5:00 AM",1
+chuck schumer,US,now 7-d,2026-11-26T22:00:00+00:00,"Nov 27, 2026 at 6:00 AM",1
+chuck schumer,US,now 7-d,2026-11-26T23:00:00+00:00,"Nov 27, 2026 at 7:00 AM",1
+chuck schumer,US,now 7-d,2026-11-27T00:00:00+00:00,"Nov 27, 2026 at 8:00 AM",1
+chuck schumer,US,now 7-d,2026-11-27T01:00:00+00:00,"Nov 27, 2026 at 9:00 AM",1
+chuck schumer,US,now 7-d,2026-11-27T02:00:00+00:00,"Nov 27, 2026 at 10:00 AM",1
+chuck schumer,US,now 7-d,2026-11-27T03:00:00+00:00,"Nov 27, 2026 at 11:00 AM",1
+chuck schumer,US,now 7-d,2026-11-27T04:00:00+00:00,"Nov 27, 2026 at 12:00 PM",1
+chuck schumer,US,now 7-d,2026-11-27T05:00:00+00:00,"Nov 27, 2026 at 1:00 PM",1
+chuck schumer,US,now 7-d,2026-11-27T06:00:00+00:00,"Nov 27, 2026 at 2:00 PM",1
+chuck schumer,US,now 7-d,2026-11-27T07:00:00+00:00,"Nov 27, 2026 at 3:00 PM",1
+chuck schumer,US,now 7-d,2026-11-27T08:00:00+00:00,"Nov 27, 2026 at 4:00 PM",1
+chuck schumer,US,now 7-d,2026-11-27T09:00:00+00:00,"Nov 27, 2026 at 5:00 PM",1
+chuck schumer,US,now 7-d,2026-11-27T10:00:00+00:00,"Nov 27, 2026 at 6:00 PM",1
+chuck schumer,US,now 7-d,2026-11-27T11:00:00+00:00,"Nov 27, 2026 at 7:00 PM",1
+chuck schumer,US,now 7-d,2026-11-27T12:00:00+00:00,"Nov 27, 2026 at 8:00 PM",1
+chuck schumer,US,now 7-d,2026-11-27T13:00:00+00:00,"Nov 27, 2026 at 9:00 PM",1
+chuck schumer,US,now 7-d,2026-11-27T14:00:00+00:00,"Nov 27, 2026 at 10:00 PM",2
+chuck schumer,US,now 7-d,2026-11-27T15:00:00+00:00,"Nov 27, 2026 at 11:00 PM",1
+chuck schumer,US,now 7-d,2026-11-27T16:00:00+00:00,"Nov 28, 2026 at 12:00 AM",1
+chuck schumer,US,now 7-d,2026-11-27T17:00:00+00:00,"Nov 28, 2026 at 1:00 AM",1
+chuck schumer,US,now 7-d,2026-11-27T18:00:00+00:00,"Nov 28, 2026 at 2:00 AM",1
+chuck schumer,US,now 7-d,2026-11-27T19:00:00+00:00,"Nov 28, 2026 at 3:00 AM",1
+chuck schumer,US,now 7-d,2026-11-27T20:00:00+00:00,"Nov 28, 2026 at 4:00 AM",1
+chuck schumer,US,now 7-d,2026-11-27T21:00:00+00:00,"Nov 28, 2026 at 5:00 AM",1
+chuck schumer,US,now 7-d,2026-11-27T22:00:00+00:00,"Nov 28, 2026 at 6:00 AM",1
+chuck schumer,US,now 7-d,2026-11-27T23:00:00+00:00,"Nov 28, 2026 at 7:00 AM",1
+chuck schumer,US,now 7-d,2026-11-28T00:00:00+00:00,"Nov 28, 2026 at 8:00 AM",1
+chuck schumer,US,now 7-d,2026-11-28T01:00:00+00:00,"Nov 28, 2026 at 9:00 AM",1
+chuck schumer,US,now 7-d,2026-11-28T02:00:00+00:00,"Nov 28, 2026 at 10:00 AM",1
+chuck schumer,US,now 7-d,2026-11-28T03:00:00+00:00,"Nov 28, 2026 at 11:00 AM",1
+chuck schumer,US,now 7-d,2026-11-28T04:00:00+00:00,"Nov 28, 2026 at 12:00 PM",1
+chuck schumer,US,now 7-d,2026-11-28T05:00:00+00:00,"Nov 28, 2026 at 1:00 PM",1
+chuck schumer,US,now 7-d,2026-11-28T06:00:00+00:00,"Nov 28, 2026 at 2:00 PM",1
+chuck schumer,US,now 7-d,2026-11-28T07:00:00+00:00,"Nov 28, 2026 at 3:00 PM",1
+chuck schumer,US,now 7-d,2026-11-28T08:00:00+00:00,"Nov 28, 2026 at 4:00 PM",1
+chuck schumer,US,now 7-d,2026-11-28T09:00:00+00:00,"Nov 28, 2026 at 5:00 PM",1
+chuck schumer,US,now 7-d,2026-11-28T10:00:00+00:00,"Nov 28, 2026 at 6:00 PM",1
+chuck schumer,US,now 7-d,2026-11-28T11:00:00+00:00,"Nov 28, 2026 at 7:00 PM",1
+chuck schumer,US,now 7-d,2026-11-28T12:00:00+00:00,"Nov 28, 2026 at 8:00 PM",1
+chuck schumer,US,now 7-d,2026-11-28T13:00:00+00:00,"Nov 28, 2026 at 9:00 PM",1
+chuck schumer,US,now 7-d,2026-11-28T14:00:00+00:00,"Nov 28, 2026 at 10:00 PM",1
+chuck schumer,US,now 7-d,2026-11-28T15:00:00+00:00,"Nov 28, 2026 at 11:00 PM",1
+chuck schumer,US,now 7-d,2026-11-28T16:00:00+00:00,"Nov 29, 2026 at 12:00 AM",1
+chuck schumer,US,now 7-d,2026-11-28T17:00:00+00:00,"Nov 29, 2026 at 1:00 AM",1
+chuck schumer,US,now 7-d,2026-11-28T18:00:00+00:00,"Nov 29, 2026 at 2:00 AM",1
+chuck schumer,US,now 7-d,2026-11-28T19:00:00+00:00,"Nov 29, 2026 at 3:00 AM",1
+chuck schumer,US,now 7-d,2026-11-28T20:00:00+00:00,"Nov 29, 2026 at 4:00 AM",1
+chuck schumer,US,now 7-d,2026-11-28T21:00:00+00:00,"Nov 29, 2026 at 5:00 AM",1
+chuck schumer,US,now 7-d,2026-11-28T22:00:00+00:00,"Nov 29, 2026 at 6:00 AM",1
+chuck schumer,US,now 7-d,2026-11-28T23:00:00+00:00,"Nov 29, 2026 at 7:00 AM",1
+chuck schumer,US,now 7-d,2026-11-29T00:00:00+00:00,"Nov 29, 2026 at 8:00 AM",1
+chuck schumer,US,now 7-d,2026-11-29T01:00:00+00:00,"Nov 29, 2026 at 9:00 AM",1
+chuck schumer,US,now 7-d,2026-11-29T02:00:00+00:00,"Nov 29, 2026 at 10:00 AM",1
+chuck schumer,US,now 7-d,2026-11-29T03:00:00+00:00,"Nov 29, 2026 at 11:00 AM",1
+chuck schumer,US,now 7-d,2026-11-29T04:00:00+00:00,"Nov 29, 2026 at 12:00 PM",1
+chuck schumer,US,now 7-d,2026-11-29T05:00:00+00:00,"Nov 29, 2026 at 1:00 PM",1
+chuck schumer,US,now 7-d,2026-11-29T06:00:00+00:00,"Nov 29, 2026 at 2:00 PM",1
+chuck schumer,US,now 7-d,2026-11-29T07:00:00+00:00,"Nov 29, 2026 at 3:00 PM",1
+chuck schumer,US,now 7-d,2026-11-29T08:00:00+00:00,"Nov 29, 2026 at 4:00 PM",1
+chuck schumer,US,now 7-d,2026-11-29T09:00:00+00:00,"Nov 29, 2026 at 5:00 PM",1
+chuck schumer,US,now 7-d,2026-11-29T10:00:00+00:00,"Nov 29, 2026 at 6:00 PM",1
+chuck schumer,US,now 7-d,2026-11-29T11:00:00+00:00,"Nov 29, 2026 at 7:00 PM",1
+chuck schumer,US,now 7-d,2026-11-29T12:00:00+00:00,"Nov 29, 2026 at 8:00 PM",2
+chuck schumer,US,now 7-d,2026-11-29T13:00:00+00:00,"Nov 29, 2026 at 9:00 PM",1
+chuck schumer,US,now 7-d,2026-11-29T14:00:00+00:00,"Nov 29, 2026 at 10:00 PM",2
+chuck schumer,US,now 7-d,2026-11-29T15:00:00+00:00,"Nov 29, 2026 at 11:00 PM",2
+chuck schumer,US,now 7-d,2026-11-29T16:00:00+00:00,"Nov 30, 2026 at 12:00 AM",1
+chuck schumer,US,now 7-d,2026-11-29T17:00:00+00:00,"Nov 30, 2026 at 1:00 AM",1
+chuck schumer,US,now 7-d,2026-11-29T18:00:00+00:00,"Nov 30, 2026 at 2:00 AM",1
+chuck schumer,US,now 7-d,2026-11-29T19:00:00+00:00,"Nov 30, 2026 at 3:00 AM",1
+chuck schumer,US,now 7-d,2026-11-29T20:00:00+00:00,"Nov 30, 2026 at 4:00 AM",1
+chuck schumer,US,now 7-d,2026-11-29T21:00:00+00:00,"Nov 30, 2026 at 5:00 AM",1
+chuck schumer,US,now 7-d,2026-11-29T22:00:00+00:00,"Nov 30, 2026 at 6:00 AM",1
+chuck schumer,US,now 7-d,2026-11-29T23:00:00+00:00,"Nov 30, 2026 at 7:00 AM",1
+chuck schumer,US,now 7-d,2026-11-30T00:00:00+00:00,"Nov 30, 2026 at 8:00 AM",1
+chuck schumer,US,now 7-d,2026-11-30T01:00:00+00:00,"Nov 30, 2026 at 9:00 AM",1
+chuck schumer,US,now 7-d,2026-11-30T02:00:00+00:00,"Nov 30, 2026 at 10:00 AM",1
+chuck schumer,US,now 7-d,2026-11-30T03:00:00+00:00,"Nov 30, 2026 at 11:00 AM",1
+chuck schumer,US,now 7-d,2026-11-30T04:00:00+00:00,"Nov 30, 2026 at 12:00 PM",1
+chuck schumer,US,now 7-d,2026-11-30T05:00:00+00:00,"Nov 30, 2026 at 1:00 PM",1
+chuck schumer,US,now 7-d,2026-11-30T06:00:00+00:00,"Nov 30, 2026 at 2:00 PM",1
+chuck schumer,US,now 7-d,2026-11-30T07:00:00+00:00,"Nov 30, 2026 at 3:00 PM",1
+chuck schumer,US,now 7-d,2026-11-30T08:00:00+00:00,"Nov 30, 2026 at 4:00 PM",1
+chuck schumer,US,now 7-d,2026-11-30T09:00:00+00:00,"Nov 30, 2026 at 5:00 PM",1
+chuck schumer,US,now 7-d,2026-11-30T10:00:00+00:00,"Nov 30, 2026 at 6:00 PM",1
+chuck schumer,US,now 7-d,2026-11-30T11:00:00+00:00,"Nov 30, 2026 at 7:00 PM",2
+chuck schumer,US,now 7-d,2026-11-30T12:00:00+00:00,"Nov 30, 2026 at 8:00 PM",1
+chuck schumer,US,now 7-d,2026-11-30T13:00:00+00:00,"Nov 30, 2026 at 9:00 PM",1
+chuck schumer,US,now 7-d,2026-11-30T14:00:00+00:00,"Nov 30, 2026 at 10:00 PM",1
+chuck schumer,US,now 7-d,2026-11-30T15:00:00+00:00,"Nov 30, 2026 at 11:00 PM",2
+chuck schumer,US,now 7-d,2026-11-30T16:00:00+00:00,"Dec 1, 2026 at 12:00 AM",2
+chuck schumer,US,now 7-d,2026-11-30T17:00:00+00:00,"Dec 1, 2026 at 1:00 AM",2
+chuck schumer,US,now 7-d,2026-11-30T18:00:00+00:00,"Dec 1, 2026 at 2:00 AM",2
+chuck schumer,US,now 7-d,2026-11-30T19:00:00+00:00,"Dec 1, 2026 at 3:00 AM",1
+chuck schumer,US,now 7-d,2026-11-30T20:00:00+00:00,"Dec 1, 2026 at 4:00 AM",2
+chuck schumer,US,now 7-d,2026-11-30T21:00:00+00:00,"Dec 1, 2026 at 5:00 AM",2
+chuck schumer,US,now 7-d,2026-11-30T22:00:00+00:00,"Dec 1, 2026 at 6:00 AM",2
+chuck schumer,US,now 7-d,2026-11-30T23:00:00+00:00,"Dec 1, 2026 at 7:00 AM",3
+chuck schumer,US,now 7-d,2026-12-01T00:00:00+00:00,"Dec 1, 2026 at 8:00 AM",3
+chuck schumer,US,now 7-d,2026-12-01T01:00:00+00:00,"Dec 1, 2026 at 9:00 AM",2
+chuck schumer,US,now 7-d,2026-12-01T02:00:00+00:00,"Dec 1, 2026 at 10:00 AM",2
+chuck schumer,US,now 7-d,2026-12-01T03:00:00+00:00,"Dec 1, 2026 at 11:00 AM",2
+chuck schumer,US,now 7-d,2026-12-01T04:00:00+00:00,"Dec 1, 2026 at 12:00 PM",2
+chuck schumer,US,now 7-d,2026-12-01T05:00:00+00:00,"Dec 1, 2026 at 1:00 PM",2
+chuck schumer,US,now 7-d,2026-12-01T06:00:00+00:00,"Dec 1, 2026 at 2:00 PM",3
+chuck schumer,US,now 7-d,2026-12-01T07:00:00+00:00,"Dec 1, 2026 at 3:00 PM",3
+chuck schumer,US,now 7-d,2026-12-01T08:00:00+00:00,"Dec 1, 2026 at 4:00 PM",2
+chuck schumer,US,now 7-d,2026-12-01T09:00:00+00:00,"Dec 1, 2026 at 5:00 PM",3
+chuck schumer,US,now 7-d,2026-12-01T10:00:00+00:00,"Dec 1, 2026 at 6:00 PM",4
+chuck schumer,US,now 7-d,2026-12-01T11:00:00+00:00,"Dec 1, 2026 at 7:00 PM",5
+chuck schumer,US,now 7-d,2026-12-01T12:00:00+00:00,"Dec 1, 2026 at 8:00 PM",6
+chuck schumer,US,now 7-d,2026-12-01T13:00:00+00:00,"Dec 1, 2026 at 9:00 PM",5
+chuck schumer,US,now 7-d,2026-12-01T14:00:00+00:00,"Dec 1, 2026 at 10:00 PM",5
+chuck schumer,US,now 7-d,2026-12-01T15:00:00+00:00,"Dec 1, 2026 at 11:00 PM",12
+chuck schumer,US,now 7-d,2026-12-01T16:00:00+00:00,"Dec 2, 2026 at 12:00 AM",100
+azerbaijan,US,now 7-d,2026-11-24T16:00:00+00:00,"Nov 25, 2026 at 12:00 AM",4
+azerbaijan,US,now 7-d,2026-11-24T17:00:00+00:00,"Nov 25, 2026 at 1:00 AM",5
+azerbaijan,US,now 7-d,2026-11-24T18:00:00+00:00,"Nov 25, 2026 at 2:00 AM",5
+azerbaijan,US,now 7-d,2026-11-24T19:00:00+00:00,"Nov 25, 2026 at 3:00 AM",5
+azerbaijan,US,now 7-d,2026-11-24T20:00:00+00:00,"Nov 25, 2026 at 4:00 AM",5
+azerbaijan,US,now 7-d,2026-11-24T21:00:00+00:00,"Nov 25, 2026 at 5:00 AM",4
+azerbaijan,US,now 7-d,2026-11-24T22:00:00+00:00,"Nov 25, 2026 at 6:00 AM",5
+azerbaijan,US,now 7-d,2026-11-24T23:00:00+00:00,"Nov 25, 2026 at 7:00 AM",9
+azerbaijan,US,now 7-d,2026-11-25T00:00:00+00:00,"Nov 25, 2026 at 8:00 AM",7
+azerbaijan,US,now 7-d,2026-11-25T01:00:00+00:00,"Nov 25, 2026 at 9:00 AM",12
+azerbaijan,US,now 7-d,2026-11-25T02:00:00+00:00,"Nov 25, 2026 at 10:00 AM",10
+azerbaijan,US,now 7-d,2026-11-25T03:00:00+00:00,"Nov 25, 2026 at 11:00 AM",5
+azerbaijan,US,now 7-d,2026-11-25T04:00:00+00:00,"Nov 25, 2026 at 12:00 PM",11
+azerbaijan,US,now 7-d,2026-11-25T05:00:00+00:00,"Nov 25, 2026 at 1:00 PM",22
+azerbaijan,US,now 7-d,2026-11-25T06:00:00+00:00,"Nov 25, 2026 at 2:00 PM",5
+azerbaijan,US,now 7-d,2026-11-25T07:00:00+00:00,"Nov 25, 2026 at 3:00 PM",5
+azerbaijan,US,now 7-d,2026-11-25T08:00:00+00:00,"Nov 25, 2026 at 4:00 PM",5
+azerbaijan,US,now 7-d,2026-11-25T09:00:00+00:00,"Nov 25, 2026 at 5:00 PM",3
+azerbaijan,US,now 7-d,2026-11-25T10:00:00+00:00,"Nov 25, 2026 at 6:00 PM",8
+azerbaijan,US,now 7-d,2026-11-25T11:00:00+00:00,"Nov 25, 2026 at 7:00 PM",12
+azerbaijan,US,now 7-d,2026-11-25T12:00:00+00:00,"Nov 25, 2026 at 8:00 PM",3
+azerbaijan,US,now 7-d,2026-11-25T13:00:00+00:00,"Nov 25, 2026 at 9:00 PM",3
+azerbaijan,US,now 7-d,2026-11-25T14:00:00+00:00,"Nov 25, 2026 at 10:00 PM",3
+azerbaijan,US,now 7-d,2026-11-25T15:00:00+00:00,"Nov 25, 2026 at 11:00 PM",3
+azerbaijan,US,now 7-d,2026-11-25T16:00:00+00:00,"Nov 26, 2026 at 12:00 AM",4
+azerbaijan,US,now 7-d,2026-11-25T17:00:00+00:00,"Nov 26, 2026 at 1:00 AM",14
+azerbaijan,US,now 7-d,2026-11-25T18:00:00+00:00,"Nov 26, 2026 at 2:00 AM",24
+azerbaijan,US,now 7-d,2026-11-25T19:00:00+00:00,"Nov 26, 2026 at 3:00 AM",14
+azerbaijan,US,now 7-d,2026-11-25T20:00:00+00:00,"Nov 26, 2026 at 4:00 AM",4
+azerbaijan,US,now 7-d,2026-11-25T21:00:00+00:00,"Nov 26, 2026 at 5:00 AM",3
+azerbaijan,US,now 7-d,2026-11-25T22:00:00+00:00,"Nov 26, 2026 at 6:00 AM",4
+azerbaijan,US,now 7-d,2026-11-25T23:00:00+00:00,"Nov 26, 2026 at 7:00 AM",4
+azerbaijan,US,now 7-d,2026-11-26T00:00:00+00:00,"Nov 26, 2026 at 8:00 AM",3
+azerbaijan,US,now 7-d,2026-11-26T01:00:00+00:00,"Nov 26, 2026 at 9:00 AM",4
+azerbaijan,US,now 7-d,2026-11-26T02:00:00+00:00,"Nov 26, 2026 at 10:00 AM",4
+azerbaijan,US,now 7-d,2026-11-26T03:00:00+00:00,"Nov 26, 2026 at 11:00 AM",4
+azerbaijan,US,now 7-d,2026-11-26T04:00:00+00:00,"Nov 26, 2026 at 12:00 PM",4
+azerbaijan,US,now 7-d,2026-11-26T05:00:00+00:00,"Nov 26, 2026 at 1:00 PM",4
+azerbaijan,US,now 7-d,2026-11-26T06:00:00+00:00,"Nov 26, 2026 at 2:00 PM",4
+azerbaijan,US,now 7-d,2026-11-26T07:00:00+00:00,"Nov 26, 2026 at 3:00 PM",4
+azerbaijan,US,now 7-d,2026-11-26T08:00:00+00:00,"Nov 26, 2026 at 4:00 PM",5
+azerbaijan,US,now 7-d,2026-11-26T09:00:00+00:00,"Nov 26, 2026 at 5:00 PM",3
+azerbaijan,US,now 7-d,2026-11-26T10:00:00+00:00,"Nov 26, 2026 at 6:00 PM",4
+azerbaijan,US,now 7-d,2026-11-26T11:00:00+00:00,"Nov 26, 2026 at 7:00 PM",3
+azerbaijan,US,now 7-d,2026-11-26T12:00:00+00:00,"Nov 26, 2026 at 8:00 PM",2
+azerbaijan,US,now 7-d,2026-11-26T13:00:00+00:00,"Nov 26, 2026 at 9:00 PM",3
+azerbaijan,US,now 7-d,2026-11-26T14:00:00+00:00,"Nov 26, 2026 at 10:00 PM",2
+azerbaijan,US,now 7-d,2026-11-26T15:00:00+00:00,"Nov 26, 2026 at 11:00 PM",3
+azerbaijan,US,now 7-d,2026-11-26T16:00:00+00:00,"Nov 27, 2026 at 12:00 AM",3
+azerbaijan,US,now 7-d,2026-11-26T17:00:00+00:00,"Nov 27, 2026 at 1:00 AM",3
+azerbaijan,US,now 7-d,2026-11-26T18:00:00+00:00,"Nov 27, 2026 at 2:00 AM",3
+azerbaijan,US,now 7-d,2026-11-26T19:00:00+00:00,"Nov 27, 2026 at 3:00 AM",3
+azerbaijan,US,now 7-d,2026-11-26T20:00:00+00:00,"Nov 27, 2026 at 4:00 AM",2
+azerbaijan,US,now 7-d,2026-11-26T21:00:00+00:00,"Nov 27, 2026 at 5:00 AM",3
+azerbaijan,US,now 7-d,2026-11-26T22:00:00+00:00,"Nov 27, 2026 at 6:00 AM",3
+azerbaijan,US,now 7-d,2026-11-26T23:00:00+00:00,"Nov 27, 2026 at 7:00 AM",3
+azerbaijan,US,now 7-d,2026-11-27T00:00:00+00:00,"Nov 27, 2026 at 8:00 AM",3
+azerbaijan,US,now 7-d,2026-11-27T01:00:00+00:00,"Nov 27, 2026 at 9:00 AM",3
+azerbaijan,US,now 7-d,2026-11-27T02:00:00+00:00,"Nov 27, 2026 at 10:00 AM",3
+azerbaijan,US,now 7-d,2026-11-27T03:00:00+00:00,"Nov 27, 2026 at 11:00 AM",3
+azerbaijan,US,now 7-d,2026-11-27T04:00:00+00:00,"Nov 27, 2026 at 12:00 PM",4
+azerbaijan,US,now 7-d,2026-11-27T05:00:00+00:00,"Nov 27, 2026 at 1:00 PM",4
+azerbaijan,US,now 7-d,2026-11-27T06:00:00+00:00,"Nov 27, 2026 at 2:00 PM",3
+azerbaijan,US,now 7-d,2026-11-27T07:00:00+00:00,"Nov 27, 2026 at 3:00 PM",5
+azerbaijan,US,now 7-d,2026-11-27T08:00:00+00:00,"Nov 27, 2026 at 4:00 PM",4
+azerbaijan,US,now 7-d,2026-11-27T09:00:00+00:00,"Nov 27, 2026 at 5:00 PM",5
+azerbaijan,US,now 7-d,2026-11-27T10:00:00+00:00,"Nov 27, 2026 at 6:00 PM",4
+azerbaijan,US,now 7-d,2026-11-27T11:00:00+00:00,"Nov 27, 2026 at 7:00 PM",3
+azerbaijan,US,now 7-d,2026-11-27T12:00:00+00:00,"Nov 27, 2026 at 8:00 PM",3
+azerbaijan,US,now 7-d,2026-11-27T13:00:00+00:00,"Nov 27, 2026 at 9:00 PM",2
+azerbaijan,US,now 7-d,2026-11-27T14:00:00+00:00,"Nov 27, 2026 at 10:00 PM",2
+azerbaijan,US,now 7-d,2026-11-27T15:00:00+00:00,"Nov 27, 2026 at 11:00 PM",2
+azerbaijan,US,now 7-d,2026-11-27T16:00:00+00:00,"Nov 28, 2026 at 12:00 AM",2
+azerbaijan,US,now 7-d,2026-11-27T17:00:00+00:00,"Nov 28, 2026 at 1:00 AM",3
+azerbaijan,US,now 7-d,2026-11-27T18:00:00+00:00,"Nov 28, 2026 at 2:00 AM",2
+azerbaijan,US,now 7-d,2026-11-27T19:00:00+00:00,"Nov 28, 2026 at 3:00 AM",2
+azerbaijan,US,now 7-d,2026-11-27T20:00:00+00:00,"Nov 28, 2026 at 4:00 AM",2
+azerbaijan,US,now 7-d,2026-11-27T21:00:00+00:00,"Nov 28, 2026 at 5:00 AM",2
+azerbaijan,US,now 7-d,2026-11-27T22:00:00+00:00,"Nov 28, 2026 at 6:00 AM",2
+azerbaijan,US,now 7-d,2026-11-27T23:00:00+00:00,"Nov 28, 2026 at 7:00 AM",2
+azerbaijan,US,now 7-d,2026-11-28T00:00:00+00:00,"Nov 28, 2026 at 8:00 AM",4
+azerbaijan,US,now 7-d,2026-11-28T01:00:00+00:00,"Nov 28, 2026 at 9:00 AM",3
+azerbaijan,US,now 7-d,2026-11-28T02:00:00+00:00,"Nov 28, 2026 at 10:00 AM",3
+azerbaijan,US,now 7-d,2026-11-28T03:00:00+00:00,"Nov 28, 2026 at 11:00 AM",3
+azerbaijan,US,now 7-d,2026-11-28T04:00:00+00:00,"Nov 28, 2026 at 12:00 PM",3
+azerbaijan,US,now 7-d,2026-11-28T05:00:00+00:00,"Nov 28, 2026 at 1:00 PM",3
+azerbaijan,US,now 7-d,2026-11-28T06:00:00+00:00,"Nov 28, 2026 at 2:00 PM",3
+azerbaijan,US,now 7-d,2026-11-28T07:00:00+00:00,"Nov 28, 2026 at 3:00 PM",3
+azerbaijan,US,now 7-d,2026-11-28T08:00:00+00:00,"Nov 28, 2026 at 4:00 PM",5
+azerbaijan,US,now 7-d,2026-11-28T09:00:00+00:00,"Nov 28, 2026 at 5:00 PM",5
+azerbaijan,US,now 7-d,2026-11-28T10:00:00+00:00,"Nov 28, 2026 at 6:00 PM",3
+azerbaijan,US,now 7-d,2026-11-28T11:00:00+00:00,"Nov 28, 2026 at 7:00 PM",2
+azerbaijan,US,now 7-d,2026-11-28T12:00:00+00:00,"Nov 28, 2026 at 8:00 PM",2
+azerbaijan,US,now 7-d,2026-11-28T13:00:00+00:00,"Nov 28, 2026 at 9:00 PM",2
+azerbaijan,US,now 7-d,2026-11-28T14:00:00+00:00,"Nov 28, 2026 at 10:00 PM",2
+azerbaijan,US,now 7-d,2026-11-28T15:00:00+00:00,"Nov 28, 2026 at 11:00 PM",2
+azerbaijan,US,now 7-d,2026-11-28T16:00:00+00:00,"Nov 29, 2026 at 12:00 AM",2
+azerbaijan,US,now 7-d,2026-11-28T17:00:00+00:00,"Nov 29, 2026 at 1:00 AM",3
+azerbaijan,US,now 7-d,2026-11-28T18:00:00+00:00,"Nov 29, 2026 at 2:00 AM",2
+azerbaijan,US,now 7-d,2026-11-28T19:00:00+00:00,"Nov 29, 2026 at 3:00 AM",2
+azerbaijan,US,now 7-d,2026-11-28T20:00:00+00:00,"Nov 29, 2026 at 4:00 AM",2
+azerbaijan,US,now 7-d,2026-11-28T21:00:00+00:00,"Nov 29, 2026 at 5:00 AM",2
+azerbaijan,US,now 7-d,2026-11-28T22:00:00+00:00,"Nov 29, 2026 at 6:00 AM",2
+azerbaijan,US,now 7-d,2026-11-28T23:00:00+00:00,"Nov 29, 2026 at 7:00 AM",2
+azerbaijan,US,now 7-d,2026-11-29T00:00:00+00:00,"Nov 29, 2026 at 8:00 AM",3
+azerbaijan,US,now 7-d,2026-11-29T01:00:00+00:00,"Nov 29, 2026 at 9:00 AM",2
+azerbaijan,US,now 7-d,2026-11-29T02:00:00+00:00,"Nov 29, 2026 at 10:00 AM",3
+azerbaijan,US,now 7-d,2026-11-29T03:00:00+00:00,"Nov 29, 2026 at 11:00 AM",3
+azerbaijan,US,now 7-d,2026-11-29T04:00:00+00:00,"Nov 29, 2026 at 12:00 PM",3
+azerbaijan,US,now 7-d,2026-11-29T05:00:00+00:00,"Nov 29, 2026 at 1:00 PM",3
+azerbaijan,US,now 7-d,2026-11-29T06:00:00+00:00,"Nov 29, 2026 at 2:00 PM",4
+azerbaijan,US,now 7-d,2026-11-29T07:00:00+00:00,"Nov 29, 2026 at 3:00 PM",3
+azerbaijan,US,now 7-d,2026-11-29T08:00:00+00:00,"Nov 29, 2026 at 4:00 PM",4
+azerbaijan,US,now 7-d,2026-11-29T09:00:00+00:00,"Nov 29, 2026 at 5:00 PM",5
+azerbaijan,US,now 7-d,2026-11-29T10:00:00+00:00,"Nov 29, 2026 at 6:00 PM",4
+azerbaijan,US,now 7-d,2026-11-29T11:00:00+00:00,"Nov 29, 2026 at 7:00 PM",3
+azerbaijan,US,now 7-d,2026-11-29T12:00:00+00:00,"Nov 29, 2026 at 8:00 PM",2
+azerbaijan,US,now 7-d,2026-11-29T13:00:00+00:00,"Nov 29, 2026 at 9:00 PM",2
+azerbaijan,US,now 7-d,2026-11-29T14:00:00+00:00,"Nov 29, 2026 at 10:00 PM",2
+azerbaijan,US,now 7-d,2026-11-29T15:00:00+00:00,"Nov 29, 2026 at 11:00 PM",3
+azerbaijan,US,now 7-d,2026-11-29T16:00:00+00:00,"Nov 30, 2026 at 12:00 AM",2
+azerbaijan,US,now 7-d,2026-11-29T17:00:00+00:00,"Nov 30, 2026 at 1:00 AM",3
+azerbaijan,US,now 7-d,2026-11-29T18:00:00+00:00,"Nov 30, 2026 at 2:00 AM",3
+azerbaijan,US,now 7-d,2026-11-29T19:00:00+00:00,"Nov 30, 2026 at 3:00 AM",3
+azerbaijan,US,now 7-d,2026-11-29T20:00:00+00:00,"Nov 30, 2026 at 4:00 AM",3
+azerbaijan,US,now 7-d,2026-11-29T21:00:00+00:00,"Nov 30, 2026 at 5:00 AM",2
+azerbaijan,US,now 7-d,2026-11-29T22:00:00+00:00,"Nov 30, 2026 at 6:00 AM",2
+azerbaijan,US,now 7-d,2026-11-29T23:00:00+00:00,"Nov 30, 2026 at 7:00 AM",3
+azerbaijan,US,now 7-d,2026-11-30T00:00:00+00:00,"Nov 30, 2026 at 8:00 AM",3
+azerbaijan,US,now 7-d,2026-11-30T01:00:00+00:00,"Nov 30, 2026 at 9:00 AM",3
+azerbaijan,US,now 7-d,2026-11-30T02:00:00+00:00,"Nov 30, 2026 at 10:00 AM",3
+azerbaijan,US,now 7-d,2026-11-30T03:00:00+00:00,"Nov 30, 2026 at 11:00 AM",3
+azerbaijan,US,now 7-d,2026-11-30T04:00:00+00:00,"Nov 30, 2026 at 12:00 PM",3
+azerbaijan,US,now 7-d,2026-11-30T05:00:00+00:00,"Nov 30, 2026 at 1:00 PM",4
+azerbaijan,US,now 7-d,2026-11-30T06:00:00+00:00,"Nov 30, 2026 at 2:00 PM",4
+azerbaijan,US,now 7-d,2026-11-30T07:00:00+00:00,"Nov 30, 2026 at 3:00 PM",4
+azerbaijan,US,now 7-d,2026-11-30T08:00:00+00:00,"Nov 30, 2026 at 4:00 PM",5
+azerbaijan,US,now 7-d,2026-11-30T09:00:00+00:00,"Nov 30, 2026 at 5:00 PM",4
+azerbaijan,US,now 7-d,2026-11-30T10:00:00+00:00,"Nov 30, 2026 at 6:00 PM",4
+azerbaijan,US,now 7-d,2026-11-30T11:00:00+00:00,"Nov 30, 2026 at 7:00 PM",3
+azerbaijan,US,now 7-d,2026-11-30T12:00:00+00:00,"Nov 30, 2026 at 8:00 PM",3
+azerbaijan,US,now 7-d,2026-11-30T13:00:00+00:00,"Nov 30, 2026 at 9:00 PM",2
+azerbaijan,US,now 7-d,2026-11-30T14:00:00+00:00,"Nov 30, 2026 at 10:00 PM",3
+azerbaijan,US,now 7-d,2026-11-30T15:00:00+00:00,"Nov 30, 2026 at 11:00 PM",3
+azerbaijan,US,now 7-d,2026-11-30T16:00:00+00:00,"Dec 1, 2026 at 12:00 AM",3
+azerbaijan,US,now 7-d,2026-11-30T17:00:00+00:00,"Dec 1, 2026 at 1:00 AM",3
+azerbaijan,US,now 7-d,2026-11-30T18:00:00+00:00,"Dec 1, 2026 at 2:00 AM",2
+azerbaijan,US,now 7-d,2026-11-30T19:00:00+00:00,"Dec 1, 2026 at 3:00 AM",2
+azerbaijan,US,now 7-d,2026-11-30T20:00:00+00:00,"Dec 1, 2026 at 4:00 AM",3
+azerbaijan,US,now 7-d,2026-11-30T21:00:00+00:00,"Dec 1, 2026 at 5:00 AM",2
+azerbaijan,US,now 7-d,2026-11-30T22:00:00+00:00,"Dec 1, 2026 at 6:00 AM",3
+azerbaijan,US,now 7-d,2026-11-30T23:00:00+00:00,"Dec 1, 2026 at 7:00 AM",2
+azerbaijan,US,now 7-d,2026-12-01T00:00:00+00:00,"Dec 1, 2026 at 8:00 AM",3
+azerbaijan,US,now 7-d,2026-12-01T01:00:00+00:00,"Dec 1, 2026 at 9:00 AM",3
+azerbaijan,US,now 7-d,2026-12-01T02:00:00+00:00,"Dec 1, 2026 at 10:00 AM",3
+azerbaijan,US,now 7-d,2026-12-01T03:00:00+00:00,"Dec 1, 2026 at 11:00 AM",3
+azerbaijan,US,now 7-d,2026-12-01T04:00:00+00:00,"Dec 1, 2026 at 12:00 PM",3
+azerbaijan,US,now 7-d,2026-12-01T05:00:00+00:00,"Dec 1, 2026 at 1:00 PM",3
+azerbaijan,US,now 7-d,2026-12-01T06:00:00+00:00,"Dec 1, 2026 at 2:00 PM",4
+azerbaijan,US,now 7-d,2026-12-01T07:00:00+00:00,"Dec 1, 2026 at 3:00 PM",4
+azerbaijan,US,now 7-d,2026-12-01T08:00:00+00:00,"Dec 1, 2026 at 4:00 PM",5
+azerbaijan,US,now 7-d,2026-12-01T09:00:00+00:00,"Dec 1, 2026 at 5:00 PM",4
+azerbaijan,US,now 7-d,2026-12-01T10:00:00+00:00,"Dec 1, 2026 at 6:00 PM",5
+azerbaijan,US,now 7-d,2026-12-01T11:00:00+00:00,"Dec 1, 2026 at 7:00 PM",4
+azerbaijan,US,now 7-d,2026-12-01T12:00:00+00:00,"Dec 1, 2026 at 8:00 PM",4
+azerbaijan,US,now 7-d,2026-12-01T13:00:00+00:00,"Dec 1, 2026 at 9:00 PM",4
+azerbaijan,US,now 7-d,2026-12-01T14:00:00+00:00,"Dec 1, 2026 at 10:00 PM",3
+azerbaijan,US,now 7-d,2026-12-01T15:00:00+00:00,"Dec 1, 2026 at 11:00 PM",4
+azerbaijan,US,now 7-d,2026-12-01T16:00:00+00:00,"Dec 2, 2026 at 12:00 AM",100
+antavious lane,US,now 7-d,2026-11-29T16:00:00+00:00,"Nov 30, 2026 at 12:00 AM",3
+antavious lane,US,now 7-d,2026-11-29T17:00:00+00:00,"Nov 30, 2026 at 1:00 AM",4
+antavious lane,US,now 7-d,2026-11-29T18:00:00+00:00,"Nov 30, 2026 at 2:00 AM",4
+antavious lane,US,now 7-d,2026-11-29T19:00:00+00:00,"Nov 30, 2026 at 3:00 AM",5
+antavious lane,US,now 7-d,2026-11-29T20:00:00+00:00,"Nov 30, 2026 at 4:00 AM",7
+antavious lane,US,now 7-d,2026-11-29T21:00:00+00:00,"Nov 30, 2026 at 5:00 AM",11
+antavious lane,US,now 7-d,2026-11-29T22:00:00+00:00,"Nov 30, 2026 at 6:00 AM",11
+antavious lane,US,now 7-d,2026-11-29T23:00:00+00:00,"Nov 30, 2026 at 7:00 AM",12
+antavious lane,US,now 7-d,2026-11-30T00:00:00+00:00,"Nov 30, 2026 at 8:00 AM",6
+antavious lane,US,now 7-d,2026-11-30T01:00:00+00:00,"Nov 30, 2026 at 9:00 AM",8
+antavious lane,US,now 7-d,2026-11-30T02:00:00+00:00,"Nov 30, 2026 at 10:00 AM",8
+antavious lane,US,now 7-d,2026-11-30T03:00:00+00:00,"Nov 30, 2026 at 11:00 AM",15
+antavious lane,US,now 7-d,2026-11-30T04:00:00+00:00,"Nov 30, 2026 at 12:00 PM",21
+antavious lane,US,now 7-d,2026-11-30T05:00:00+00:00,"Nov 30, 2026 at 1:00 PM",18
+antavious lane,US,now 7-d,2026-11-30T06:00:00+00:00,"Nov 30, 2026 at 2:00 PM",19
+antavious lane,US,now 7-d,2026-11-30T07:00:00+00:00,"Nov 30, 2026 at 3:00 PM",16
+antavious lane,US,now 7-d,2026-11-30T08:00:00+00:00,"Nov 30, 2026 at 4:00 PM",24
+antavious lane,US,now 7-d,2026-11-30T09:00:00+00:00,"Nov 30, 2026 at 5:00 PM",28
+antavious lane,US,now 7-d,2026-11-30T10:00:00+00:00,"Nov 30, 2026 at 6:00 PM",42
+antavious lane,US,now 7-d,2026-11-30T11:00:00+00:00,"Nov 30, 2026 at 7:00 PM",43
+antavious lane,US,now 7-d,2026-11-30T12:00:00+00:00,"Nov 30, 2026 at 8:00 PM",42
+antavious lane,US,now 7-d,2026-11-30T13:00:00+00:00,"Nov 30, 2026 at 9:00 PM",28
+antavious lane,US,now 7-d,2026-11-30T14:00:00+00:00,"Nov 30, 2026 at 10:00 PM",20
+antavious lane,US,now 7-d,2026-11-30T15:00:00+00:00,"Nov 30, 2026 at 11:00 PM",16
+antavious lane,US,now 7-d,2026-11-30T16:00:00+00:00,"Dec 1, 2026 at 12:00 AM",14
+antavious lane,US,now 7-d,2026-11-30T17:00:00+00:00,"Dec 1, 2026 at 1:00 AM",16
+antavious lane,US,now 7-d,2026-11-30T18:00:00+00:00,"Dec 1, 2026 at 2:00 AM",11
+antavious lane,US,now 7-d,2026-11-30T19:00:00+00:00,"Dec 1, 2026 at 3:00 AM",10
+antavious lane,US,now 7-d,2026-11-30T20:00:00+00:00,"Dec 1, 2026 at 4:00 AM",10
+antavious lane,US,now 7-d,2026-11-30T21:00:00+00:00,"Dec 1, 2026 at 5:00 AM",9
+antavious lane,US,now 7-d,2026-11-30T22:00:00+00:00,"Dec 1, 2026 at 6:00 AM",13
+antavious lane,US,now 7-d,2026-11-30T23:00:00+00:00,"Dec 1, 2026 at 7:00 AM",10
+antavious lane,US,now 7-d,2026-12-01T00:00:00+00:00,"Dec 1, 2026 at 8:00 AM",10
+antavious lane,US,now 7-d,2026-12-01T01:00:00+00:00,"Dec 1, 2026 at 9:00 AM",11
+antavious lane,US,now 7-d,2026-12-01T02:00:00+00:00,"Dec 1, 2026 at 10:00 AM",8
+antavious lane,US,now 7-d,2026-12-01T03:00:00+00:00,"Dec 1, 2026 at 11:00 AM",10
+antavious lane,US,now 7-d,2026-12-01T04:00:00+00:00,"Dec 1, 2026 at 12:00 PM",9
+antavious lane,US,now 7-d,2026-12-01T05:00:00+00:00,"Dec 1, 2026 at 1:00 PM",10
+antavious lane,US,now 7-d,2026-12-01T06:00:00+00:00,"Dec 1, 2026 at 2:00 PM",6
+antavious lane,US,now 7-d,2026-12-01T09:00:00+00:00,"Dec 1, 2026 at 5:00 PM",11
+antavious lane,US,now 7-d,2026-12-01T10:00:00+00:00,"Dec 1, 2026 at 6:00 PM",11
+antavious lane,US,now 7-d,2026-12-01T11:00:00+00:00,"Dec 1, 2026 at 7:00 PM",17
+antavious lane,US,now 7-d,2026-12-01T12:00:00+00:00,"Dec 1, 2026 at 8:00 PM",9
+antavious lane,US,now 7-d,2026-12-01T13:00:00+00:00,"Dec 1, 2026 at 9:00 PM",10
+antavious lane,US,now 7-d,2026-12-01T14:00:00+00:00,"Dec 1, 2026 at 10:00 PM",5
+antavious lane,US,now 7-d,2026-12-01T15:00:00+00:00,"Dec 1, 2026 at 11:00 PM",44
+antavious lane,US,now 7-d,2026-12-01T16:00:00+00:00,"Dec 2, 2026 at 12:00 AM",100
+kyle kennedy,US,now 7-d,2026-11-27T04:00:00+00:00,"Nov 27, 2026 at 12:00 PM",2
+kyle kennedy,US,now 7-d,2026-11-28T04:00:00+00:00,"Nov 28, 2026 at 12:00 PM",1
+kyle kennedy,US,now 7-d,2026-11-30T00:00:00+00:00,"Nov 30, 2026 at 8:00 AM",1
+kyle kennedy,US,now 7-d,2026-12-01T07:00:00+00:00,"Dec 1, 2026 at 3:00 PM",3
+kyle kennedy,US,now 7-d,2026-12-01T15:00:00+00:00,"Dec 1, 2026 at 11:00 PM",42
+kyle kennedy,US,now 7-d,2026-12-01T16:00:00+00:00,"Dec 2, 2026 at 12:00 AM",100
