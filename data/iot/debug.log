@@ -1,26 +1,25 @@
 预热首页 HTTP 200，cookies=['NID']
-HK 关键词: ['陳庭欣', '食 環 署 蛇王', 'jason wilcox', '曾展望']
-explore[陳庭欣] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 陳庭欣: 13 点, 峰值 100
-explore[食 環 署 蛇王] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 食 環 署 蛇王: 40 点, 峰值 100
-explore[jason wilcox] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK jason wilcox: 5 点, 峰值 100
-explore[曾展望] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 曾展望: 3 点, 峰值 100
-写出 data/iot/HK-2026-12-01.csv (61 行)
-写出 data/iot/latest-hk.csv (61 行)
-US 关键词: ['chuck schumer', 'azerbaijan', 'antavious lane', 'kyle kennedy']
-explore[chuck schumer] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK chuck schumer: 169 点, 峰值 100
-explore[azerbaijan] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK azerbaijan: 169 点, 峰值 100
-explore[antavious lane] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-multiline[antavious lane] HTTP 429 限流，等 45s 重试
-OK antavious lane: 47 点, 峰值 100
-explore[kyle kennedy] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-multiline[kyle kennedy] HTTP 429 限流，等 45s 重试
-OK kyle kennedy: 6 点, 峰值 100
-写出 data/iot/US-2026-12-01.csv (391 行)
-写出 data/iot/latest-us.csv (391 行)
-完成，共 452 行
+HK 关键词: ['英超', 'newcastle vs man utd', '曼聯', 'premier league']
+explore[英超] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 英超: 167 点, 峰值 100
+explore[newcastle vs man utd] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK newcastle vs man utd: 4 点, 峰值 100
+explore[曼聯] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 曼聯: 154 点, 峰值 100
+explore[premier league] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+multiline[premier league] HTTP 429 限流，等 45s 重试
+OK premier league: 160 点, 峰值 100
+写出 data/iot/HK-2026-12-02.csv (485 行)
+写出 data/iot/latest-hk.csv (485 行)
+US 关键词: ['chi mcbride', 'is lebron playing tonight', 'aston villa', 'estêvão willian']
+explore[chi mcbride] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK chi mcbride: 12 点, 峰值 100
+explore[is lebron playing tonight] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK is lebron playing tonight: 70 点, 峰值 100
+explore[aston villa] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK aston villa: 165 点, 峰值 100
+explore[estêvão willian] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK estêvão willian: 6 点, 峰值 100
+写出 data/iot/US-2026-12-02.csv (253 行)
+写出 data/iot/latest-us.csv (253 行)
+完成，共 738 行
