@@ -1,25 +1,40 @@
 预热首页 HTTP 200，cookies=['NID']
-HK 关键词: ['英超', 'newcastle vs man utd', '曼聯', 'premier league']
-explore[英超] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 英超: 167 点, 峰值 100
-explore[newcastle vs man utd] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK newcastle vs man utd: 4 点, 峰值 100
-explore[曼聯] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 曼聯: 154 点, 峰值 100
-explore[premier league] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-multiline[premier league] HTTP 429 限流，等 45s 重试
-OK premier league: 160 点, 峰值 100
-写出 data/iot/HK-2026-12-02.csv (485 行)
-写出 data/iot/latest-hk.csv (485 行)
-US 关键词: ['chi mcbride', 'is lebron playing tonight', 'aston villa', 'estêvão willian']
-explore[chi mcbride] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK chi mcbride: 12 点, 峰值 100
-explore[is lebron playing tonight] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK is lebron playing tonight: 70 点, 峰值 100
-explore[aston villa] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK aston villa: 165 点, 峰值 100
-explore[estêvão willian] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK estêvão willian: 6 点, 峰值 100
-写出 data/iot/US-2026-12-02.csv (253 行)
-写出 data/iot/latest-us.csv (253 行)
-完成，共 738 行
+HK 关键词: ['生日 組合', '林凱恩', '退休', '黎燕珊']
+explore[生日 組合] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+multiline[生日 組合] HTTP 429 限流，等 45s 重试
+multiline[生日 組合] HTTP 429 限流，等 45s 重试
+multiline[生日 組合] 重试次数用尽
+FAIL 生日 組合: 无数据点
+explore[林凱恩] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+multiline[林凱恩] HTTP 429 限流，等 45s 重试
+multiline[林凱恩] HTTP 429 限流，等 45s 重试
+multiline[林凱恩] 重试次数用尽
+FAIL 林凱恩: 无数据点
+explore[退休] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 退休: 138 点, 峰值 100
+explore[黎燕珊] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+multiline[黎燕珊] HTTP 429 限流，等 45s 重试
+multiline[黎燕珊] HTTP 429 限流，等 45s 重试
+multiline[黎燕珊] 重试次数用尽
+FAIL 黎燕珊: 无数据点
+写出 data/iot/HK-2026-12-04.csv (138 行)
+写出 data/iot/latest-hk.csv (138 行)
+US 关键词: ['justin tucker', 'al michaels', 'kendall jenner', 'edvinsson']
+explore[justin tucker] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+multiline[justin tucker] HTTP 429 限流，等 45s 重试
+multiline[justin tucker] HTTP 429 限流，等 45s 重试
+multiline[justin tucker] 重试次数用尽
+FAIL justin tucker: 无数据点
+explore[al michaels] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+multiline[al michaels] HTTP 429 限流，等 45s 重试
+OK al michaels: 131 点, 峰值 100
+explore[kendall jenner] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+multiline[kendall jenner] HTTP 429 限流，等 45s 重试
+multiline[kendall jenner] HTTP 429 限流，等 45s 重试
+multiline[kendall jenner] 重试次数用尽
+FAIL kendall jenner: 无数据点
+explore[edvinsson] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK edvinsson: 168 点, 峰值 100
+写出 data/iot/US-2026-12-04.csv (299 行)
+写出 data/iot/latest-us.csv (299 行)
+完成，共 437 行
