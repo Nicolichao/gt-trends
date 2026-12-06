@@ -1,25 +1,24 @@
 预热首页 HTTP 200，cookies=['NID']
-HK 关键词: ['龍 尾村', '啟德演唱會', '獨行俠對馬刺', 'mavericks vs spurs']
-explore[龍 尾村] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 龍 尾村: 28 点, 峰值 100
-explore[啟德演唱會] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-multiline[啟德演唱會] HTTP 429 限流，等 45s 重试
-OK 啟德演唱會: 34 点, 峰值 100
-explore[獨行俠對馬刺] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 獨行俠對馬刺: 8 点, 峰值 100
-explore[mavericks vs spurs] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK mavericks vs spurs: 9 点, 峰值 100
-写出 data/iot/HK-2026-12-05.csv (79 行)
-写出 data/iot/latest-hk.csv (79 行)
-US 关键词: ['brock purdy 49ers', 'mega millions jackpot', 'severe weather forecast', 'panchayat season 5']
-explore[brock purdy 49ers] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK brock purdy 49ers: 151 点, 峰值 100
-explore[mega millions jackpot] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK mega millions jackpot: 158 点, 峰值 100
-explore[severe weather forecast] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK severe weather forecast: 5 点, 峰值 100
-explore[panchayat season 5] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK panchayat season 5: 121 点, 峰值 100
-写出 data/iot/US-2026-12-05.csv (435 行)
-写出 data/iot/latest-us.csv (435 行)
-完成，共 514 行
+HK 关键词: ['佘诗曼', '何超盈', 'curtis priem', '劉穎鏇']
+explore[佘诗曼] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 佘诗曼: 10 点, 峰值 100
+explore[何超盈] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 何超盈: 12 点, 峰值 100
+explore[curtis priem] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK curtis priem: 9 点, 峰值 100
+explore[劉穎鏇] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 劉穎鏇: 9 点, 峰值 100
+写出 data/iot/HK-2026-12-06.csv (40 行)
+写出 data/iot/latest-hk.csv (40 行)
+US 关键词: ['lawsuit', 'polar vortex 2026', 'siloam springs arkansas', 'beach hazards statement']
+explore[lawsuit] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK lawsuit: 169 点, 峰值 100
+explore[polar vortex 2026] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK polar vortex 2026: 6 点, 峰值 100
+explore[siloam springs arkansas] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK siloam springs arkansas: 48 点, 峰值 100
+explore[beach hazards statement] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK beach hazards statement: 167 点, 峰值 100
+写出 data/iot/US-2026-12-06.csv (390 行)
+写出 data/iot/latest-us.csv (390 行)
+完成，共 430 行
