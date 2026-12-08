@@ -1,28 +1,25 @@
 预热首页 HTTP 200，cookies=['NID']
-HK 关键词: ['寒流', '電梯', '大雪', '梁安琪']
-explore[寒流] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-multiline[寒流] HTTP 429 限流，等 45s 重试
-multiline[寒流] HTTP 429 限流，等 45s 重试
-multiline[寒流] 重试次数用尽
-FAIL 寒流: 无数据点
-explore[電梯] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-multiline[電梯] HTTP 429 限流，等 45s 重试
-OK 電梯: 90 点, 峰值 100
-explore[大雪] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 大雪: 45 点, 峰值 100
-explore[梁安琪] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 梁安琪: 4 点, 峰值 100
-写出 data/iot/HK-2026-12-07.csv (139 行)
-写出 data/iot/latest-hk.csv (139 行)
-US 关键词: ['balun', 'john wick', 'beyond the spider verse', 'game awards']
-explore[balun] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK balun: 120 点, 峰值 100
-explore[john wick] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK john wick: 169 点, 峰值 100
-explore[beyond the spider verse] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK beyond the spider verse: 159 点, 峰值 100
-explore[game awards] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK game awards: 169 点, 峰值 100
-写出 data/iot/US-2026-12-07.csv (617 行)
-写出 data/iot/latest-us.csv (617 行)
-完成，共 756 行
+HK 关键词: ['彩票', '將軍澳隧道', 'rdj', '將軍澳']
+explore[彩票] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 彩票: 10 点, 峰值 100
+explore[將軍澳隧道] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 將軍澳隧道: 11 点, 峰值 100
+explore[rdj] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK rdj: 11 点, 峰值 100
+explore[將軍澳] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 將軍澳: 159 点, 峰值 100
+写出 data/iot/HK-2026-12-08.csv (191 行)
+写出 data/iot/latest-hk.csv (191 行)
+US 关键词: ['tuten', 'perijove covid variant', 'las vegas raiders', 'gta 6 update']
+explore[tuten] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK tuten: 167 点, 峰值 100
+explore[perijove covid variant] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK perijove covid variant: 124 点, 峰值 100
+explore[las vegas raiders] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK las vegas raiders: 169 点, 峰值 100
+explore[gta 6 update] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+multiline[gta 6 update] HTTP 429 限流，等 45s 重试
+OK gta 6 update: 169 点, 峰值 100
+写出 data/iot/US-2026-12-08.csv (629 行)
+写出 data/iot/latest-us.csv (629 行)
+完成，共 820 行
