@@ -6,303 +6,296 @@
 		<link>https://trends.google.com/trending/rss?geo=US</link>
 		<atom:link href="https://trends.google.com/trending/rss?geo=US" rel="self" type="application/rss+xml"/>
 		<item>
-			<title>las vegas raiders</title>
-			<ht:approx_traffic>500+</ht:approx_traffic>
+			<title>nyt mini</title>
+			<ht:approx_traffic>100+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Tue, 8 Dec 2026 03:00:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXXq9qxcUoVO_8xYTe5ynw7slROUSo3eWHjxUTHKRuM7n8d4WeRUhTt6ekgpo</ht:picture>
-			<ht:picture_source>The Sporting Tribune</ht:picture_source>
+			<pubDate>Wed, 9 Dec 2026 03:50:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt50iTc5vp0zbWEsm8WpBEjDnX5C0ntUHyEqNJlBEEJ32iJX4bwPSg-jgEy3A</ht:picture>
+			<ht:picture_source>The New York Times</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>NFL tight end Brock Bowers and WNBA star Sophie Cunningham spotted dining in Las Vegas</ht:news_item_title>
+				<ht:news_item_title>Some Lab Work</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.thesportingtribune.com/2026/12/07/nfl-tight-end-brock-bowers-and-wnba-star-sophie-cunningham-spotted-dining-in-las-vegas</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXXq9qxcUoVO_8xYTe5ynw7slROUSo3eWHjxUTHKRuM7n8d4WeRUhTt6ekgpo</ht:news_item_picture>
-				<ht:news_item_source>The Sporting Tribune</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Brock Bowers’ Las Vegas restaurant outing with Sophie Cunningham turns heads</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://nypost.com/2026/12/07/sports/brock-bowers-las-vegas-restaurant-outing-sophie-cunningham/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzBn03UBBtfMDPlpNE19CVBLnBafWrEMVyD7VDsAGg0_TbKkF-YEqGU-ChItg</ht:news_item_picture>
-				<ht:news_item_source>New York Post</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Sophie Cunningham Spotted With NFL Star During Night Out in Las Vegas</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.si.com/onsi/athlete-lifestyle/sophie-cunningham-spotted-with-nfl-star-during-night-out-in-las-vegas</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQG96ZY_QdMhYqBMex7ENquFdiKW1qUpnvCu4jDMVbUwdwBpz1BqKainXco-Xk</ht:news_item_picture>
-				<ht:news_item_source>Sports Illustrated</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>perijove covid variant</title>
-			<ht:approx_traffic>1000+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Tue, 8 Dec 2026 03:00:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwOQ_E6oC8iv5ueB-kNwn7Lv8M3Wj3UIwnFyJaBddpCBpYZOoxlYmK3pMVmms</ht:picture>
-			<ht:picture_source>TODAY.com</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>The New PJ.2.1 ‘Perijove’ COVID Variant Is Spreading in 30 States. What Are the Symptoms?</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.today.com/health/coronavirus/new-covid-variant-pj21-perijove-symptoms-2026-what-know-rcna612620</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwOQ_E6oC8iv5ueB-kNwn7Lv8M3Wj3UIwnFyJaBddpCBpYZOoxlYmK3pMVmms</ht:news_item_picture>
-				<ht:news_item_source>TODAY.com</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>New COVID variant? Mystery cold? Here&apos;s why you&apos;re sick right now</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.axios.com/2026/12/07/covid-perijove-variant-flu-wave-sick</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAsxKDuCbeQD1AlnuMVW8x75J1bIxKtzKua9E8zpRsDgCrpJLN8lVF-JnCr1k</ht:news_item_picture>
-				<ht:news_item_source>Axios</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Global health officials eye spread of new COVID variant</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.cidrap.umn.edu/covid-19/global-health-officials-eye-spread-new-covid-variant</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfbyrkx_Y0-Bio9bHnOkx2po54CBYEPJQympSDXxXwFBTyV6CDbjSI0Z_O0CU</ht:news_item_picture>
-				<ht:news_item_source>CIDRAP</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>tracker - season 4</title>
-			<ht:approx_traffic>200+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Tue, 8 Dec 2026 02:50:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNFwXwVOUVoAAwsvudH9ZmtGewc1NTAEbDaZhVqrA263zBY5jKC-yfbv4nbrs</ht:picture>
-			<ht:picture_source>Yahoo</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>’Tracker’ Fans, You Need to Sit Down for This News About Future Episodes</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/tracker-fans-sit-down-news-120100211.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNFwXwVOUVoAAwsvudH9ZmtGewc1NTAEbDaZhVqrA263zBY5jKC-yfbv4nbrs</ht:news_item_picture>
-				<ht:news_item_source>Yahoo</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Tracker Season 4 Episode 9 Photos: “The Retreat” A Retreat Turns Dangerous as Colter Reunites With Roger</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.imdb.com/news/ni66143094/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrWMx0U_ZgCDFrpgmp3ijz_Sc4kY6ylNKAXNkJjxIrbBJ057L1fpwe7BNcGbs</ht:news_item_picture>
-				<ht:news_item_source>IMDb</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>‘Tracker’ Boss Reveals How Midseason Finale Sets Up ‘Very Dark’ 2-Parter in 2027</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.tvinsider.com/1307342/tracker-season-4-episode-9-recap-colter-jenna-reenie-sister/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjgSfUHNF3_THtvxNhDSl3nL4PrCkVnRZ0vzObnHZsCZi5DTSnO0iYb4QZqos</ht:news_item_picture>
-				<ht:news_item_source>TV Insider</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>aircraft carrier</title>
-			<ht:approx_traffic>200+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Tue, 8 Dec 2026 02:50:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQd_tkJB7Bzor9E3xMFdbB7v5B2W19jMjQTBd41tXfY8YGiMFWTaNpF_PQ8Qb4</ht:picture>
-			<ht:picture_source>CNBC</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQd_tkJB7Bzor9E3xMFdbB7v5B2W19jMjQTBd41tXfY8YGiMFWTaNpF_PQ8Qb4</ht:news_item_picture>
-				<ht:news_item_source>CNBC</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Navy Reports 14 Suicides and 124 Attempts on Carriers This Year</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.nytimes.com/2026/12/07/us/politics/navy-suicides-aircraft-carriers.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQf9J_r-XJ05B3tJ2Ki9RFnMOyL_UvlprUyzszQyaClEeDKq0BbNJKEyK_sd_k</ht:news_item_picture>
+				<ht:news_item_url>https://www.nytimes.com/2026/12/08/crosswords/daily-puzzle-2026-12-09.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt50iTc5vp0zbWEsm8WpBEjDnX5C0ntUHyEqNJlBEEJ32iJX4bwPSg-jgEy3A</ht:news_item_picture>
 				<ht:news_item_source>The New York Times</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Navy says 14 sailors died by suicide, 124 attempted suicide across nine strike groups</ht:news_item_title>
+				<ht:news_item_title>In 1966, the Voice Singing &apos;You&apos;re a Mean One, Mr. Grinch&apos; Wasn&apos;t in the Credits. This December, the Special Turns 60</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://thehill.com/policy/defense/6264429-navy-suicide-deaths-cao/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl-N1jq46u5zXrI3I7iRGtKOQanaJYpML3hMZ-uwhwUy8avW2z3eYFDGwq6n8</ht:news_item_picture>
-				<ht:news_item_source>The Hill</ht:news_item_source>
+				<ht:news_item_url>https://graziamagazine.com/us/articles/in-1966-the-voice-singing-youre-a-mean-one-mr-grinch-wasnt-in-the-credits-this-december-the-special-turns-60-25497/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSas7ZsmKiA1MABsIA39v0yCpH5V5nlUzdnvLar-5eraM1O5wwMDK6iLbBrMuk</ht:news_item_picture>
+				<ht:news_item_source>Grazia</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>gta 6 update</title>
-			<ht:approx_traffic>500+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Tue, 8 Dec 2026 02:40:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSa9zRVBK7ScPnXF2vISJlz-TSsi-1-YRcQv1V_cRNHwx9UTL4H2fOROIesbTg</ht:picture>
-			<ht:picture_source>Digital Foundry</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Did Rockstar Downgrade GTA 6&apos;s Visuals? We Put the Game to the Test</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.digitalfoundry.net/news/2026/12/did-rockstar-downgrade-gta-6s-visuals-we-put-the-game-to-the-test</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSa9zRVBK7ScPnXF2vISJlz-TSsi-1-YRcQv1V_cRNHwx9UTL4H2fOROIesbTg</ht:news_item_picture>
-				<ht:news_item_source>Digital Foundry</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>GTA 6 Adds New December 8 Update On Xbox, Full Patch Notes Revealed</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.purexbox.com/news/2026/12/gta-6-adds-new-december-8-update-on-xbox-full-patch-notes-revealed</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZFStu3fYUJUdeIDH324szPROQpUUHMzJmN5OXmmimIhuPzsqjYhJZW9xAfi0</ht:news_item_picture>
-				<ht:news_item_source>Pure Xbox</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>There Is No GTA 6 Graphics Downgrade, Tech Experts Say — It&apos;s Just Cloudy</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.ign.com/articles/there-is-no-gta-6-graphics-downgrade-tech-experts-say-its-just-cloudy</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1IJU9BJJ0tfOyu-ZLvOZ4BlWalWXxFIM7UUhqUGqcmY-O2geif9WmnqqOu5g</ht:news_item_picture>
-				<ht:news_item_source>IGN</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>embezzle</title>
+			<title>times of india</title>
 			<ht:approx_traffic>100+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Tue, 8 Dec 2026 02:40:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1xjVX8ML4r99HKBkGit5uFxZ4qenafoLxF3Z_hNydXTxgMMaRwbK9L1XKDKw</ht:picture>
-			<ht:picture_source>6abc Philadelphia</ht:picture_source>
+			<pubDate>Wed, 9 Dec 2026 03:50:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvw35p-KDHIPKXLguGQkY3zKCuQBBNGdUybCExj-ik466jbi7N09txGh4UtWw</ht:picture>
+			<ht:picture_source>The Times of India</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Philadelphia nonprofit founder charged with wire fraud after allegedly using money for gambling, entertainment and cruise</ht:news_item_title>
+				<ht:news_item_title>One in three Indian professionals has fallen for a job scam, and the fear of looking gullible keeps them</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://6abc.com/post/philadelphia-nonprofit-founder-charged-wire-fraud-allegedly-using-money-gambling-entertainment-cruise/20118241/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1xjVX8ML4r99HKBkGit5uFxZ4qenafoLxF3Z_hNydXTxgMMaRwbK9L1XKDKw</ht:news_item_picture>
-				<ht:news_item_source>6abc Philadelphia</ht:news_item_source>
+				<ht:news_item_url>https://timesofindia.indiatimes.com/technology/tech-news/one-in-three-indian-professionals-has-fallen-for-a-job-scam-and-the-fear-of-looking-gullible-keeps-them-quiet/articleshow/136589724.cms</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvw35p-KDHIPKXLguGQkY3zKCuQBBNGdUybCExj-ik466jbi7N09txGh4UtWw</ht:news_item_picture>
+				<ht:news_item_source>The Times of India</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Feds: Philly nonprofit founder used $1.1M in funds for gambling, Alaska cruise</ht:news_item_title>
+				<ht:news_item_title>The Scam Stigma Gap: Why Job Seekers Stay Silent and Recruiters Want Them to Speak Up</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.nbcphiladelphia.com/news/local/feds-philly-nonprofit-founder-used-1-1m-in-funds-for-gambling-alaska-cruise/4506789/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTK79MSRR74zVkE4bvv_xF0n4ERzoadTXqgDjwAcfaUOLRfLJBsVJ8GIGe7h04</ht:news_item_picture>
-				<ht:news_item_source>NBC10 Philadelphia</ht:news_item_source>
+				<ht:news_item_url>https://www.indianweb2.com/2026/12/the-scam-stigma-gap-why-job-seekers.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzKEXCCbOmq5riF8kMn3x4plELNNkxCt-1CdZ2b18jyyKgpk7IF3JZ9vayfng</ht:news_item_picture>
+				<ht:news_item_source>Indianweb2.com</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Philadelphia Bishop Faces Decades in Prison for Gambling with Embezzled Money</ht:news_item_title>
+				<ht:news_item_title>Dia Mirza says older generation of male actors was more interfering, calls the younger generation stars progressive | Bollywood</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.gamblingnews.com/news/philadelphia-bishop-faces-decades-in-prison-for-gambling-with-embezzled-money/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQM0fF_4aUIHT7ntl9KM3yBSXwcotXK3xG1hbwo8ax-0gDSc1cAQ58izPawNeo</ht:news_item_picture>
-				<ht:news_item_source>Gambling News</ht:news_item_source>
+				<ht:news_item_url>https://www.hindustantimes.com/entertainment/bollywood/dia-mirza-says-older-generation-of-male-actors-was-more-interfering-calls-the-younger-generation-stars-progressive-101796372616736.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRee_XfytEbXAamFU3tbtQjsV9UGZ1pCGdGN0_3YxAwr4dmjdBF_mjRypjpCc4</ht:news_item_picture>
+				<ht:news_item_source>Hindustan Times</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>dan quinn</title>
+			<title>jacksonville weather</title>
 			<ht:approx_traffic>100+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Tue, 8 Dec 2026 02:40:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1GJxeeOX11UI7ONMdAPLzoq8b-v9IXe5hp-uh_OnELa2xK7hPlQcj6iraWWE</ht:picture>
-			<ht:picture_source>The Washington Post</ht:picture_source>
+			<pubDate>Wed, 9 Dec 2026 03:50:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQamF0nQG56Dt9BJOgZxKI5stdxovuIKY2mv-5fo-9Lc_zlbrA9n9Gf2iB1q9g</ht:picture>
+			<ht:picture_source>News4JAX</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Commanders expect Jayden Daniels to face Texans after ankle injury</ht:news_item_title>
+				<ht:news_item_title>A foggy start, followed by some sunshine and rain returning tonight into early tomorrow.</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.washingtonpost.com/sports/2026/12/07/commanders-expect-jayden-daniels-face-texans-after-ankle-injury/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1GJxeeOX11UI7ONMdAPLzoq8b-v9IXe5hp-uh_OnELa2xK7hPlQcj6iraWWE</ht:news_item_picture>
-				<ht:news_item_source>The Washington Post</ht:news_item_source>
+				<ht:news_item_url>https://www.news4jax.com/video/weather/2026/12/09/a-foggy-start-followed-by-some-sunshine-and-rain-returning-tonight-into-early-tomorrow-2/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQamF0nQG56Dt9BJOgZxKI5stdxovuIKY2mv-5fo-9Lc_zlbrA9n9Gf2iB1q9g</ht:news_item_picture>
+				<ht:news_item_source>News4JAX</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Commanders&apos; Dan Quinn: QB Jayden Daniels&apos; MRI on ankle comes back clean</ht:news_item_title>
+				<ht:news_item_title>Jacksonville Forecast Brings Afternoon Storms on December 7</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.espn.com/nfl/story/_/id/50716323/commanders-qb-daniels-mri-ankle-comes-back-clean</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSY3FQSK8lfFy_b61m3GbUnosN6uCn6cli7WR3TKhvxatrLPSfxRKpirCPUdnI</ht:news_item_picture>
-				<ht:news_item_source>ESPN</ht:news_item_source>
+				<ht:news_item_url>https://beritajejaring.co.id/en/jacksonville-weather-december-7</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9HzpjUeEX5BYFj-ISNZGnuUASjiazZGE_w2H0ZFPiJb1MWTooAgwXPBMGMl8</ht:news_item_picture>
+				<ht:news_item_source>BeritaJejaring.co.id</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Commanders QB Jayden Daniels injures ankle in loss to Titans</ht:news_item_title>
+				<ht:news_item_title>First Alert Weather: Dry morning commute, afternoon showers/storm return</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.nfl.com/news/commanders-qb-jayden-daniels-ankle-injury-titans</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSehhiLMM04tWS9Qw1Khsn3q7D6_OxXyIVJHpr3f8wkf_RfnxZoRiZs-PSqw4c</ht:news_item_picture>
-				<ht:news_item_source>NFL.com</ht:news_item_source>
+				<ht:news_item_url>https://www.wokv.com/news/local/first-alert-weather-dry-morning-commute-afternoon-showersstorm-return/ZSTWTCCJOVHNFGCC3U5AO7LEXA/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpsNpFtN4fh-qN5pTjwlpDMzV8RTSAsjpc-Byz_o7qIRT0TAIsP1emyk0-Etw</ht:news_item_picture>
+				<ht:news_item_source>104.5 WOKV</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>mass lottery</title>
+			<title>joy taylor</title>
+			<ht:approx_traffic>100+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Wed, 9 Dec 2026 03:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0XIJpxewMS4UO2T_nphbJpqLZ2RI6YjSQz0H4AUUuq1O_VIhRnZhdl0LW7OM</ht:picture>
+			<ht:picture_source>Complex</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Joy Taylor Says She&apos;d Make a &apos;Terrible Baby Mama,&apos; Would Show Up &apos;Every Three Weeks&apos;</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.complex.com/sports/a/jaelaniturnerwilliams/joy-taylor-terrible-baby-mama-two-personal</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0XIJpxewMS4UO2T_nphbJpqLZ2RI6YjSQz0H4AUUuq1O_VIhRnZhdl0LW7OM</ht:news_item_picture>
+				<ht:news_item_source>Complex</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Joy Taylor Says She&apos;d Make a &apos;Terrible Baby Mama,&apos; Would Show Up &apos;Every Three Weeks&apos;</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.newsbreak.com/complex-312611388/5057009495571-joy-taylor-says-she-d-make-a-terrible-baby-mama-would-show-up-every-three-weeks</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZ4i-xL0bGJIx9jUtwZo_u4ZoTGGcgAucNbluP9cqIw04KRkSxu2hiL9EWNA0</ht:news_item_picture>
+				<ht:news_item_source>NewsBreak: Local News &amp; Alerts</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Joy Taylor Refuses To Be Any Man’s “First Baddie”: “I Will Die On This Hill”</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.yahoo.com/entertainment/celebrity/articles/joy-taylor-refuses-man-first-233717034.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLWfFFe_CM8YBpvL9YXzKJ7FS2wHSZnVE86T0gbMBmfDScuwFjCVuzxj8bTSo</ht:news_item_picture>
+				<ht:news_item_source>Yahoo</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>price of oil</title>
+			<ht:approx_traffic>100+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Wed, 9 Dec 2026 03:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2x_QvssM5Zw0mXH7CuJlwlpAvzIvweu_FBU04r9l43ejwZHtLL_cAkMaoRU8</ht:picture>
+			<ht:picture_source>Reuters</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Oil prices little changed amid US crude stocks rise, shipping risks</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.reuters.com/business/energy/oil-edges-lower-us-crude-fuel-inventories-rise-2026-12-09/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2x_QvssM5Zw0mXH7CuJlwlpAvzIvweu_FBU04r9l43ejwZHtLL_cAkMaoRU8</ht:news_item_picture>
+				<ht:news_item_source>Reuters</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Oil Little Changed Amid Gulf Shipping Risks, Resilient Exports</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.wsj.com/business/energy-oil/oil-little-changed-amid-gulf-shipping-risks-resilient-exports-72af0849</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSM_4e7VDhCaRR754EJTaxkkZoFhiKfNkGt1wntM7-I6ZX55unEGgGLWO7WXCQ</ht:news_item_picture>
+				<ht:news_item_source>WSJ</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Oil Steadies But Middle East Tanker Attacks Keep Market on Edge</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.bloomberg.com/news/articles/2026-12-08/latest-oil-market-news-and-analysis-for-dec-9</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRh4esWJQ8BEiCY4UotSFqRsY1jk58Cotaw-MEsbT9V5ABL1VecSR7ivd-nU-0</ht:news_item_picture>
+				<ht:news_item_source>Bloomberg</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>bernie moreno</title>
 			<ht:approx_traffic>200+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Tue, 8 Dec 2026 02:40:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmrYd8lW-maitZuA2svJNcOHdbQWzYVkzivK0MFtxKyT3LFb9weoBBT6qpBaw</ht:picture>
-			<ht:picture_source>The News Leader | Staunton, VA</ht:picture_source>
+			<pubDate>Wed, 9 Dec 2026 03:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGYGD-2wBPn_1fnyOTb31lsvvlpwocPTaSgIsKNOt57EdU3M9h5-yeYks-_Og</ht:picture>
+			<ht:picture_source>TheWrap</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Virginia Lottery Mega Millions, Pick 3 Night results for Dec. 4, 2026</ht:news_item_title>
+				<ht:news_item_title>Alexandria Ocasio-Cortez Shuts Down GOP Senator’s Claim She Never Passed a Bill</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.newsleader.com/story/news/local/2026/12/04/virginia-lottery-results-friday-december-4-2026/93098637007/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmrYd8lW-maitZuA2svJNcOHdbQWzYVkzivK0MFtxKyT3LFb9weoBBT6qpBaw</ht:news_item_picture>
-				<ht:news_item_source>The News Leader | Staunton, VA</ht:news_item_source>
+				<ht:news_item_url>https://www.thewrap.com/media-platforms/politics/alexandria-ocasio-cortez-shuts-down-gop-senator-claim-she-never-passed-a-bill/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGYGD-2wBPn_1fnyOTb31lsvvlpwocPTaSgIsKNOt57EdU3M9h5-yeYks-_Og</ht:news_item_picture>
+				<ht:news_item_source>TheWrap</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Massachusetts Lottery Publishes Winning Numbers for December 7</ht:news_item_title>
+				<ht:news_item_title>Alexandria Ocasio-Cortez Shuts Down GOP Senator’s Claim She Never Passed a Bill</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://bsinews.id/en/massachusetts-winning-numbers-december-7</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQoHPiuJVIKbnqwmLF_9xzRiz63DrI5iL2qHmsJnQQ8x-zA9-PFLZ-_OFsPD58</ht:news_item_picture>
-				<ht:news_item_source>bsinews.id</ht:news_item_source>
+				<ht:news_item_url>https://uk.news.yahoo.com/alexandria-ocasio-cortez-shuts-down-042633969.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSw1wbq1kTO2qOhlH1bULTTI8K2HLNGAYeRwiT6RPlMfeQpYSbiVt3rQcjR8oo</ht:news_item_picture>
+				<ht:news_item_source>Yahoo News UK</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Mass Lottery Numbers Midday, Numbers Evening winning numbers for Dec. 6, 2026</ht:news_item_title>
+				<ht:news_item_title>AOC puts White House ambitions on hold with safer bet on Senate run</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.patriotledger.com/story/news/lottery/2026/12/06/massachusetts-lottery-results-sunday-december-6-2026/93124401007/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQeehNfporT8jnYJZwn4_GMbOuN5KpVnHm2gfK6lSBue2qKkTPQKIPz7qRmYXY</ht:news_item_picture>
-				<ht:news_item_source>The Patriot Ledger</ht:news_item_source>
+				<ht:news_item_url>https://www.bbc.com/news/articles/c6jd7pxmzzxno</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTcsbdUohHZJGcBAGGX6aK8KVY7dt8oGPfjel-hCbWIzQzNKUDgj5y5p3uflCc</ht:news_item_picture>
+				<ht:news_item_source>BBC</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>nvidia stock 2030 price prediction</title>
+			<title>tanzania</title>
 			<ht:approx_traffic>100+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Tue, 8 Dec 2026 02:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCQPhaLmklXbDEkv0mTPbumReB_Q5Q4gzsizblpV6x20AzQVqGTiBS8aMkcKM</ht:picture>
-			<ht:picture_source>Yahoo Finance</ht:picture_source>
+			<pubDate>Wed, 9 Dec 2026 03:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhxtucLUNtu10GOjy2OPE9G4sSMEKcLq83_1WSJkaRPwiiyCAbuzr0OtYeyl0</ht:picture>
+			<ht:picture_source>BBC</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Prediction: Nvidia Will Be a $5 Trillion Company Again. Here&apos;s When I Think It&apos;ll Happen.</ht:news_item_title>
+				<ht:news_item_title>Tanzania road crash: Nine Agape gospel band members die in car accident</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://finance.yahoo.com/markets/stocks/articles/prediction-nvidia-5-trillion-company-233502365.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCQPhaLmklXbDEkv0mTPbumReB_Q5Q4gzsizblpV6x20AzQVqGTiBS8aMkcKM</ht:news_item_picture>
-				<ht:news_item_source>Yahoo Finance</ht:news_item_source>
+				<ht:news_item_url>https://www.bbc.com/news/articles/cme87jz06jyeo</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhxtucLUNtu10GOjy2OPE9G4sSMEKcLq83_1WSJkaRPwiiyCAbuzr0OtYeyl0</ht:news_item_picture>
+				<ht:news_item_source>BBC</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Nvidia Faces New Valuation Targets as AI Spending Accelerates</ht:news_item_title>
+				<ht:news_item_title>Agape Gospel Band tragedy: Victor Kakoma&apos;s family vows to keep his flute ministry alive</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://cwibc.co.id/en/nvidia-ai-growth-valuation-outlook</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRuuVNv3P4RmBFkflnbKYCr1ELS1n_OlvzNEmEC2GDka1g5syhnUu0J-8duIgY</ht:news_item_picture>
-				<ht:news_item_source>cwibc.co.id</ht:news_item_source>
+				<ht:news_item_url>https://nation.africa/kenya/news/africa/agape-gospel-band-tragedy-victor-kakoma-s-family-vows-to-keep-his-flute-ministry-alive-11243910</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ07ZrWs9AlAxLe2FdAXRPLLowxvCABICky3U3bdg4xcX33LYM3dCiT_kucrY8</ht:news_item_picture>
+				<ht:news_item_source>Daily Nation</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>I/O Fund&apos;s Beth Kindig Sees Nvidia Hitting $20 Trillion by 2030, Implying Roughly $830 a Share</ht:news_item_title>
+				<ht:news_item_title>Nine members of Tanzania’s Agape Gospel Band killed in road accident</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://finance.biggo.com/news/f6361cb8-7273-4c0c-a473-b25220406fae</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4TxmEs7vsWDrwAIz4__SGngHA41HXMl0gAWsncbJALosLRmmfIr8NwVksKks</ht:news_item_picture>
-				<ht:news_item_source>BigGo Finance</ht:news_item_source>
+				<ht:news_item_url>https://www.christiandaily.com/news/nine-members-of-tanzanias-agape-gospel-band-die-in-road-accident</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlateDd7OP88r8Tm73Z8AaJzhkv5l--eyfqqc2g1LACpjvUgsugadf8pNPus0</ht:news_item_picture>
+				<ht:news_item_source>www.christiandaily.com</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>tuten</title>
-			<ht:approx_traffic>2000+</ht:approx_traffic>
+			<title>matt damon</title>
+			<ht:approx_traffic>200+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Tue, 8 Dec 2026 02:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUO4i0xQkJ36SOAKjLC1yYxA9AT_pwy3vHaKtH-qg-GXE_qklGqfFBruikjKw</ht:picture>
-			<ht:picture_source>ESPN</ht:picture_source>
+			<pubDate>Wed, 9 Dec 2026 03:20:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbERnkIVmBDTtm7E1Kj0ihPFh23HxbfBkdbmjT9usjxTUXmgoeb-xrEFV91Lk</ht:picture>
+			<ht:picture_source>Variety</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>RB J.K. Dobbins signing one-year deal with Jaguars</ht:news_item_title>
+				<ht:news_item_title>Does Odysseus Love Prada? Matt Damon and Emily Blunt ‘Fangirl’ Over Christopher Nolan, Steven Spielberg, Anne Hathaway — And Each Other</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.espn.com/nfl/story/_/id/50714612/agents-rb-jk-dobbins-signing-one-year-deal-jaguars</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUO4i0xQkJ36SOAKjLC1yYxA9AT_pwy3vHaKtH-qg-GXE_qklGqfFBruikjKw</ht:news_item_picture>
-				<ht:news_item_source>ESPN</ht:news_item_source>
+				<ht:news_item_url>https://variety.com/2026/film/features/matt-damon-emily-blunt-odyssey-nolan-devil-wears-prada-3-1236965990/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbERnkIVmBDTtm7E1Kj0ihPFh23HxbfBkdbmjT9usjxTUXmgoeb-xrEFV91Lk</ht:news_item_picture>
+				<ht:news_item_source>Variety</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Jaguars signing J.K. Dobbins after Broncos departure, report says</ht:news_item_title>
+				<ht:news_item_title>Emily Blunt and Matt Damon break down in laughter after agreeing Jimmy Kimmel has ‘terrible herpes’</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.usatoday.com/story/sports/nfl/jaguars/2026/12/07/jk-dobbins-jacksonville-jaguars-broncos-contract/93129120007/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMofsV5LiBja0zhvVWhlCTBxAkYkxgtQ3l5g3bDjdMsWY6m6o4hH_-E-GsgUY</ht:news_item_picture>
-				<ht:news_item_source>USA Today</ht:news_item_source>
+				<ht:news_item_url>https://ew.com/emily-blunt-matt-damon-agree-jimmy-kimmel-has-terrible-herpes-12353568</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQl-OPCgTlcES2Wj6QcA9jeBvgd8BdhcT57C8h8cNVdGXbnC57akPemsiNYOmc</ht:news_item_picture>
+				<ht:news_item_source>Entertainment Weekly</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>J.K. Dobbins agrees to sign with Jaguars</ht:news_item_title>
+				<ht:news_item_title>Matt Damon &amp; Emily Blunt Mention 6-Letter Word That Has Them Laughing to Tears</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/j-k-dobbins-agrees-to-sign-with-jaguars</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSx1OL2rHPaoAm1PeF2fNEkQwq5N9GdLoOEN6-ta299Ptw_XiIoUHzNUucNiU</ht:news_item_picture>
-				<ht:news_item_source>NBC Sports</ht:news_item_source>
+				<ht:news_item_url>https://www.mensjournal.com/news/matt-damon-emily-blunt-mention-6-letter-word-that-has-them-laughing-to-tears</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_2j8e97CWfT0skh1ueRDXvCzeeGZcU1S85Nq22B7hzZthPPkDNe1Vh-uF_Gg</ht:news_item_picture>
+				<ht:news_item_source>Men&apos;s Journal</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>linda beall</title>
+			<ht:approx_traffic>100+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Wed, 9 Dec 2026 03:20:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTvpDK2iAgTSn39X6x0lUVAiB3Ka-2bNd0qaZMksnTGifEJqzl5NY7Y0roISHA</ht:picture>
+			<ht:picture_source>THV11</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Officials search for Hot Springs woman who vanished following gala</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.thv11.com/article/news/local/missing-persons-reports/search-missing-hot-springs-woman/91-b226d24f-48df-486f-8963-73aa1245204f</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTvpDK2iAgTSn39X6x0lUVAiB3Ka-2bNd0qaZMksnTGifEJqzl5NY7Y0roISHA</ht:news_item_picture>
+				<ht:news_item_source>THV11</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Garland County Sheriff: Search continues for missing 70-year-old Linda Beall</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.kark.com/news/local-news/garland-county-sheriff-search-continues-for-missing-70-year-old-linda-beall/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7qIbcIx_4oW8fQVqXQ22Hh1eki4zbXVM70JZ2VoEcBbGVZXsBrQTMv62CPpg</ht:news_item_picture>
+				<ht:news_item_source>KARK</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Missing Socialite Disappears While Looking for Cat Outside Her Arkansas Home After Attending Fundraiser</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://people.com/socialite-70-remains-missing-after-disappearing-outside-her-arkansas-home-12358679</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcK_FmnNjtcN6RIdXhHjaTw-picL-HKVDjGJfSX3owq3ggWAYkhoeJQD0C6g4</ht:news_item_picture>
+				<ht:news_item_source>People.com</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>west ham</title>
+			<ht:approx_traffic>100+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Wed, 9 Dec 2026 03:20:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF0il7QD6ykyD5_kb2dqDL5DY6m4rWqQmLaYpN_JyNcRWcVMZ3tn3M88BdFlM</ht:picture>
+			<ht:picture_source>The New York Times</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Will Lankshear showed West Ham exactly what they missed. Why didn’t they go for him?</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.nytimes.com/athletic/7848216/2026/12/09/will-lankshear-west-ham-championship-analysis/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF0il7QD6ykyD5_kb2dqDL5DY6m4rWqQmLaYpN_JyNcRWcVMZ3tn3M88BdFlM</ht:news_item_picture>
+				<ht:news_item_source>The New York Times</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>West Ham United decided against signing Middlesbrough striker Will Lankshear despite extensive scouting</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://sports.yahoo.com/soccer/articles/west-ham-united-decided-against-104300010.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJqyn4gfN0sAJBoGM2h3WrIUB5aKD8AFv8jdWwxNV6U2GCAh50HAqhta_r0Qw</ht:news_item_picture>
+				<ht:news_item_source>Yahoo Sports</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>West Ham hopes dwindle while West Brom surge - Championship Catch-up</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.skysports.com/football/news/13621144/west-ham-hopes-dwindle-while-west-brom-surge-championship-catch-up</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9NK7I-jhYD1gmPyHWwQga1lAAJhie6qkGAm0mzpZh3_L-nG6SrD0yAnjonl0</ht:news_item_picture>
+				<ht:news_item_source>Sky Sports</ht:news_item_source>
 			</ht:news_item>
 		</item>
 	</channel>
