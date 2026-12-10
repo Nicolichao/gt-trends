@@ -1,60 +1,333 @@
 keyword,geo,timeframe,point_time,formatted_time,value
-bernie moreno,US,now 7-d,2026-12-02T15:00:00+00:00,"Dec 2, 2026 at 11:00 PM",3
-bernie moreno,US,now 7-d,2026-12-02T18:00:00+00:00,"Dec 3, 2026 at 2:00 AM",3
-bernie moreno,US,now 7-d,2026-12-02T19:00:00+00:00,"Dec 3, 2026 at 3:00 AM",3
-bernie moreno,US,now 7-d,2026-12-02T20:00:00+00:00,"Dec 3, 2026 at 4:00 AM",4
-bernie moreno,US,now 7-d,2026-12-02T21:00:00+00:00,"Dec 3, 2026 at 5:00 AM",3
-bernie moreno,US,now 7-d,2026-12-03T03:00:00+00:00,"Dec 3, 2026 at 11:00 AM",5
-bernie moreno,US,now 7-d,2026-12-03T14:00:00+00:00,"Dec 3, 2026 at 10:00 PM",8
-bernie moreno,US,now 7-d,2026-12-03T15:00:00+00:00,"Dec 3, 2026 at 11:00 PM",3
-bernie moreno,US,now 7-d,2026-12-03T16:00:00+00:00,"Dec 4, 2026 at 12:00 AM",4
-bernie moreno,US,now 7-d,2026-12-03T17:00:00+00:00,"Dec 4, 2026 at 1:00 AM",78
-bernie moreno,US,now 7-d,2026-12-03T18:00:00+00:00,"Dec 4, 2026 at 2:00 AM",54
-bernie moreno,US,now 7-d,2026-12-03T19:00:00+00:00,"Dec 4, 2026 at 3:00 AM",12
-bernie moreno,US,now 7-d,2026-12-03T20:00:00+00:00,"Dec 4, 2026 at 4:00 AM",11
-bernie moreno,US,now 7-d,2026-12-03T21:00:00+00:00,"Dec 4, 2026 at 5:00 AM",12
-bernie moreno,US,now 7-d,2026-12-03T22:00:00+00:00,"Dec 4, 2026 at 6:00 AM",9
-bernie moreno,US,now 7-d,2026-12-03T23:00:00+00:00,"Dec 4, 2026 at 7:00 AM",10
-bernie moreno,US,now 7-d,2026-12-04T00:00:00+00:00,"Dec 4, 2026 at 8:00 AM",7
-bernie moreno,US,now 7-d,2026-12-04T01:00:00+00:00,"Dec 4, 2026 at 9:00 AM",6
-bernie moreno,US,now 7-d,2026-12-04T02:00:00+00:00,"Dec 4, 2026 at 10:00 AM",10
-bernie moreno,US,now 7-d,2026-12-04T03:00:00+00:00,"Dec 4, 2026 at 11:00 AM",7
-bernie moreno,US,now 7-d,2026-12-04T12:00:00+00:00,"Dec 4, 2026 at 8:00 PM",9
-bernie moreno,US,now 7-d,2026-12-04T13:00:00+00:00,"Dec 4, 2026 at 9:00 PM",7
-bernie moreno,US,now 7-d,2026-12-04T14:00:00+00:00,"Dec 4, 2026 at 10:00 PM",6
-bernie moreno,US,now 7-d,2026-12-04T15:00:00+00:00,"Dec 4, 2026 at 11:00 PM",4
-bernie moreno,US,now 7-d,2026-12-04T16:00:00+00:00,"Dec 5, 2026 at 12:00 AM",4
-bernie moreno,US,now 7-d,2026-12-04T18:00:00+00:00,"Dec 5, 2026 at 2:00 AM",4
-bernie moreno,US,now 7-d,2026-12-04T19:00:00+00:00,"Dec 5, 2026 at 3:00 AM",5
-bernie moreno,US,now 7-d,2026-12-04T20:00:00+00:00,"Dec 5, 2026 at 4:00 AM",4
-bernie moreno,US,now 7-d,2026-12-04T22:00:00+00:00,"Dec 5, 2026 at 6:00 AM",4
-bernie moreno,US,now 7-d,2026-12-05T02:00:00+00:00,"Dec 5, 2026 at 10:00 AM",4
-bernie moreno,US,now 7-d,2026-12-05T16:00:00+00:00,"Dec 6, 2026 at 12:00 AM",5
-bernie moreno,US,now 7-d,2026-12-06T19:00:00+00:00,"Dec 7, 2026 at 3:00 AM",4
-bernie moreno,US,now 7-d,2026-12-06T23:00:00+00:00,"Dec 7, 2026 at 7:00 AM",3
-bernie moreno,US,now 7-d,2026-12-07T05:00:00+00:00,"Dec 7, 2026 at 1:00 PM",6
-bernie moreno,US,now 7-d,2026-12-07T17:00:00+00:00,"Dec 8, 2026 at 1:00 AM",4
-bernie moreno,US,now 7-d,2026-12-07T23:00:00+00:00,"Dec 8, 2026 at 7:00 AM",4
-bernie moreno,US,now 7-d,2026-12-08T03:00:00+00:00,"Dec 8, 2026 at 11:00 AM",4
-bernie moreno,US,now 7-d,2026-12-08T14:00:00+00:00,"Dec 8, 2026 at 10:00 PM",5
-bernie moreno,US,now 7-d,2026-12-08T15:00:00+00:00,"Dec 8, 2026 at 11:00 PM",4
-bernie moreno,US,now 7-d,2026-12-08T16:00:00+00:00,"Dec 9, 2026 at 12:00 AM",3
-bernie moreno,US,now 7-d,2026-12-08T17:00:00+00:00,"Dec 9, 2026 at 1:00 AM",3
-bernie moreno,US,now 7-d,2026-12-08T18:00:00+00:00,"Dec 9, 2026 at 2:00 AM",4
-bernie moreno,US,now 7-d,2026-12-08T19:00:00+00:00,"Dec 9, 2026 at 3:00 AM",5
-bernie moreno,US,now 7-d,2026-12-08T20:00:00+00:00,"Dec 9, 2026 at 4:00 AM",8
-bernie moreno,US,now 7-d,2026-12-08T21:00:00+00:00,"Dec 9, 2026 at 5:00 AM",6
-bernie moreno,US,now 7-d,2026-12-08T22:00:00+00:00,"Dec 9, 2026 at 6:00 AM",12
-bernie moreno,US,now 7-d,2026-12-08T23:00:00+00:00,"Dec 9, 2026 at 7:00 AM",21
-bernie moreno,US,now 7-d,2026-12-09T00:00:00+00:00,"Dec 9, 2026 at 8:00 AM",27
-bernie moreno,US,now 7-d,2026-12-09T01:00:00+00:00,"Dec 9, 2026 at 9:00 AM",26
-bernie moreno,US,now 7-d,2026-12-09T02:00:00+00:00,"Dec 9, 2026 at 10:00 AM",28
-bernie moreno,US,now 7-d,2026-12-09T03:00:00+00:00,"Dec 9, 2026 at 11:00 AM",24
-bernie moreno,US,now 7-d,2026-12-09T04:00:00+00:00,"Dec 9, 2026 at 12:00 PM",23
-bernie moreno,US,now 7-d,2026-12-09T05:00:00+00:00,"Dec 9, 2026 at 1:00 PM",20
-bernie moreno,US,now 7-d,2026-12-09T06:00:00+00:00,"Dec 9, 2026 at 2:00 PM",17
-bernie moreno,US,now 7-d,2026-12-09T07:00:00+00:00,"Dec 9, 2026 at 3:00 PM",18
-bernie moreno,US,now 7-d,2026-12-09T08:00:00+00:00,"Dec 9, 2026 at 4:00 PM",29
-bernie moreno,US,now 7-d,2026-12-09T09:00:00+00:00,"Dec 9, 2026 at 5:00 PM",20
-bernie moreno,US,now 7-d,2026-12-09T10:00:00+00:00,"Dec 9, 2026 at 6:00 PM",29
-bernie moreno,US,now 7-d,2026-12-09T11:00:00+00:00,"Dec 9, 2026 at 7:00 PM",100
+128 million powerball prize,US,now 7-d,2026-12-10T12:00:00+00:00,"Dec 10, 2026 at 8:00 PM",33
+128 million powerball prize,US,now 7-d,2026-12-10T13:00:00+00:00,"Dec 10, 2026 at 9:00 PM",86
+128 million powerball prize,US,now 7-d,2026-12-10T14:00:00+00:00,"Dec 10, 2026 at 10:00 PM",100
+"prince harry, duke of sussex",US,now 7-d,2026-12-03T14:00:00+00:00,"Dec 3, 2026 at 10:00 PM",5
+"prince harry, duke of sussex",US,now 7-d,2026-12-03T15:00:00+00:00,"Dec 3, 2026 at 11:00 PM",7
+"prince harry, duke of sussex",US,now 7-d,2026-12-03T16:00:00+00:00,"Dec 4, 2026 at 12:00 AM",11
+"prince harry, duke of sussex",US,now 7-d,2026-12-03T17:00:00+00:00,"Dec 4, 2026 at 1:00 AM",8
+"prince harry, duke of sussex",US,now 7-d,2026-12-03T18:00:00+00:00,"Dec 4, 2026 at 2:00 AM",7
+"prince harry, duke of sussex",US,now 7-d,2026-12-03T19:00:00+00:00,"Dec 4, 2026 at 3:00 AM",5
+"prince harry, duke of sussex",US,now 7-d,2026-12-03T20:00:00+00:00,"Dec 4, 2026 at 4:00 AM",4
+"prince harry, duke of sussex",US,now 7-d,2026-12-03T21:00:00+00:00,"Dec 4, 2026 at 5:00 AM",4
+"prince harry, duke of sussex",US,now 7-d,2026-12-03T22:00:00+00:00,"Dec 4, 2026 at 6:00 AM",5
+"prince harry, duke of sussex",US,now 7-d,2026-12-03T23:00:00+00:00,"Dec 4, 2026 at 7:00 AM",5
+"prince harry, duke of sussex",US,now 7-d,2026-12-04T00:00:00+00:00,"Dec 4, 2026 at 8:00 AM",4
+"prince harry, duke of sussex",US,now 7-d,2026-12-04T01:00:00+00:00,"Dec 4, 2026 at 9:00 AM",2
+"prince harry, duke of sussex",US,now 7-d,2026-12-04T13:00:00+00:00,"Dec 4, 2026 at 9:00 PM",5
+"prince harry, duke of sussex",US,now 7-d,2026-12-04T14:00:00+00:00,"Dec 4, 2026 at 10:00 PM",9
+"prince harry, duke of sussex",US,now 7-d,2026-12-04T15:00:00+00:00,"Dec 4, 2026 at 11:00 PM",8
+"prince harry, duke of sussex",US,now 7-d,2026-12-04T16:00:00+00:00,"Dec 5, 2026 at 12:00 AM",5
+"prince harry, duke of sussex",US,now 7-d,2026-12-04T17:00:00+00:00,"Dec 5, 2026 at 1:00 AM",3
+"prince harry, duke of sussex",US,now 7-d,2026-12-04T18:00:00+00:00,"Dec 5, 2026 at 2:00 AM",2
+"prince harry, duke of sussex",US,now 7-d,2026-12-04T20:00:00+00:00,"Dec 5, 2026 at 4:00 AM",2
+"prince harry, duke of sussex",US,now 7-d,2026-12-05T01:00:00+00:00,"Dec 5, 2026 at 9:00 AM",3
+"prince harry, duke of sussex",US,now 7-d,2026-12-05T02:00:00+00:00,"Dec 5, 2026 at 10:00 AM",2
+"prince harry, duke of sussex",US,now 7-d,2026-12-05T03:00:00+00:00,"Dec 5, 2026 at 11:00 AM",2
+"prince harry, duke of sussex",US,now 7-d,2026-12-05T13:00:00+00:00,"Dec 5, 2026 at 9:00 PM",5
+"prince harry, duke of sussex",US,now 7-d,2026-12-05T14:00:00+00:00,"Dec 5, 2026 at 10:00 PM",5
+"prince harry, duke of sussex",US,now 7-d,2026-12-05T15:00:00+00:00,"Dec 5, 2026 at 11:00 PM",3
+"prince harry, duke of sussex",US,now 7-d,2026-12-05T16:00:00+00:00,"Dec 6, 2026 at 12:00 AM",3
+"prince harry, duke of sussex",US,now 7-d,2026-12-05T17:00:00+00:00,"Dec 6, 2026 at 1:00 AM",3
+"prince harry, duke of sussex",US,now 7-d,2026-12-05T18:00:00+00:00,"Dec 6, 2026 at 2:00 AM",2
+"prince harry, duke of sussex",US,now 7-d,2026-12-05T19:00:00+00:00,"Dec 6, 2026 at 3:00 AM",3
+"prince harry, duke of sussex",US,now 7-d,2026-12-05T20:00:00+00:00,"Dec 6, 2026 at 4:00 AM",3
+"prince harry, duke of sussex",US,now 7-d,2026-12-05T21:00:00+00:00,"Dec 6, 2026 at 5:00 AM",2
+"prince harry, duke of sussex",US,now 7-d,2026-12-05T22:00:00+00:00,"Dec 6, 2026 at 6:00 AM",2
+"prince harry, duke of sussex",US,now 7-d,2026-12-05T23:00:00+00:00,"Dec 6, 2026 at 7:00 AM",2
+"prince harry, duke of sussex",US,now 7-d,2026-12-06T18:00:00+00:00,"Dec 7, 2026 at 2:00 AM",2
+"prince harry, duke of sussex",US,now 7-d,2026-12-06T19:00:00+00:00,"Dec 7, 2026 at 3:00 AM",2
+"prince harry, duke of sussex",US,now 7-d,2026-12-07T07:00:00+00:00,"Dec 7, 2026 at 3:00 PM",6
+"prince harry, duke of sussex",US,now 7-d,2026-12-07T08:00:00+00:00,"Dec 7, 2026 at 4:00 PM",21
+"prince harry, duke of sussex",US,now 7-d,2026-12-07T09:00:00+00:00,"Dec 7, 2026 at 5:00 PM",39
+"prince harry, duke of sussex",US,now 7-d,2026-12-07T10:00:00+00:00,"Dec 7, 2026 at 6:00 PM",85
+"prince harry, duke of sussex",US,now 7-d,2026-12-07T11:00:00+00:00,"Dec 7, 2026 at 7:00 PM",100
+"prince harry, duke of sussex",US,now 7-d,2026-12-07T12:00:00+00:00,"Dec 7, 2026 at 8:00 PM",81
+"prince harry, duke of sussex",US,now 7-d,2026-12-07T13:00:00+00:00,"Dec 7, 2026 at 9:00 PM",72
+"prince harry, duke of sussex",US,now 7-d,2026-12-07T14:00:00+00:00,"Dec 7, 2026 at 10:00 PM",54
+"prince harry, duke of sussex",US,now 7-d,2026-12-07T15:00:00+00:00,"Dec 7, 2026 at 11:00 PM",31
+"prince harry, duke of sussex",US,now 7-d,2026-12-07T16:00:00+00:00,"Dec 8, 2026 at 12:00 AM",23
+"prince harry, duke of sussex",US,now 7-d,2026-12-07T17:00:00+00:00,"Dec 8, 2026 at 1:00 AM",13
+"prince harry, duke of sussex",US,now 7-d,2026-12-07T18:00:00+00:00,"Dec 8, 2026 at 2:00 AM",11
+"prince harry, duke of sussex",US,now 7-d,2026-12-07T19:00:00+00:00,"Dec 8, 2026 at 3:00 AM",8
+"prince harry, duke of sussex",US,now 7-d,2026-12-07T20:00:00+00:00,"Dec 8, 2026 at 4:00 AM",6
+"prince harry, duke of sussex",US,now 7-d,2026-12-07T21:00:00+00:00,"Dec 8, 2026 at 5:00 AM",5
+"prince harry, duke of sussex",US,now 7-d,2026-12-07T22:00:00+00:00,"Dec 8, 2026 at 6:00 AM",4
+"prince harry, duke of sussex",US,now 7-d,2026-12-07T23:00:00+00:00,"Dec 8, 2026 at 7:00 AM",3
+"prince harry, duke of sussex",US,now 7-d,2026-12-08T00:00:00+00:00,"Dec 8, 2026 at 8:00 AM",5
+"prince harry, duke of sussex",US,now 7-d,2026-12-08T01:00:00+00:00,"Dec 8, 2026 at 9:00 AM",2
+"prince harry, duke of sussex",US,now 7-d,2026-12-08T02:00:00+00:00,"Dec 8, 2026 at 10:00 AM",3
+"prince harry, duke of sussex",US,now 7-d,2026-12-08T03:00:00+00:00,"Dec 8, 2026 at 11:00 AM",2
+"prince harry, duke of sussex",US,now 7-d,2026-12-08T04:00:00+00:00,"Dec 8, 2026 at 12:00 PM",3
+"prince harry, duke of sussex",US,now 7-d,2026-12-08T05:00:00+00:00,"Dec 8, 2026 at 1:00 PM",3
+"prince harry, duke of sussex",US,now 7-d,2026-12-08T12:00:00+00:00,"Dec 8, 2026 at 8:00 PM",7
+"prince harry, duke of sussex",US,now 7-d,2026-12-08T13:00:00+00:00,"Dec 8, 2026 at 9:00 PM",4
+"prince harry, duke of sussex",US,now 7-d,2026-12-08T14:00:00+00:00,"Dec 8, 2026 at 10:00 PM",5
+"prince harry, duke of sussex",US,now 7-d,2026-12-08T15:00:00+00:00,"Dec 8, 2026 at 11:00 PM",3
+"prince harry, duke of sussex",US,now 7-d,2026-12-08T16:00:00+00:00,"Dec 9, 2026 at 12:00 AM",2
+"prince harry, duke of sussex",US,now 7-d,2026-12-08T17:00:00+00:00,"Dec 9, 2026 at 1:00 AM",2
+"prince harry, duke of sussex",US,now 7-d,2026-12-08T19:00:00+00:00,"Dec 9, 2026 at 3:00 AM",2
+"prince harry, duke of sussex",US,now 7-d,2026-12-08T20:00:00+00:00,"Dec 9, 2026 at 4:00 AM",1
+"prince harry, duke of sussex",US,now 7-d,2026-12-08T21:00:00+00:00,"Dec 9, 2026 at 5:00 AM",2
+"prince harry, duke of sussex",US,now 7-d,2026-12-08T22:00:00+00:00,"Dec 9, 2026 at 6:00 AM",1
+"prince harry, duke of sussex",US,now 7-d,2026-12-08T23:00:00+00:00,"Dec 9, 2026 at 7:00 AM",2
+"prince harry, duke of sussex",US,now 7-d,2026-12-09T02:00:00+00:00,"Dec 9, 2026 at 10:00 AM",2
+"prince harry, duke of sussex",US,now 7-d,2026-12-09T03:00:00+00:00,"Dec 9, 2026 at 11:00 AM",4
+"prince harry, duke of sussex",US,now 7-d,2026-12-09T04:00:00+00:00,"Dec 9, 2026 at 12:00 PM",5
+"prince harry, duke of sussex",US,now 7-d,2026-12-09T05:00:00+00:00,"Dec 9, 2026 at 1:00 PM",7
+"prince harry, duke of sussex",US,now 7-d,2026-12-09T06:00:00+00:00,"Dec 9, 2026 at 2:00 PM",9
+"prince harry, duke of sussex",US,now 7-d,2026-12-09T07:00:00+00:00,"Dec 9, 2026 at 3:00 PM",13
+"prince harry, duke of sussex",US,now 7-d,2026-12-09T08:00:00+00:00,"Dec 9, 2026 at 4:00 PM",10
+"prince harry, duke of sussex",US,now 7-d,2026-12-09T09:00:00+00:00,"Dec 9, 2026 at 5:00 PM",10
+"prince harry, duke of sussex",US,now 7-d,2026-12-09T10:00:00+00:00,"Dec 9, 2026 at 6:00 PM",14
+"prince harry, duke of sussex",US,now 7-d,2026-12-09T11:00:00+00:00,"Dec 9, 2026 at 7:00 PM",26
+"prince harry, duke of sussex",US,now 7-d,2026-12-09T12:00:00+00:00,"Dec 9, 2026 at 8:00 PM",26
+"prince harry, duke of sussex",US,now 7-d,2026-12-09T13:00:00+00:00,"Dec 9, 2026 at 9:00 PM",28
+"prince harry, duke of sussex",US,now 7-d,2026-12-09T14:00:00+00:00,"Dec 9, 2026 at 10:00 PM",21
+"prince harry, duke of sussex",US,now 7-d,2026-12-09T15:00:00+00:00,"Dec 9, 2026 at 11:00 PM",17
+"prince harry, duke of sussex",US,now 7-d,2026-12-09T16:00:00+00:00,"Dec 10, 2026 at 12:00 AM",10
+"prince harry, duke of sussex",US,now 7-d,2026-12-09T17:00:00+00:00,"Dec 10, 2026 at 1:00 AM",10
+"prince harry, duke of sussex",US,now 7-d,2026-12-09T18:00:00+00:00,"Dec 10, 2026 at 2:00 AM",9
+"prince harry, duke of sussex",US,now 7-d,2026-12-09T19:00:00+00:00,"Dec 10, 2026 at 3:00 AM",10
+"prince harry, duke of sussex",US,now 7-d,2026-12-09T20:00:00+00:00,"Dec 10, 2026 at 4:00 AM",8
+"prince harry, duke of sussex",US,now 7-d,2026-12-09T21:00:00+00:00,"Dec 10, 2026 at 5:00 AM",8
+"prince harry, duke of sussex",US,now 7-d,2026-12-09T22:00:00+00:00,"Dec 10, 2026 at 6:00 AM",9
+"prince harry, duke of sussex",US,now 7-d,2026-12-09T23:00:00+00:00,"Dec 10, 2026 at 7:00 AM",10
+"prince harry, duke of sussex",US,now 7-d,2026-12-10T00:00:00+00:00,"Dec 10, 2026 at 8:00 AM",9
+"prince harry, duke of sussex",US,now 7-d,2026-12-10T01:00:00+00:00,"Dec 10, 2026 at 9:00 AM",12
+"prince harry, duke of sussex",US,now 7-d,2026-12-10T02:00:00+00:00,"Dec 10, 2026 at 10:00 AM",11
+"prince harry, duke of sussex",US,now 7-d,2026-12-10T03:00:00+00:00,"Dec 10, 2026 at 11:00 AM",9
+"prince harry, duke of sussex",US,now 7-d,2026-12-10T04:00:00+00:00,"Dec 10, 2026 at 12:00 PM",8
+"prince harry, duke of sussex",US,now 7-d,2026-12-10T05:00:00+00:00,"Dec 10, 2026 at 1:00 PM",5
+"prince harry, duke of sussex",US,now 7-d,2026-12-10T07:00:00+00:00,"Dec 10, 2026 at 3:00 PM",6
+"prince harry, duke of sussex",US,now 7-d,2026-12-10T08:00:00+00:00,"Dec 10, 2026 at 4:00 PM",10
+"prince harry, duke of sussex",US,now 7-d,2026-12-10T10:00:00+00:00,"Dec 10, 2026 at 6:00 PM",12
+"prince harry, duke of sussex",US,now 7-d,2026-12-10T11:00:00+00:00,"Dec 10, 2026 at 7:00 PM",15
+"prince harry, duke of sussex",US,now 7-d,2026-12-10T12:00:00+00:00,"Dec 10, 2026 at 8:00 PM",19
+"prince harry, duke of sussex",US,now 7-d,2026-12-10T13:00:00+00:00,"Dec 10, 2026 at 9:00 PM",20
+"prince harry, duke of sussex",US,now 7-d,2026-12-10T14:00:00+00:00,"Dec 10, 2026 at 10:00 PM",60
+lily collins,US,now 7-d,2026-12-03T14:00:00+00:00,"Dec 3, 2026 at 10:00 PM",4
+lily collins,US,now 7-d,2026-12-03T15:00:00+00:00,"Dec 3, 2026 at 11:00 PM",2
+lily collins,US,now 7-d,2026-12-03T17:00:00+00:00,"Dec 4, 2026 at 1:00 AM",3
+lily collins,US,now 7-d,2026-12-03T18:00:00+00:00,"Dec 4, 2026 at 2:00 AM",3
+lily collins,US,now 7-d,2026-12-03T19:00:00+00:00,"Dec 4, 2026 at 3:00 AM",3
+lily collins,US,now 7-d,2026-12-03T20:00:00+00:00,"Dec 4, 2026 at 4:00 AM",3
+lily collins,US,now 7-d,2026-12-03T21:00:00+00:00,"Dec 4, 2026 at 5:00 AM",2
+lily collins,US,now 7-d,2026-12-03T22:00:00+00:00,"Dec 4, 2026 at 6:00 AM",3
+lily collins,US,now 7-d,2026-12-03T23:00:00+00:00,"Dec 4, 2026 at 7:00 AM",3
+lily collins,US,now 7-d,2026-12-04T00:00:00+00:00,"Dec 4, 2026 at 8:00 AM",2
+lily collins,US,now 7-d,2026-12-04T01:00:00+00:00,"Dec 4, 2026 at 9:00 AM",4
+lily collins,US,now 7-d,2026-12-04T02:00:00+00:00,"Dec 4, 2026 at 10:00 AM",5
+lily collins,US,now 7-d,2026-12-04T03:00:00+00:00,"Dec 4, 2026 at 11:00 AM",5
+lily collins,US,now 7-d,2026-12-04T04:00:00+00:00,"Dec 4, 2026 at 12:00 PM",6
+lily collins,US,now 7-d,2026-12-04T05:00:00+00:00,"Dec 4, 2026 at 1:00 PM",8
+lily collins,US,now 7-d,2026-12-04T06:00:00+00:00,"Dec 4, 2026 at 2:00 PM",10
+lily collins,US,now 7-d,2026-12-04T07:00:00+00:00,"Dec 4, 2026 at 3:00 PM",9
+lily collins,US,now 7-d,2026-12-04T08:00:00+00:00,"Dec 4, 2026 at 4:00 PM",10
+lily collins,US,now 7-d,2026-12-04T11:00:00+00:00,"Dec 4, 2026 at 7:00 PM",8
+lily collins,US,now 7-d,2026-12-04T12:00:00+00:00,"Dec 4, 2026 at 8:00 PM",7
+lily collins,US,now 7-d,2026-12-04T13:00:00+00:00,"Dec 4, 2026 at 9:00 PM",4
+lily collins,US,now 7-d,2026-12-04T14:00:00+00:00,"Dec 4, 2026 at 10:00 PM",3
+lily collins,US,now 7-d,2026-12-04T15:00:00+00:00,"Dec 4, 2026 at 11:00 PM",3
+lily collins,US,now 7-d,2026-12-04T16:00:00+00:00,"Dec 5, 2026 at 12:00 AM",6
+lily collins,US,now 7-d,2026-12-04T17:00:00+00:00,"Dec 5, 2026 at 1:00 AM",7
+lily collins,US,now 7-d,2026-12-04T18:00:00+00:00,"Dec 5, 2026 at 2:00 AM",7
+lily collins,US,now 7-d,2026-12-04T19:00:00+00:00,"Dec 5, 2026 at 3:00 AM",8
+lily collins,US,now 7-d,2026-12-04T20:00:00+00:00,"Dec 5, 2026 at 4:00 AM",8
+lily collins,US,now 7-d,2026-12-04T21:00:00+00:00,"Dec 5, 2026 at 5:00 AM",9
+lily collins,US,now 7-d,2026-12-04T22:00:00+00:00,"Dec 5, 2026 at 6:00 AM",10
+lily collins,US,now 7-d,2026-12-04T23:00:00+00:00,"Dec 5, 2026 at 7:00 AM",11
+lily collins,US,now 7-d,2026-12-05T00:00:00+00:00,"Dec 5, 2026 at 8:00 AM",14
+lily collins,US,now 7-d,2026-12-05T01:00:00+00:00,"Dec 5, 2026 at 9:00 AM",15
+lily collins,US,now 7-d,2026-12-05T02:00:00+00:00,"Dec 5, 2026 at 10:00 AM",18
+lily collins,US,now 7-d,2026-12-05T03:00:00+00:00,"Dec 5, 2026 at 11:00 AM",20
+lily collins,US,now 7-d,2026-12-05T04:00:00+00:00,"Dec 5, 2026 at 12:00 PM",15
+lily collins,US,now 7-d,2026-12-05T05:00:00+00:00,"Dec 5, 2026 at 1:00 PM",18
+lily collins,US,now 7-d,2026-12-05T06:00:00+00:00,"Dec 5, 2026 at 2:00 PM",21
+lily collins,US,now 7-d,2026-12-05T07:00:00+00:00,"Dec 5, 2026 at 3:00 PM",16
+lily collins,US,now 7-d,2026-12-05T08:00:00+00:00,"Dec 5, 2026 at 4:00 PM",10
+lily collins,US,now 7-d,2026-12-05T09:00:00+00:00,"Dec 5, 2026 at 5:00 PM",16
+lily collins,US,now 7-d,2026-12-05T10:00:00+00:00,"Dec 5, 2026 at 6:00 PM",9
+lily collins,US,now 7-d,2026-12-05T11:00:00+00:00,"Dec 5, 2026 at 7:00 PM",10
+lily collins,US,now 7-d,2026-12-05T12:00:00+00:00,"Dec 5, 2026 at 8:00 PM",9
+lily collins,US,now 7-d,2026-12-05T13:00:00+00:00,"Dec 5, 2026 at 9:00 PM",11
+lily collins,US,now 7-d,2026-12-05T14:00:00+00:00,"Dec 5, 2026 at 10:00 PM",10
+lily collins,US,now 7-d,2026-12-05T15:00:00+00:00,"Dec 5, 2026 at 11:00 PM",8
+lily collins,US,now 7-d,2026-12-05T16:00:00+00:00,"Dec 6, 2026 at 12:00 AM",9
+lily collins,US,now 7-d,2026-12-05T17:00:00+00:00,"Dec 6, 2026 at 1:00 AM",9
+lily collins,US,now 7-d,2026-12-05T18:00:00+00:00,"Dec 6, 2026 at 2:00 AM",10
+lily collins,US,now 7-d,2026-12-05T19:00:00+00:00,"Dec 6, 2026 at 3:00 AM",8
+lily collins,US,now 7-d,2026-12-05T20:00:00+00:00,"Dec 6, 2026 at 4:00 AM",10
+lily collins,US,now 7-d,2026-12-05T21:00:00+00:00,"Dec 6, 2026 at 5:00 AM",8
+lily collins,US,now 7-d,2026-12-05T22:00:00+00:00,"Dec 6, 2026 at 6:00 AM",9
+lily collins,US,now 7-d,2026-12-05T23:00:00+00:00,"Dec 6, 2026 at 7:00 AM",10
+lily collins,US,now 7-d,2026-12-06T00:00:00+00:00,"Dec 6, 2026 at 8:00 AM",10
+lily collins,US,now 7-d,2026-12-06T01:00:00+00:00,"Dec 6, 2026 at 9:00 AM",10
+lily collins,US,now 7-d,2026-12-06T02:00:00+00:00,"Dec 6, 2026 at 10:00 AM",11
+lily collins,US,now 7-d,2026-12-06T03:00:00+00:00,"Dec 6, 2026 at 11:00 AM",12
+lily collins,US,now 7-d,2026-12-06T04:00:00+00:00,"Dec 6, 2026 at 12:00 PM",11
+lily collins,US,now 7-d,2026-12-06T05:00:00+00:00,"Dec 6, 2026 at 1:00 PM",15
+lily collins,US,now 7-d,2026-12-06T06:00:00+00:00,"Dec 6, 2026 at 2:00 PM",10
+lily collins,US,now 7-d,2026-12-06T07:00:00+00:00,"Dec 6, 2026 at 3:00 PM",14
+lily collins,US,now 7-d,2026-12-06T08:00:00+00:00,"Dec 6, 2026 at 4:00 PM",9
+lily collins,US,now 7-d,2026-12-06T09:00:00+00:00,"Dec 6, 2026 at 5:00 PM",11
+lily collins,US,now 7-d,2026-12-06T10:00:00+00:00,"Dec 6, 2026 at 6:00 PM",13
+lily collins,US,now 7-d,2026-12-06T11:00:00+00:00,"Dec 6, 2026 at 7:00 PM",11
+lily collins,US,now 7-d,2026-12-06T12:00:00+00:00,"Dec 6, 2026 at 8:00 PM",9
+lily collins,US,now 7-d,2026-12-06T13:00:00+00:00,"Dec 6, 2026 at 9:00 PM",6
+lily collins,US,now 7-d,2026-12-06T14:00:00+00:00,"Dec 6, 2026 at 10:00 PM",8
+lily collins,US,now 7-d,2026-12-06T15:00:00+00:00,"Dec 6, 2026 at 11:00 PM",7
+lily collins,US,now 7-d,2026-12-06T16:00:00+00:00,"Dec 7, 2026 at 12:00 AM",7
+lily collins,US,now 7-d,2026-12-06T17:00:00+00:00,"Dec 7, 2026 at 1:00 AM",5
+lily collins,US,now 7-d,2026-12-06T18:00:00+00:00,"Dec 7, 2026 at 2:00 AM",6
+lily collins,US,now 7-d,2026-12-06T19:00:00+00:00,"Dec 7, 2026 at 3:00 AM",5
+lily collins,US,now 7-d,2026-12-06T20:00:00+00:00,"Dec 7, 2026 at 4:00 AM",5
+lily collins,US,now 7-d,2026-12-06T21:00:00+00:00,"Dec 7, 2026 at 5:00 AM",5
+lily collins,US,now 7-d,2026-12-06T22:00:00+00:00,"Dec 7, 2026 at 6:00 AM",5
+lily collins,US,now 7-d,2026-12-06T23:00:00+00:00,"Dec 7, 2026 at 7:00 AM",6
+lily collins,US,now 7-d,2026-12-07T00:00:00+00:00,"Dec 7, 2026 at 8:00 AM",6
+lily collins,US,now 7-d,2026-12-07T01:00:00+00:00,"Dec 7, 2026 at 9:00 AM",7
+lily collins,US,now 7-d,2026-12-07T02:00:00+00:00,"Dec 7, 2026 at 10:00 AM",10
+lily collins,US,now 7-d,2026-12-07T03:00:00+00:00,"Dec 7, 2026 at 11:00 AM",9
+lily collins,US,now 7-d,2026-12-07T04:00:00+00:00,"Dec 7, 2026 at 12:00 PM",9
+lily collins,US,now 7-d,2026-12-07T05:00:00+00:00,"Dec 7, 2026 at 1:00 PM",6
+lily collins,US,now 7-d,2026-12-07T06:00:00+00:00,"Dec 7, 2026 at 2:00 PM",8
+lily collins,US,now 7-d,2026-12-07T07:00:00+00:00,"Dec 7, 2026 at 3:00 PM",6
+lily collins,US,now 7-d,2026-12-07T09:00:00+00:00,"Dec 7, 2026 at 5:00 PM",8
+lily collins,US,now 7-d,2026-12-07T10:00:00+00:00,"Dec 7, 2026 at 6:00 PM",7
+lily collins,US,now 7-d,2026-12-07T11:00:00+00:00,"Dec 7, 2026 at 7:00 PM",6
+lily collins,US,now 7-d,2026-12-07T12:00:00+00:00,"Dec 7, 2026 at 8:00 PM",15
+lily collins,US,now 7-d,2026-12-07T13:00:00+00:00,"Dec 7, 2026 at 9:00 PM",15
+lily collins,US,now 7-d,2026-12-07T14:00:00+00:00,"Dec 7, 2026 at 10:00 PM",10
+lily collins,US,now 7-d,2026-12-07T15:00:00+00:00,"Dec 7, 2026 at 11:00 PM",7
+lily collins,US,now 7-d,2026-12-07T16:00:00+00:00,"Dec 8, 2026 at 12:00 AM",6
+lily collins,US,now 7-d,2026-12-07T17:00:00+00:00,"Dec 8, 2026 at 1:00 AM",4
+lily collins,US,now 7-d,2026-12-07T18:00:00+00:00,"Dec 8, 2026 at 2:00 AM",8
+lily collins,US,now 7-d,2026-12-07T19:00:00+00:00,"Dec 8, 2026 at 3:00 AM",5
+lily collins,US,now 7-d,2026-12-07T20:00:00+00:00,"Dec 8, 2026 at 4:00 AM",5
+lily collins,US,now 7-d,2026-12-07T21:00:00+00:00,"Dec 8, 2026 at 5:00 AM",4
+lily collins,US,now 7-d,2026-12-07T22:00:00+00:00,"Dec 8, 2026 at 6:00 AM",4
+lily collins,US,now 7-d,2026-12-07T23:00:00+00:00,"Dec 8, 2026 at 7:00 AM",6
+lily collins,US,now 7-d,2026-12-08T00:00:00+00:00,"Dec 8, 2026 at 8:00 AM",7
+lily collins,US,now 7-d,2026-12-08T01:00:00+00:00,"Dec 8, 2026 at 9:00 AM",6
+lily collins,US,now 7-d,2026-12-08T02:00:00+00:00,"Dec 8, 2026 at 10:00 AM",8
+lily collins,US,now 7-d,2026-12-08T03:00:00+00:00,"Dec 8, 2026 at 11:00 AM",8
+lily collins,US,now 7-d,2026-12-08T04:00:00+00:00,"Dec 8, 2026 at 12:00 PM",7
+lily collins,US,now 7-d,2026-12-08T05:00:00+00:00,"Dec 8, 2026 at 1:00 PM",9
+lily collins,US,now 7-d,2026-12-08T06:00:00+00:00,"Dec 8, 2026 at 2:00 PM",17
+lily collins,US,now 7-d,2026-12-08T07:00:00+00:00,"Dec 8, 2026 at 3:00 PM",8
+lily collins,US,now 7-d,2026-12-08T08:00:00+00:00,"Dec 8, 2026 at 4:00 PM",8
+lily collins,US,now 7-d,2026-12-08T10:00:00+00:00,"Dec 8, 2026 at 6:00 PM",7
+lily collins,US,now 7-d,2026-12-08T11:00:00+00:00,"Dec 8, 2026 at 7:00 PM",5
+lily collins,US,now 7-d,2026-12-08T12:00:00+00:00,"Dec 8, 2026 at 8:00 PM",6
+lily collins,US,now 7-d,2026-12-08T13:00:00+00:00,"Dec 8, 2026 at 9:00 PM",6
+lily collins,US,now 7-d,2026-12-08T14:00:00+00:00,"Dec 8, 2026 at 10:00 PM",5
+lily collins,US,now 7-d,2026-12-08T15:00:00+00:00,"Dec 8, 2026 at 11:00 PM",3
+lily collins,US,now 7-d,2026-12-08T16:00:00+00:00,"Dec 9, 2026 at 12:00 AM",4
+lily collins,US,now 7-d,2026-12-08T17:00:00+00:00,"Dec 9, 2026 at 1:00 AM",3
+lily collins,US,now 7-d,2026-12-08T18:00:00+00:00,"Dec 9, 2026 at 2:00 AM",4
+lily collins,US,now 7-d,2026-12-08T19:00:00+00:00,"Dec 9, 2026 at 3:00 AM",5
+lily collins,US,now 7-d,2026-12-08T20:00:00+00:00,"Dec 9, 2026 at 4:00 AM",5
+lily collins,US,now 7-d,2026-12-08T21:00:00+00:00,"Dec 9, 2026 at 5:00 AM",5
+lily collins,US,now 7-d,2026-12-08T22:00:00+00:00,"Dec 9, 2026 at 6:00 AM",5
+lily collins,US,now 7-d,2026-12-08T23:00:00+00:00,"Dec 9, 2026 at 7:00 AM",6
+lily collins,US,now 7-d,2026-12-09T00:00:00+00:00,"Dec 9, 2026 at 8:00 AM",7
+lily collins,US,now 7-d,2026-12-09T01:00:00+00:00,"Dec 9, 2026 at 9:00 AM",100
+lily collins,US,now 7-d,2026-12-09T02:00:00+00:00,"Dec 9, 2026 at 10:00 AM",44
+lily collins,US,now 7-d,2026-12-09T03:00:00+00:00,"Dec 9, 2026 at 11:00 AM",20
+lily collins,US,now 7-d,2026-12-09T04:00:00+00:00,"Dec 9, 2026 at 12:00 PM",42
+lily collins,US,now 7-d,2026-12-09T05:00:00+00:00,"Dec 9, 2026 at 1:00 PM",31
+lily collins,US,now 7-d,2026-12-09T06:00:00+00:00,"Dec 9, 2026 at 2:00 PM",26
+lily collins,US,now 7-d,2026-12-09T07:00:00+00:00,"Dec 9, 2026 at 3:00 PM",20
+lily collins,US,now 7-d,2026-12-09T08:00:00+00:00,"Dec 9, 2026 at 4:00 PM",13
+lily collins,US,now 7-d,2026-12-09T09:00:00+00:00,"Dec 9, 2026 at 5:00 PM",8
+lily collins,US,now 7-d,2026-12-09T10:00:00+00:00,"Dec 9, 2026 at 6:00 PM",13
+lily collins,US,now 7-d,2026-12-09T11:00:00+00:00,"Dec 9, 2026 at 7:00 PM",12
+lily collins,US,now 7-d,2026-12-09T12:00:00+00:00,"Dec 9, 2026 at 8:00 PM",15
+lily collins,US,now 7-d,2026-12-09T13:00:00+00:00,"Dec 9, 2026 at 9:00 PM",14
+lily collins,US,now 7-d,2026-12-09T14:00:00+00:00,"Dec 9, 2026 at 10:00 PM",12
+lily collins,US,now 7-d,2026-12-09T15:00:00+00:00,"Dec 9, 2026 at 11:00 PM",9
+lily collins,US,now 7-d,2026-12-09T16:00:00+00:00,"Dec 10, 2026 at 12:00 AM",6
+lily collins,US,now 7-d,2026-12-09T17:00:00+00:00,"Dec 10, 2026 at 1:00 AM",8
+lily collins,US,now 7-d,2026-12-09T18:00:00+00:00,"Dec 10, 2026 at 2:00 AM",8
+lily collins,US,now 7-d,2026-12-09T19:00:00+00:00,"Dec 10, 2026 at 3:00 AM",7
+lily collins,US,now 7-d,2026-12-09T20:00:00+00:00,"Dec 10, 2026 at 4:00 AM",9
+lily collins,US,now 7-d,2026-12-09T21:00:00+00:00,"Dec 10, 2026 at 5:00 AM",9
+lily collins,US,now 7-d,2026-12-09T22:00:00+00:00,"Dec 10, 2026 at 6:00 AM",11
+lily collins,US,now 7-d,2026-12-09T23:00:00+00:00,"Dec 10, 2026 at 7:00 AM",13
+lily collins,US,now 7-d,2026-12-10T00:00:00+00:00,"Dec 10, 2026 at 8:00 AM",18
+lily collins,US,now 7-d,2026-12-10T01:00:00+00:00,"Dec 10, 2026 at 9:00 AM",17
+lily collins,US,now 7-d,2026-12-10T02:00:00+00:00,"Dec 10, 2026 at 10:00 AM",19
+lily collins,US,now 7-d,2026-12-10T03:00:00+00:00,"Dec 10, 2026 at 11:00 AM",21
+lily collins,US,now 7-d,2026-12-10T04:00:00+00:00,"Dec 10, 2026 at 12:00 PM",17
+lily collins,US,now 7-d,2026-12-10T05:00:00+00:00,"Dec 10, 2026 at 1:00 PM",21
+lily collins,US,now 7-d,2026-12-10T06:00:00+00:00,"Dec 10, 2026 at 2:00 PM",20
+lily collins,US,now 7-d,2026-12-10T07:00:00+00:00,"Dec 10, 2026 at 3:00 PM",20
+lily collins,US,now 7-d,2026-12-10T08:00:00+00:00,"Dec 10, 2026 at 4:00 PM",16
+lily collins,US,now 7-d,2026-12-10T09:00:00+00:00,"Dec 10, 2026 at 5:00 PM",9
+lily collins,US,now 7-d,2026-12-10T10:00:00+00:00,"Dec 10, 2026 at 6:00 PM",9
+lily collins,US,now 7-d,2026-12-10T11:00:00+00:00,"Dec 10, 2026 at 7:00 PM",14
+lily collins,US,now 7-d,2026-12-10T12:00:00+00:00,"Dec 10, 2026 at 8:00 PM",10
+lily collins,US,now 7-d,2026-12-10T13:00:00+00:00,"Dec 10, 2026 at 9:00 PM",54
+lily collins,US,now 7-d,2026-12-10T14:00:00+00:00,"Dec 10, 2026 at 10:00 PM",27
+jack osbourne,US,now 7-d,2026-12-03T19:00:00+00:00,"Dec 4, 2026 at 3:00 AM",4
+jack osbourne,US,now 7-d,2026-12-03T22:00:00+00:00,"Dec 4, 2026 at 6:00 AM",4
+jack osbourne,US,now 7-d,2026-12-04T01:00:00+00:00,"Dec 4, 2026 at 9:00 AM",4
+jack osbourne,US,now 7-d,2026-12-04T02:00:00+00:00,"Dec 4, 2026 at 10:00 AM",4
+jack osbourne,US,now 7-d,2026-12-04T03:00:00+00:00,"Dec 4, 2026 at 11:00 AM",9
+jack osbourne,US,now 7-d,2026-12-04T18:00:00+00:00,"Dec 5, 2026 at 2:00 AM",5
+jack osbourne,US,now 7-d,2026-12-04T20:00:00+00:00,"Dec 5, 2026 at 4:00 AM",5
+jack osbourne,US,now 7-d,2026-12-04T21:00:00+00:00,"Dec 5, 2026 at 5:00 AM",6
+jack osbourne,US,now 7-d,2026-12-04T22:00:00+00:00,"Dec 5, 2026 at 6:00 AM",9
+jack osbourne,US,now 7-d,2026-12-04T23:00:00+00:00,"Dec 5, 2026 at 7:00 AM",10
+jack osbourne,US,now 7-d,2026-12-05T00:00:00+00:00,"Dec 5, 2026 at 8:00 AM",7
+jack osbourne,US,now 7-d,2026-12-05T01:00:00+00:00,"Dec 5, 2026 at 9:00 AM",8
+jack osbourne,US,now 7-d,2026-12-05T02:00:00+00:00,"Dec 5, 2026 at 10:00 AM",9
+jack osbourne,US,now 7-d,2026-12-05T03:00:00+00:00,"Dec 5, 2026 at 11:00 AM",10
+jack osbourne,US,now 7-d,2026-12-05T04:00:00+00:00,"Dec 5, 2026 at 12:00 PM",11
+jack osbourne,US,now 7-d,2026-12-05T05:00:00+00:00,"Dec 5, 2026 at 1:00 PM",12
+jack osbourne,US,now 7-d,2026-12-05T06:00:00+00:00,"Dec 5, 2026 at 2:00 PM",13
+jack osbourne,US,now 7-d,2026-12-05T13:00:00+00:00,"Dec 5, 2026 at 9:00 PM",10
+jack osbourne,US,now 7-d,2026-12-05T14:00:00+00:00,"Dec 5, 2026 at 10:00 PM",8
+jack osbourne,US,now 7-d,2026-12-05T16:00:00+00:00,"Dec 6, 2026 at 12:00 AM",7
+jack osbourne,US,now 7-d,2026-12-05T17:00:00+00:00,"Dec 6, 2026 at 1:00 AM",4
+jack osbourne,US,now 7-d,2026-12-05T18:00:00+00:00,"Dec 6, 2026 at 2:00 AM",6
+jack osbourne,US,now 7-d,2026-12-05T19:00:00+00:00,"Dec 6, 2026 at 3:00 AM",6
+jack osbourne,US,now 7-d,2026-12-05T20:00:00+00:00,"Dec 6, 2026 at 4:00 AM",4
+jack osbourne,US,now 7-d,2026-12-05T21:00:00+00:00,"Dec 6, 2026 at 5:00 AM",4
+jack osbourne,US,now 7-d,2026-12-06T01:00:00+00:00,"Dec 6, 2026 at 9:00 AM",7
+jack osbourne,US,now 7-d,2026-12-06T02:00:00+00:00,"Dec 6, 2026 at 10:00 AM",4
+jack osbourne,US,now 7-d,2026-12-06T03:00:00+00:00,"Dec 6, 2026 at 11:00 AM",5
+jack osbourne,US,now 7-d,2026-12-06T19:00:00+00:00,"Dec 7, 2026 at 3:00 AM",4
+jack osbourne,US,now 7-d,2026-12-06T20:00:00+00:00,"Dec 7, 2026 at 4:00 AM",4
+jack osbourne,US,now 7-d,2026-12-06T21:00:00+00:00,"Dec 7, 2026 at 5:00 AM",4
+jack osbourne,US,now 7-d,2026-12-06T23:00:00+00:00,"Dec 7, 2026 at 7:00 AM",8
+jack osbourne,US,now 7-d,2026-12-07T00:00:00+00:00,"Dec 7, 2026 at 8:00 AM",6
+jack osbourne,US,now 7-d,2026-12-07T01:00:00+00:00,"Dec 7, 2026 at 9:00 AM",7
+jack osbourne,US,now 7-d,2026-12-07T02:00:00+00:00,"Dec 7, 2026 at 10:00 AM",9
+jack osbourne,US,now 7-d,2026-12-07T03:00:00+00:00,"Dec 7, 2026 at 11:00 AM",7
+jack osbourne,US,now 7-d,2026-12-08T02:00:00+00:00,"Dec 8, 2026 at 10:00 AM",4
+jack osbourne,US,now 7-d,2026-12-08T03:00:00+00:00,"Dec 8, 2026 at 11:00 AM",5
+jack osbourne,US,now 7-d,2026-12-09T01:00:00+00:00,"Dec 9, 2026 at 9:00 AM",4
+jack osbourne,US,now 7-d,2026-12-09T12:00:00+00:00,"Dec 9, 2026 at 8:00 PM",14
+jack osbourne,US,now 7-d,2026-12-09T13:00:00+00:00,"Dec 9, 2026 at 9:00 PM",9
+jack osbourne,US,now 7-d,2026-12-09T14:00:00+00:00,"Dec 9, 2026 at 10:00 PM",6
+jack osbourne,US,now 7-d,2026-12-09T15:00:00+00:00,"Dec 9, 2026 at 11:00 PM",5
+jack osbourne,US,now 7-d,2026-12-09T16:00:00+00:00,"Dec 10, 2026 at 12:00 AM",15
+jack osbourne,US,now 7-d,2026-12-09T17:00:00+00:00,"Dec 10, 2026 at 1:00 AM",15
+jack osbourne,US,now 7-d,2026-12-09T18:00:00+00:00,"Dec 10, 2026 at 2:00 AM",15
+jack osbourne,US,now 7-d,2026-12-09T19:00:00+00:00,"Dec 10, 2026 at 3:00 AM",8
+jack osbourne,US,now 7-d,2026-12-09T20:00:00+00:00,"Dec 10, 2026 at 4:00 AM",6
+jack osbourne,US,now 7-d,2026-12-09T21:00:00+00:00,"Dec 10, 2026 at 5:00 AM",7
+jack osbourne,US,now 7-d,2026-12-09T22:00:00+00:00,"Dec 10, 2026 at 6:00 AM",6
+jack osbourne,US,now 7-d,2026-12-09T23:00:00+00:00,"Dec 10, 2026 at 7:00 AM",10
+jack osbourne,US,now 7-d,2026-12-10T00:00:00+00:00,"Dec 10, 2026 at 8:00 AM",6
+jack osbourne,US,now 7-d,2026-12-10T01:00:00+00:00,"Dec 10, 2026 at 9:00 AM",6
+jack osbourne,US,now 7-d,2026-12-10T02:00:00+00:00,"Dec 10, 2026 at 10:00 AM",6
+jack osbourne,US,now 7-d,2026-12-10T03:00:00+00:00,"Dec 10, 2026 at 11:00 AM",11
+jack osbourne,US,now 7-d,2026-12-10T04:00:00+00:00,"Dec 10, 2026 at 12:00 PM",11
+jack osbourne,US,now 7-d,2026-12-10T05:00:00+00:00,"Dec 10, 2026 at 1:00 PM",8
+jack osbourne,US,now 7-d,2026-12-10T11:00:00+00:00,"Dec 10, 2026 at 7:00 PM",24
+jack osbourne,US,now 7-d,2026-12-10T12:00:00+00:00,"Dec 10, 2026 at 8:00 PM",45
+jack osbourne,US,now 7-d,2026-12-10T13:00:00+00:00,"Dec 10, 2026 at 9:00 PM",100
+jack osbourne,US,now 7-d,2026-12-10T14:00:00+00:00,"Dec 10, 2026 at 10:00 PM",91
