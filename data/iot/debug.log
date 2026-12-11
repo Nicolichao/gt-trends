@@ -1,24 +1,27 @@
 预热首页 HTTP 200，cookies=['NID']
-HK 关键词: ['黎美嫻', '周亦卿', '莫 雷 拉', 'wtt']
-explore[黎美嫻] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 黎美嫻: 6 点, 峰值 100
-explore[周亦卿] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 周亦卿: 5 点, 峰值 100
-explore[莫 雷 拉] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 莫 雷 拉: 29 点, 峰值 100
-explore[wtt] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK wtt: 121 点, 峰值 100
-写出 data/iot/HK-2026-12-10.csv (161 行)
-写出 data/iot/latest-hk.csv (161 行)
-US 关键词: ['128 million powerball prize', 'prince harry, duke of sussex', 'lily collins', 'jack osbourne']
-explore[128 million powerball prize] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 128 million powerball prize: 3 点, 峰值 100
-explore[prince harry, duke of sussex] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK prince harry, duke of sussex: 104 点, 峰值 100
-explore[lily collins] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK lily collins: 164 点, 峰值 100
-explore[jack osbourne] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK jack osbourne: 61 点, 峰值 100
-写出 data/iot/US-2026-12-10.csv (332 行)
-写出 data/iot/latest-us.csv (332 行)
-完成，共 493 行
+HK 关键词: ['玫瑰戰爭', '羅鷹石', '律師', 'mirror']
+explore[玫瑰戰爭] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+multiline[玫瑰戰爭] HTTP 429 限流，等 45s 重试
+OK 玫瑰戰爭: 141 点, 峰值 100
+explore[羅鷹石] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+multiline[羅鷹石] HTTP 429 限流，等 45s 重试
+OK 羅鷹石: 3 点, 峰值 100
+explore[律師] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 律師: 142 点, 峰值 100
+explore[mirror] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+multiline[mirror] HTTP 429 限流，等 45s 重试
+OK mirror: 140 点, 峰值 100
+写出 data/iot/HK-2026-12-11.csv (426 行)
+写出 data/iot/latest-hk.csv (426 行)
+US 关键词: ['matt patricia', 'find my app police raid', 'al kholood vs al-hilal', 'passport data']
+explore[matt patricia] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK matt patricia: 20 点, 峰值 100
+explore[find my app police raid] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK find my app police raid: 3 点, 峰值 100
+explore[al kholood vs al-hilal] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK al kholood vs al-hilal: 3 点, 峰值 100
+explore[passport data] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK passport data: 16 点, 峰值 100
+写出 data/iot/US-2026-12-11.csv (42 行)
+写出 data/iot/latest-us.csv (42 行)
+完成，共 468 行
