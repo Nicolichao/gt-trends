@@ -1,27 +1,24 @@
 预热首页 HTTP 200，cookies=['NID']
-HK 关键词: ['玫瑰戰爭', '羅鷹石', '律師', 'mirror']
-explore[玫瑰戰爭] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-multiline[玫瑰戰爭] HTTP 429 限流，等 45s 重试
-OK 玫瑰戰爭: 141 点, 峰值 100
-explore[羅鷹石] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-multiline[羅鷹石] HTTP 429 限流，等 45s 重试
-OK 羅鷹石: 3 点, 峰值 100
-explore[律師] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 律師: 142 点, 峰值 100
-explore[mirror] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-multiline[mirror] HTTP 429 限流，等 45s 重试
-OK mirror: 140 点, 峰值 100
-写出 data/iot/HK-2026-12-11.csv (426 行)
-写出 data/iot/latest-hk.csv (426 行)
-US 关键词: ['matt patricia', 'find my app police raid', 'al kholood vs al-hilal', 'passport data']
-explore[matt patricia] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK matt patricia: 20 点, 峰值 100
-explore[find my app police raid] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK find my app police raid: 3 点, 峰值 100
-explore[al kholood vs al-hilal] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK al kholood vs al-hilal: 3 点, 峰值 100
-explore[passport data] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK passport data: 16 点, 峰值 100
-写出 data/iot/US-2026-12-11.csv (42 行)
-写出 data/iot/latest-us.csv (42 行)
-完成，共 468 行
+HK 关键词: ['利物浦對里茲聯', '女神 配對 計劃 2', 'cuaca besok', '67']
+explore[利物浦對里茲聯] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 利物浦對里茲聯: 2 点, 峰值 100
+explore[女神 配對 計劃 2] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 女神 配對 計劃 2: 81 点, 峰值 100
+explore[cuaca besok] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK cuaca besok: 31 点, 峰值 100
+explore[67] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 67: 118 点, 峰值 100
+写出 data/iot/HK-2026-12-12.csv (232 行)
+写出 data/iot/latest-hk.csv (232 行)
+US 关键词: ['villarreal - rayo vallecano', 'gta 6 losing metacritic record', 'covid-19', 'gma deals and steals']
+explore[villarreal - rayo vallecano] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK villarreal - rayo vallecano: 10 点, 峰值 100
+explore[gta 6 losing metacritic record] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK gta 6 losing metacritic record: 4 点, 峰值 100
+explore[covid-19] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK covid-19: 168 点, 峰值 100
+explore[gma deals and steals] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK gma deals and steals: 143 点, 峰值 100
+写出 data/iot/US-2026-12-12.csv (325 行)
+写出 data/iot/latest-us.csv (325 行)
+完成，共 557 行
