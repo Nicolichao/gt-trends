@@ -1,24 +1,24 @@
 预热首页 HTTP 200，cookies=['NID']
-HK 关键词: ['利物浦對里茲聯', '女神 配對 計劃 2', 'cuaca besok', '67']
-explore[利物浦對里茲聯] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 利物浦對里茲聯: 2 点, 峰值 100
-explore[女神 配對 計劃 2] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 女神 配對 計劃 2: 81 点, 峰值 100
-explore[cuaca besok] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK cuaca besok: 31 点, 峰值 100
-explore[67] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 67: 118 点, 峰值 100
-写出 data/iot/HK-2026-12-12.csv (232 行)
-写出 data/iot/latest-hk.csv (232 行)
-US 关键词: ['villarreal - rayo vallecano', 'gta 6 losing metacritic record', 'covid-19', 'gma deals and steals']
-explore[villarreal - rayo vallecano] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK villarreal - rayo vallecano: 10 点, 峰值 100
-explore[gta 6 losing metacritic record] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK gta 6 losing metacritic record: 4 点, 峰值 100
-explore[covid-19] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK covid-19: 168 点, 峰值 100
-explore[gma deals and steals] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK gma deals and steals: 143 点, 峰值 100
-写出 data/iot/US-2026-12-12.csv (325 行)
-写出 data/iot/latest-us.csv (325 行)
-完成，共 557 行
+HK 关键词: ['明天的天氣', 'weather tomorrow', '陳星妤', '兵工廠對伯恩茅斯']
+explore[明天的天氣] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 明天的天氣: 90 点, 峰值 100
+explore[weather tomorrow] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK weather tomorrow: 97 点, 峰值 100
+explore[陳星妤] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 陳星妤: 40 点, 峰值 100
+explore[兵工廠對伯恩茅斯] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 兵工廠對伯恩茅斯: 1 点, 峰值 100
+写出 data/iot/HK-2026-12-13.csv (228 行)
+写出 data/iot/latest-hk.csv (228 行)
+US 关键词: ['arnold schwarzenegger', 'atletico madrid', 'geminids', 'inter vs torino']
+explore[arnold schwarzenegger] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK arnold schwarzenegger: 169 点, 峰值 100
+explore[atletico madrid] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK atletico madrid: 164 点, 峰值 100
+explore[geminids] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK geminids: 162 点, 峰值 100
+explore[inter vs torino] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK inter vs torino: 13 点, 峰值 100
+写出 data/iot/US-2026-12-13.csv (508 行)
+写出 data/iot/latest-us.csv (508 行)
+完成，共 736 行
