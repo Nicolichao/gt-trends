@@ -1,509 +1,452 @@
 keyword,geo,timeframe,point_time,formatted_time,value
-arnold schwarzenegger,US,now 7-d,2026-12-06T13:00:00+00:00,"Dec 6, 2026 at 9:00 PM",27
-arnold schwarzenegger,US,now 7-d,2026-12-06T14:00:00+00:00,"Dec 6, 2026 at 10:00 PM",27
-arnold schwarzenegger,US,now 7-d,2026-12-06T15:00:00+00:00,"Dec 6, 2026 at 11:00 PM",30
-arnold schwarzenegger,US,now 7-d,2026-12-06T16:00:00+00:00,"Dec 7, 2026 at 12:00 AM",30
-arnold schwarzenegger,US,now 7-d,2026-12-06T17:00:00+00:00,"Dec 7, 2026 at 1:00 AM",26
-arnold schwarzenegger,US,now 7-d,2026-12-06T18:00:00+00:00,"Dec 7, 2026 at 2:00 AM",30
-arnold schwarzenegger,US,now 7-d,2026-12-06T19:00:00+00:00,"Dec 7, 2026 at 3:00 AM",32
-arnold schwarzenegger,US,now 7-d,2026-12-06T20:00:00+00:00,"Dec 7, 2026 at 4:00 AM",27
-arnold schwarzenegger,US,now 7-d,2026-12-06T21:00:00+00:00,"Dec 7, 2026 at 5:00 AM",29
-arnold schwarzenegger,US,now 7-d,2026-12-06T22:00:00+00:00,"Dec 7, 2026 at 6:00 AM",84
-arnold schwarzenegger,US,now 7-d,2026-12-06T23:00:00+00:00,"Dec 7, 2026 at 7:00 AM",49
-arnold schwarzenegger,US,now 7-d,2026-12-07T00:00:00+00:00,"Dec 7, 2026 at 8:00 AM",58
-arnold schwarzenegger,US,now 7-d,2026-12-07T01:00:00+00:00,"Dec 7, 2026 at 9:00 AM",70
-arnold schwarzenegger,US,now 7-d,2026-12-07T02:00:00+00:00,"Dec 7, 2026 at 10:00 AM",61
-arnold schwarzenegger,US,now 7-d,2026-12-07T03:00:00+00:00,"Dec 7, 2026 at 11:00 AM",53
-arnold schwarzenegger,US,now 7-d,2026-12-07T04:00:00+00:00,"Dec 7, 2026 at 12:00 PM",44
-arnold schwarzenegger,US,now 7-d,2026-12-07T05:00:00+00:00,"Dec 7, 2026 at 1:00 PM",37
-arnold schwarzenegger,US,now 7-d,2026-12-07T06:00:00+00:00,"Dec 7, 2026 at 2:00 PM",27
-arnold schwarzenegger,US,now 7-d,2026-12-07T07:00:00+00:00,"Dec 7, 2026 at 3:00 PM",23
-arnold schwarzenegger,US,now 7-d,2026-12-07T08:00:00+00:00,"Dec 7, 2026 at 4:00 PM",20
-arnold schwarzenegger,US,now 7-d,2026-12-07T09:00:00+00:00,"Dec 7, 2026 at 5:00 PM",16
-arnold schwarzenegger,US,now 7-d,2026-12-07T10:00:00+00:00,"Dec 7, 2026 at 6:00 PM",14
-arnold schwarzenegger,US,now 7-d,2026-12-07T11:00:00+00:00,"Dec 7, 2026 at 7:00 PM",16
-arnold schwarzenegger,US,now 7-d,2026-12-07T12:00:00+00:00,"Dec 7, 2026 at 8:00 PM",16
-arnold schwarzenegger,US,now 7-d,2026-12-07T13:00:00+00:00,"Dec 7, 2026 at 9:00 PM",13
-arnold schwarzenegger,US,now 7-d,2026-12-07T14:00:00+00:00,"Dec 7, 2026 at 10:00 PM",15
-arnold schwarzenegger,US,now 7-d,2026-12-07T15:00:00+00:00,"Dec 7, 2026 at 11:00 PM",14
-arnold schwarzenegger,US,now 7-d,2026-12-07T16:00:00+00:00,"Dec 8, 2026 at 12:00 AM",13
-arnold schwarzenegger,US,now 7-d,2026-12-07T17:00:00+00:00,"Dec 8, 2026 at 1:00 AM",14
-arnold schwarzenegger,US,now 7-d,2026-12-07T18:00:00+00:00,"Dec 8, 2026 at 2:00 AM",14
-arnold schwarzenegger,US,now 7-d,2026-12-07T19:00:00+00:00,"Dec 8, 2026 at 3:00 AM",13
-arnold schwarzenegger,US,now 7-d,2026-12-07T20:00:00+00:00,"Dec 8, 2026 at 4:00 AM",14
-arnold schwarzenegger,US,now 7-d,2026-12-07T21:00:00+00:00,"Dec 8, 2026 at 5:00 AM",16
-arnold schwarzenegger,US,now 7-d,2026-12-07T22:00:00+00:00,"Dec 8, 2026 at 6:00 AM",17
-arnold schwarzenegger,US,now 7-d,2026-12-07T23:00:00+00:00,"Dec 8, 2026 at 7:00 AM",27
-arnold schwarzenegger,US,now 7-d,2026-12-08T00:00:00+00:00,"Dec 8, 2026 at 8:00 AM",33
-arnold schwarzenegger,US,now 7-d,2026-12-08T01:00:00+00:00,"Dec 8, 2026 at 9:00 AM",37
-arnold schwarzenegger,US,now 7-d,2026-12-08T02:00:00+00:00,"Dec 8, 2026 at 10:00 AM",35
-arnold schwarzenegger,US,now 7-d,2026-12-08T03:00:00+00:00,"Dec 8, 2026 at 11:00 AM",33
-arnold schwarzenegger,US,now 7-d,2026-12-08T04:00:00+00:00,"Dec 8, 2026 at 12:00 PM",29
-arnold schwarzenegger,US,now 7-d,2026-12-08T05:00:00+00:00,"Dec 8, 2026 at 1:00 PM",24
-arnold schwarzenegger,US,now 7-d,2026-12-08T06:00:00+00:00,"Dec 8, 2026 at 2:00 PM",21
-arnold schwarzenegger,US,now 7-d,2026-12-08T07:00:00+00:00,"Dec 8, 2026 at 3:00 PM",21
-arnold schwarzenegger,US,now 7-d,2026-12-08T08:00:00+00:00,"Dec 8, 2026 at 4:00 PM",14
-arnold schwarzenegger,US,now 7-d,2026-12-08T09:00:00+00:00,"Dec 8, 2026 at 5:00 PM",10
-arnold schwarzenegger,US,now 7-d,2026-12-08T10:00:00+00:00,"Dec 8, 2026 at 6:00 PM",9
-arnold schwarzenegger,US,now 7-d,2026-12-08T11:00:00+00:00,"Dec 8, 2026 at 7:00 PM",10
-arnold schwarzenegger,US,now 7-d,2026-12-08T12:00:00+00:00,"Dec 8, 2026 at 8:00 PM",10
-arnold schwarzenegger,US,now 7-d,2026-12-08T13:00:00+00:00,"Dec 8, 2026 at 9:00 PM",11
-arnold schwarzenegger,US,now 7-d,2026-12-08T14:00:00+00:00,"Dec 8, 2026 at 10:00 PM",11
-arnold schwarzenegger,US,now 7-d,2026-12-08T15:00:00+00:00,"Dec 8, 2026 at 11:00 PM",10
-arnold schwarzenegger,US,now 7-d,2026-12-08T16:00:00+00:00,"Dec 9, 2026 at 12:00 AM",10
-arnold schwarzenegger,US,now 7-d,2026-12-08T17:00:00+00:00,"Dec 9, 2026 at 1:00 AM",10
-arnold schwarzenegger,US,now 7-d,2026-12-08T18:00:00+00:00,"Dec 9, 2026 at 2:00 AM",12
-arnold schwarzenegger,US,now 7-d,2026-12-08T19:00:00+00:00,"Dec 9, 2026 at 3:00 AM",11
-arnold schwarzenegger,US,now 7-d,2026-12-08T20:00:00+00:00,"Dec 9, 2026 at 4:00 AM",11
-arnold schwarzenegger,US,now 7-d,2026-12-08T21:00:00+00:00,"Dec 9, 2026 at 5:00 AM",12
-arnold schwarzenegger,US,now 7-d,2026-12-08T22:00:00+00:00,"Dec 9, 2026 at 6:00 AM",15
-arnold schwarzenegger,US,now 7-d,2026-12-08T23:00:00+00:00,"Dec 9, 2026 at 7:00 AM",22
-arnold schwarzenegger,US,now 7-d,2026-12-09T00:00:00+00:00,"Dec 9, 2026 at 8:00 AM",29
-arnold schwarzenegger,US,now 7-d,2026-12-09T01:00:00+00:00,"Dec 9, 2026 at 9:00 AM",35
-arnold schwarzenegger,US,now 7-d,2026-12-09T02:00:00+00:00,"Dec 9, 2026 at 10:00 AM",37
-arnold schwarzenegger,US,now 7-d,2026-12-09T03:00:00+00:00,"Dec 9, 2026 at 11:00 AM",33
-arnold schwarzenegger,US,now 7-d,2026-12-09T04:00:00+00:00,"Dec 9, 2026 at 12:00 PM",27
-arnold schwarzenegger,US,now 7-d,2026-12-09T05:00:00+00:00,"Dec 9, 2026 at 1:00 PM",26
-arnold schwarzenegger,US,now 7-d,2026-12-09T06:00:00+00:00,"Dec 9, 2026 at 2:00 PM",20
-arnold schwarzenegger,US,now 7-d,2026-12-09T07:00:00+00:00,"Dec 9, 2026 at 3:00 PM",16
-arnold schwarzenegger,US,now 7-d,2026-12-09T08:00:00+00:00,"Dec 9, 2026 at 4:00 PM",13
-arnold schwarzenegger,US,now 7-d,2026-12-09T09:00:00+00:00,"Dec 9, 2026 at 5:00 PM",13
-arnold schwarzenegger,US,now 7-d,2026-12-09T10:00:00+00:00,"Dec 9, 2026 at 6:00 PM",9
-arnold schwarzenegger,US,now 7-d,2026-12-09T11:00:00+00:00,"Dec 9, 2026 at 7:00 PM",10
-arnold schwarzenegger,US,now 7-d,2026-12-09T12:00:00+00:00,"Dec 9, 2026 at 8:00 PM",11
-arnold schwarzenegger,US,now 7-d,2026-12-09T13:00:00+00:00,"Dec 9, 2026 at 9:00 PM",10
-arnold schwarzenegger,US,now 7-d,2026-12-09T14:00:00+00:00,"Dec 9, 2026 at 10:00 PM",10
-arnold schwarzenegger,US,now 7-d,2026-12-09T15:00:00+00:00,"Dec 9, 2026 at 11:00 PM",9
-arnold schwarzenegger,US,now 7-d,2026-12-09T16:00:00+00:00,"Dec 10, 2026 at 12:00 AM",9
-arnold schwarzenegger,US,now 7-d,2026-12-09T17:00:00+00:00,"Dec 10, 2026 at 1:00 AM",11
-arnold schwarzenegger,US,now 7-d,2026-12-09T18:00:00+00:00,"Dec 10, 2026 at 2:00 AM",11
-arnold schwarzenegger,US,now 7-d,2026-12-09T19:00:00+00:00,"Dec 10, 2026 at 3:00 AM",11
-arnold schwarzenegger,US,now 7-d,2026-12-09T20:00:00+00:00,"Dec 10, 2026 at 4:00 AM",10
-arnold schwarzenegger,US,now 7-d,2026-12-09T21:00:00+00:00,"Dec 10, 2026 at 5:00 AM",13
-arnold schwarzenegger,US,now 7-d,2026-12-09T22:00:00+00:00,"Dec 10, 2026 at 6:00 AM",15
-arnold schwarzenegger,US,now 7-d,2026-12-09T23:00:00+00:00,"Dec 10, 2026 at 7:00 AM",21
-arnold schwarzenegger,US,now 7-d,2026-12-10T00:00:00+00:00,"Dec 10, 2026 at 8:00 AM",27
-arnold schwarzenegger,US,now 7-d,2026-12-10T01:00:00+00:00,"Dec 10, 2026 at 9:00 AM",35
-arnold schwarzenegger,US,now 7-d,2026-12-10T02:00:00+00:00,"Dec 10, 2026 at 10:00 AM",35
-arnold schwarzenegger,US,now 7-d,2026-12-10T03:00:00+00:00,"Dec 10, 2026 at 11:00 AM",32
-arnold schwarzenegger,US,now 7-d,2026-12-10T04:00:00+00:00,"Dec 10, 2026 at 12:00 PM",28
-arnold schwarzenegger,US,now 7-d,2026-12-10T05:00:00+00:00,"Dec 10, 2026 at 1:00 PM",25
-arnold schwarzenegger,US,now 7-d,2026-12-10T06:00:00+00:00,"Dec 10, 2026 at 2:00 PM",20
-arnold schwarzenegger,US,now 7-d,2026-12-10T07:00:00+00:00,"Dec 10, 2026 at 3:00 PM",16
-arnold schwarzenegger,US,now 7-d,2026-12-10T08:00:00+00:00,"Dec 10, 2026 at 4:00 PM",14
-arnold schwarzenegger,US,now 7-d,2026-12-10T09:00:00+00:00,"Dec 10, 2026 at 5:00 PM",14
-arnold schwarzenegger,US,now 7-d,2026-12-10T10:00:00+00:00,"Dec 10, 2026 at 6:00 PM",10
-arnold schwarzenegger,US,now 7-d,2026-12-10T11:00:00+00:00,"Dec 10, 2026 at 7:00 PM",8
-arnold schwarzenegger,US,now 7-d,2026-12-10T12:00:00+00:00,"Dec 10, 2026 at 8:00 PM",10
-arnold schwarzenegger,US,now 7-d,2026-12-10T13:00:00+00:00,"Dec 10, 2026 at 9:00 PM",11
-arnold schwarzenegger,US,now 7-d,2026-12-10T14:00:00+00:00,"Dec 10, 2026 at 10:00 PM",9
-arnold schwarzenegger,US,now 7-d,2026-12-10T15:00:00+00:00,"Dec 10, 2026 at 11:00 PM",10
-arnold schwarzenegger,US,now 7-d,2026-12-10T16:00:00+00:00,"Dec 11, 2026 at 12:00 AM",10
-arnold schwarzenegger,US,now 7-d,2026-12-10T17:00:00+00:00,"Dec 11, 2026 at 1:00 AM",9
-arnold schwarzenegger,US,now 7-d,2026-12-10T18:00:00+00:00,"Dec 11, 2026 at 2:00 AM",10
-arnold schwarzenegger,US,now 7-d,2026-12-10T19:00:00+00:00,"Dec 11, 2026 at 3:00 AM",10
-arnold schwarzenegger,US,now 7-d,2026-12-10T20:00:00+00:00,"Dec 11, 2026 at 4:00 AM",10
-arnold schwarzenegger,US,now 7-d,2026-12-10T21:00:00+00:00,"Dec 11, 2026 at 5:00 AM",11
-arnold schwarzenegger,US,now 7-d,2026-12-10T22:00:00+00:00,"Dec 11, 2026 at 6:00 AM",14
-arnold schwarzenegger,US,now 7-d,2026-12-10T23:00:00+00:00,"Dec 11, 2026 at 7:00 AM",22
-arnold schwarzenegger,US,now 7-d,2026-12-11T00:00:00+00:00,"Dec 11, 2026 at 8:00 AM",24
-arnold schwarzenegger,US,now 7-d,2026-12-11T01:00:00+00:00,"Dec 11, 2026 at 9:00 AM",49
-arnold schwarzenegger,US,now 7-d,2026-12-11T02:00:00+00:00,"Dec 11, 2026 at 10:00 AM",29
-arnold schwarzenegger,US,now 7-d,2026-12-11T03:00:00+00:00,"Dec 11, 2026 at 11:00 AM",38
-arnold schwarzenegger,US,now 7-d,2026-12-11T04:00:00+00:00,"Dec 11, 2026 at 12:00 PM",23
-arnold schwarzenegger,US,now 7-d,2026-12-11T05:00:00+00:00,"Dec 11, 2026 at 1:00 PM",24
-arnold schwarzenegger,US,now 7-d,2026-12-11T06:00:00+00:00,"Dec 11, 2026 at 2:00 PM",19
-arnold schwarzenegger,US,now 7-d,2026-12-11T07:00:00+00:00,"Dec 11, 2026 at 3:00 PM",13
-arnold schwarzenegger,US,now 7-d,2026-12-11T08:00:00+00:00,"Dec 11, 2026 at 4:00 PM",17
-arnold schwarzenegger,US,now 7-d,2026-12-11T09:00:00+00:00,"Dec 11, 2026 at 5:00 PM",10
-arnold schwarzenegger,US,now 7-d,2026-12-11T10:00:00+00:00,"Dec 11, 2026 at 6:00 PM",9
-arnold schwarzenegger,US,now 7-d,2026-12-11T11:00:00+00:00,"Dec 11, 2026 at 7:00 PM",10
-arnold schwarzenegger,US,now 7-d,2026-12-11T12:00:00+00:00,"Dec 11, 2026 at 8:00 PM",11
-arnold schwarzenegger,US,now 7-d,2026-12-11T13:00:00+00:00,"Dec 11, 2026 at 9:00 PM",10
-arnold schwarzenegger,US,now 7-d,2026-12-11T14:00:00+00:00,"Dec 11, 2026 at 10:00 PM",10
-arnold schwarzenegger,US,now 7-d,2026-12-11T15:00:00+00:00,"Dec 11, 2026 at 11:00 PM",10
-arnold schwarzenegger,US,now 7-d,2026-12-11T16:00:00+00:00,"Dec 12, 2026 at 12:00 AM",9
-arnold schwarzenegger,US,now 7-d,2026-12-11T17:00:00+00:00,"Dec 12, 2026 at 1:00 AM",10
-arnold schwarzenegger,US,now 7-d,2026-12-11T18:00:00+00:00,"Dec 12, 2026 at 2:00 AM",10
-arnold schwarzenegger,US,now 7-d,2026-12-11T19:00:00+00:00,"Dec 12, 2026 at 3:00 AM",10
-arnold schwarzenegger,US,now 7-d,2026-12-11T20:00:00+00:00,"Dec 12, 2026 at 4:00 AM",11
-arnold schwarzenegger,US,now 7-d,2026-12-11T21:00:00+00:00,"Dec 12, 2026 at 5:00 AM",12
-arnold schwarzenegger,US,now 7-d,2026-12-11T22:00:00+00:00,"Dec 12, 2026 at 6:00 AM",15
-arnold schwarzenegger,US,now 7-d,2026-12-11T23:00:00+00:00,"Dec 12, 2026 at 7:00 AM",26
-arnold schwarzenegger,US,now 7-d,2026-12-12T00:00:00+00:00,"Dec 12, 2026 at 8:00 AM",38
-arnold schwarzenegger,US,now 7-d,2026-12-12T01:00:00+00:00,"Dec 12, 2026 at 9:00 AM",46
-arnold schwarzenegger,US,now 7-d,2026-12-12T02:00:00+00:00,"Dec 12, 2026 at 10:00 AM",44
-arnold schwarzenegger,US,now 7-d,2026-12-12T03:00:00+00:00,"Dec 12, 2026 at 11:00 AM",45
-arnold schwarzenegger,US,now 7-d,2026-12-12T04:00:00+00:00,"Dec 12, 2026 at 12:00 PM",37
-arnold schwarzenegger,US,now 7-d,2026-12-12T05:00:00+00:00,"Dec 12, 2026 at 1:00 PM",33
-arnold schwarzenegger,US,now 7-d,2026-12-12T06:00:00+00:00,"Dec 12, 2026 at 2:00 PM",26
-arnold schwarzenegger,US,now 7-d,2026-12-12T07:00:00+00:00,"Dec 12, 2026 at 3:00 PM",19
-arnold schwarzenegger,US,now 7-d,2026-12-12T08:00:00+00:00,"Dec 12, 2026 at 4:00 PM",15
-arnold schwarzenegger,US,now 7-d,2026-12-12T09:00:00+00:00,"Dec 12, 2026 at 5:00 PM",13
-arnold schwarzenegger,US,now 7-d,2026-12-12T10:00:00+00:00,"Dec 12, 2026 at 6:00 PM",11
-arnold schwarzenegger,US,now 7-d,2026-12-12T11:00:00+00:00,"Dec 12, 2026 at 7:00 PM",7
-arnold schwarzenegger,US,now 7-d,2026-12-12T12:00:00+00:00,"Dec 12, 2026 at 8:00 PM",18
-arnold schwarzenegger,US,now 7-d,2026-12-12T13:00:00+00:00,"Dec 12, 2026 at 9:00 PM",14
-arnold schwarzenegger,US,now 7-d,2026-12-12T14:00:00+00:00,"Dec 12, 2026 at 10:00 PM",13
-arnold schwarzenegger,US,now 7-d,2026-12-12T15:00:00+00:00,"Dec 12, 2026 at 11:00 PM",11
-arnold schwarzenegger,US,now 7-d,2026-12-12T16:00:00+00:00,"Dec 13, 2026 at 12:00 AM",11
-arnold schwarzenegger,US,now 7-d,2026-12-12T17:00:00+00:00,"Dec 13, 2026 at 1:00 AM",12
-arnold schwarzenegger,US,now 7-d,2026-12-12T18:00:00+00:00,"Dec 13, 2026 at 2:00 AM",13
-arnold schwarzenegger,US,now 7-d,2026-12-12T19:00:00+00:00,"Dec 13, 2026 at 3:00 AM",14
-arnold schwarzenegger,US,now 7-d,2026-12-12T20:00:00+00:00,"Dec 13, 2026 at 4:00 AM",14
-arnold schwarzenegger,US,now 7-d,2026-12-12T21:00:00+00:00,"Dec 13, 2026 at 5:00 AM",27
-arnold schwarzenegger,US,now 7-d,2026-12-12T22:00:00+00:00,"Dec 13, 2026 at 6:00 AM",22
-arnold schwarzenegger,US,now 7-d,2026-12-12T23:00:00+00:00,"Dec 13, 2026 at 7:00 AM",31
-arnold schwarzenegger,US,now 7-d,2026-12-13T00:00:00+00:00,"Dec 13, 2026 at 8:00 AM",42
-arnold schwarzenegger,US,now 7-d,2026-12-13T01:00:00+00:00,"Dec 13, 2026 at 9:00 AM",53
-arnold schwarzenegger,US,now 7-d,2026-12-13T02:00:00+00:00,"Dec 13, 2026 at 10:00 AM",50
-arnold schwarzenegger,US,now 7-d,2026-12-13T03:00:00+00:00,"Dec 13, 2026 at 11:00 AM",44
-arnold schwarzenegger,US,now 7-d,2026-12-13T04:00:00+00:00,"Dec 13, 2026 at 12:00 PM",38
-arnold schwarzenegger,US,now 7-d,2026-12-13T05:00:00+00:00,"Dec 13, 2026 at 1:00 PM",30
-arnold schwarzenegger,US,now 7-d,2026-12-13T06:00:00+00:00,"Dec 13, 2026 at 2:00 PM",21
-arnold schwarzenegger,US,now 7-d,2026-12-13T07:00:00+00:00,"Dec 13, 2026 at 3:00 PM",19
-arnold schwarzenegger,US,now 7-d,2026-12-13T08:00:00+00:00,"Dec 13, 2026 at 4:00 PM",18
-arnold schwarzenegger,US,now 7-d,2026-12-13T09:00:00+00:00,"Dec 13, 2026 at 5:00 PM",10
-arnold schwarzenegger,US,now 7-d,2026-12-13T10:00:00+00:00,"Dec 13, 2026 at 6:00 PM",10
-arnold schwarzenegger,US,now 7-d,2026-12-13T11:00:00+00:00,"Dec 13, 2026 at 7:00 PM",9
-arnold schwarzenegger,US,now 7-d,2026-12-13T12:00:00+00:00,"Dec 13, 2026 at 8:00 PM",9
-arnold schwarzenegger,US,now 7-d,2026-12-13T13:00:00+00:00,"Dec 13, 2026 at 9:00 PM",100
-atletico madrid,US,now 7-d,2026-12-06T13:00:00+00:00,"Dec 6, 2026 at 9:00 PM",5
-atletico madrid,US,now 7-d,2026-12-06T14:00:00+00:00,"Dec 6, 2026 at 10:00 PM",7
-atletico madrid,US,now 7-d,2026-12-06T15:00:00+00:00,"Dec 6, 2026 at 11:00 PM",10
-atletico madrid,US,now 7-d,2026-12-06T16:00:00+00:00,"Dec 7, 2026 at 12:00 AM",13
-atletico madrid,US,now 7-d,2026-12-06T17:00:00+00:00,"Dec 7, 2026 at 1:00 AM",16
-atletico madrid,US,now 7-d,2026-12-06T18:00:00+00:00,"Dec 7, 2026 at 2:00 AM",12
-atletico madrid,US,now 7-d,2026-12-06T19:00:00+00:00,"Dec 7, 2026 at 3:00 AM",18
-atletico madrid,US,now 7-d,2026-12-06T20:00:00+00:00,"Dec 7, 2026 at 4:00 AM",36
-atletico madrid,US,now 7-d,2026-12-06T21:00:00+00:00,"Dec 7, 2026 at 5:00 AM",74
-atletico madrid,US,now 7-d,2026-12-06T22:00:00+00:00,"Dec 7, 2026 at 6:00 AM",100
-atletico madrid,US,now 7-d,2026-12-06T23:00:00+00:00,"Dec 7, 2026 at 7:00 AM",45
-atletico madrid,US,now 7-d,2026-12-07T00:00:00+00:00,"Dec 7, 2026 at 8:00 AM",29
-atletico madrid,US,now 7-d,2026-12-07T01:00:00+00:00,"Dec 7, 2026 at 9:00 AM",21
-atletico madrid,US,now 7-d,2026-12-07T02:00:00+00:00,"Dec 7, 2026 at 10:00 AM",16
-atletico madrid,US,now 7-d,2026-12-07T03:00:00+00:00,"Dec 7, 2026 at 11:00 AM",15
-atletico madrid,US,now 7-d,2026-12-07T04:00:00+00:00,"Dec 7, 2026 at 12:00 PM",14
-atletico madrid,US,now 7-d,2026-12-07T05:00:00+00:00,"Dec 7, 2026 at 1:00 PM",12
-atletico madrid,US,now 7-d,2026-12-07T06:00:00+00:00,"Dec 7, 2026 at 2:00 PM",11
-atletico madrid,US,now 7-d,2026-12-07T07:00:00+00:00,"Dec 7, 2026 at 3:00 PM",10
-atletico madrid,US,now 7-d,2026-12-07T08:00:00+00:00,"Dec 7, 2026 at 4:00 PM",9
-atletico madrid,US,now 7-d,2026-12-07T09:00:00+00:00,"Dec 7, 2026 at 5:00 PM",7
-atletico madrid,US,now 7-d,2026-12-07T10:00:00+00:00,"Dec 7, 2026 at 6:00 PM",7
-atletico madrid,US,now 7-d,2026-12-07T11:00:00+00:00,"Dec 7, 2026 at 7:00 PM",6
-atletico madrid,US,now 7-d,2026-12-07T12:00:00+00:00,"Dec 7, 2026 at 8:00 PM",8
-atletico madrid,US,now 7-d,2026-12-07T13:00:00+00:00,"Dec 7, 2026 at 9:00 PM",8
-atletico madrid,US,now 7-d,2026-12-07T14:00:00+00:00,"Dec 7, 2026 at 10:00 PM",6
-atletico madrid,US,now 7-d,2026-12-07T15:00:00+00:00,"Dec 7, 2026 at 11:00 PM",6
-atletico madrid,US,now 7-d,2026-12-07T16:00:00+00:00,"Dec 8, 2026 at 12:00 AM",5
-atletico madrid,US,now 7-d,2026-12-07T17:00:00+00:00,"Dec 8, 2026 at 1:00 AM",5
-atletico madrid,US,now 7-d,2026-12-07T18:00:00+00:00,"Dec 8, 2026 at 2:00 AM",3
-atletico madrid,US,now 7-d,2026-12-07T19:00:00+00:00,"Dec 8, 2026 at 3:00 AM",4
-atletico madrid,US,now 7-d,2026-12-07T20:00:00+00:00,"Dec 8, 2026 at 4:00 AM",4
-atletico madrid,US,now 7-d,2026-12-07T21:00:00+00:00,"Dec 8, 2026 at 5:00 AM",4
-atletico madrid,US,now 7-d,2026-12-07T22:00:00+00:00,"Dec 8, 2026 at 6:00 AM",3
-atletico madrid,US,now 7-d,2026-12-07T23:00:00+00:00,"Dec 8, 2026 at 7:00 AM",3
-atletico madrid,US,now 7-d,2026-12-08T00:00:00+00:00,"Dec 8, 2026 at 8:00 AM",3
-atletico madrid,US,now 7-d,2026-12-08T01:00:00+00:00,"Dec 8, 2026 at 9:00 AM",3
-atletico madrid,US,now 7-d,2026-12-08T02:00:00+00:00,"Dec 8, 2026 at 10:00 AM",3
-atletico madrid,US,now 7-d,2026-12-08T03:00:00+00:00,"Dec 8, 2026 at 11:00 AM",3
-atletico madrid,US,now 7-d,2026-12-08T04:00:00+00:00,"Dec 8, 2026 at 12:00 PM",4
-atletico madrid,US,now 7-d,2026-12-08T05:00:00+00:00,"Dec 8, 2026 at 1:00 PM",3
-atletico madrid,US,now 7-d,2026-12-08T06:00:00+00:00,"Dec 8, 2026 at 2:00 PM",4
-atletico madrid,US,now 7-d,2026-12-08T07:00:00+00:00,"Dec 8, 2026 at 3:00 PM",4
-atletico madrid,US,now 7-d,2026-12-08T08:00:00+00:00,"Dec 8, 2026 at 4:00 PM",3
-atletico madrid,US,now 7-d,2026-12-08T09:00:00+00:00,"Dec 8, 2026 at 5:00 PM",4
-atletico madrid,US,now 7-d,2026-12-08T11:00:00+00:00,"Dec 8, 2026 at 7:00 PM",4
-atletico madrid,US,now 7-d,2026-12-08T12:00:00+00:00,"Dec 8, 2026 at 8:00 PM",3
-atletico madrid,US,now 7-d,2026-12-08T13:00:00+00:00,"Dec 8, 2026 at 9:00 PM",2
-atletico madrid,US,now 7-d,2026-12-08T14:00:00+00:00,"Dec 8, 2026 at 10:00 PM",2
-atletico madrid,US,now 7-d,2026-12-08T15:00:00+00:00,"Dec 8, 2026 at 11:00 PM",2
-atletico madrid,US,now 7-d,2026-12-08T16:00:00+00:00,"Dec 9, 2026 at 12:00 AM",3
-atletico madrid,US,now 7-d,2026-12-08T17:00:00+00:00,"Dec 9, 2026 at 1:00 AM",2
-atletico madrid,US,now 7-d,2026-12-08T18:00:00+00:00,"Dec 9, 2026 at 2:00 AM",3
-atletico madrid,US,now 7-d,2026-12-08T19:00:00+00:00,"Dec 9, 2026 at 3:00 AM",2
-atletico madrid,US,now 7-d,2026-12-08T20:00:00+00:00,"Dec 9, 2026 at 4:00 AM",3
-atletico madrid,US,now 7-d,2026-12-08T21:00:00+00:00,"Dec 9, 2026 at 5:00 AM",4
-atletico madrid,US,now 7-d,2026-12-08T22:00:00+00:00,"Dec 9, 2026 at 6:00 AM",4
-atletico madrid,US,now 7-d,2026-12-08T23:00:00+00:00,"Dec 9, 2026 at 7:00 AM",3
-atletico madrid,US,now 7-d,2026-12-09T00:00:00+00:00,"Dec 9, 2026 at 8:00 AM",3
-atletico madrid,US,now 7-d,2026-12-09T01:00:00+00:00,"Dec 9, 2026 at 9:00 AM",3
-atletico madrid,US,now 7-d,2026-12-09T02:00:00+00:00,"Dec 9, 2026 at 10:00 AM",3
-atletico madrid,US,now 7-d,2026-12-09T03:00:00+00:00,"Dec 9, 2026 at 11:00 AM",4
-atletico madrid,US,now 7-d,2026-12-09T04:00:00+00:00,"Dec 9, 2026 at 12:00 PM",4
-atletico madrid,US,now 7-d,2026-12-09T05:00:00+00:00,"Dec 9, 2026 at 1:00 PM",6
-atletico madrid,US,now 7-d,2026-12-09T06:00:00+00:00,"Dec 9, 2026 at 2:00 PM",6
-atletico madrid,US,now 7-d,2026-12-09T07:00:00+00:00,"Dec 9, 2026 at 3:00 PM",5
-atletico madrid,US,now 7-d,2026-12-09T08:00:00+00:00,"Dec 9, 2026 at 4:00 PM",7
-atletico madrid,US,now 7-d,2026-12-09T09:00:00+00:00,"Dec 9, 2026 at 5:00 PM",6
-atletico madrid,US,now 7-d,2026-12-09T10:00:00+00:00,"Dec 9, 2026 at 6:00 PM",3
-atletico madrid,US,now 7-d,2026-12-09T11:00:00+00:00,"Dec 9, 2026 at 7:00 PM",5
-atletico madrid,US,now 7-d,2026-12-09T12:00:00+00:00,"Dec 9, 2026 at 8:00 PM",3
-atletico madrid,US,now 7-d,2026-12-09T13:00:00+00:00,"Dec 9, 2026 at 9:00 PM",4
-atletico madrid,US,now 7-d,2026-12-09T14:00:00+00:00,"Dec 9, 2026 at 10:00 PM",4
-atletico madrid,US,now 7-d,2026-12-09T15:00:00+00:00,"Dec 9, 2026 at 11:00 PM",5
-atletico madrid,US,now 7-d,2026-12-09T16:00:00+00:00,"Dec 10, 2026 at 12:00 AM",5
-atletico madrid,US,now 7-d,2026-12-09T17:00:00+00:00,"Dec 10, 2026 at 1:00 AM",6
-atletico madrid,US,now 7-d,2026-12-09T18:00:00+00:00,"Dec 10, 2026 at 2:00 AM",6
-atletico madrid,US,now 7-d,2026-12-09T19:00:00+00:00,"Dec 10, 2026 at 3:00 AM",12
-atletico madrid,US,now 7-d,2026-12-09T20:00:00+00:00,"Dec 10, 2026 at 4:00 AM",26
-atletico madrid,US,now 7-d,2026-12-09T21:00:00+00:00,"Dec 10, 2026 at 5:00 AM",33
-atletico madrid,US,now 7-d,2026-12-09T22:00:00+00:00,"Dec 10, 2026 at 6:00 AM",15
-atletico madrid,US,now 7-d,2026-12-09T23:00:00+00:00,"Dec 10, 2026 at 7:00 AM",7
-atletico madrid,US,now 7-d,2026-12-10T00:00:00+00:00,"Dec 10, 2026 at 8:00 AM",5
-atletico madrid,US,now 7-d,2026-12-10T01:00:00+00:00,"Dec 10, 2026 at 9:00 AM",4
-atletico madrid,US,now 7-d,2026-12-10T02:00:00+00:00,"Dec 10, 2026 at 10:00 AM",4
-atletico madrid,US,now 7-d,2026-12-10T03:00:00+00:00,"Dec 10, 2026 at 11:00 AM",3
-atletico madrid,US,now 7-d,2026-12-10T04:00:00+00:00,"Dec 10, 2026 at 12:00 PM",4
-atletico madrid,US,now 7-d,2026-12-10T05:00:00+00:00,"Dec 10, 2026 at 1:00 PM",3
-atletico madrid,US,now 7-d,2026-12-10T06:00:00+00:00,"Dec 10, 2026 at 2:00 PM",3
-atletico madrid,US,now 7-d,2026-12-10T07:00:00+00:00,"Dec 10, 2026 at 3:00 PM",4
-atletico madrid,US,now 7-d,2026-12-10T08:00:00+00:00,"Dec 10, 2026 at 4:00 PM",4
-atletico madrid,US,now 7-d,2026-12-10T11:00:00+00:00,"Dec 10, 2026 at 7:00 PM",3
-atletico madrid,US,now 7-d,2026-12-10T12:00:00+00:00,"Dec 10, 2026 at 8:00 PM",2
-atletico madrid,US,now 7-d,2026-12-10T13:00:00+00:00,"Dec 10, 2026 at 9:00 PM",2
-atletico madrid,US,now 7-d,2026-12-10T14:00:00+00:00,"Dec 10, 2026 at 10:00 PM",2
-atletico madrid,US,now 7-d,2026-12-10T15:00:00+00:00,"Dec 10, 2026 at 11:00 PM",1
-atletico madrid,US,now 7-d,2026-12-10T16:00:00+00:00,"Dec 11, 2026 at 12:00 AM",1
-atletico madrid,US,now 7-d,2026-12-10T17:00:00+00:00,"Dec 11, 2026 at 1:00 AM",1
-atletico madrid,US,now 7-d,2026-12-10T18:00:00+00:00,"Dec 11, 2026 at 2:00 AM",2
-atletico madrid,US,now 7-d,2026-12-10T19:00:00+00:00,"Dec 11, 2026 at 3:00 AM",2
-atletico madrid,US,now 7-d,2026-12-10T20:00:00+00:00,"Dec 11, 2026 at 4:00 AM",2
-atletico madrid,US,now 7-d,2026-12-10T21:00:00+00:00,"Dec 11, 2026 at 5:00 AM",2
-atletico madrid,US,now 7-d,2026-12-10T22:00:00+00:00,"Dec 11, 2026 at 6:00 AM",1
-atletico madrid,US,now 7-d,2026-12-10T23:00:00+00:00,"Dec 11, 2026 at 7:00 AM",1
-atletico madrid,US,now 7-d,2026-12-11T00:00:00+00:00,"Dec 11, 2026 at 8:00 AM",1
-atletico madrid,US,now 7-d,2026-12-11T01:00:00+00:00,"Dec 11, 2026 at 9:00 AM",2
-atletico madrid,US,now 7-d,2026-12-11T02:00:00+00:00,"Dec 11, 2026 at 10:00 AM",2
-atletico madrid,US,now 7-d,2026-12-11T03:00:00+00:00,"Dec 11, 2026 at 11:00 AM",2
-atletico madrid,US,now 7-d,2026-12-11T04:00:00+00:00,"Dec 11, 2026 at 12:00 PM",2
-atletico madrid,US,now 7-d,2026-12-11T05:00:00+00:00,"Dec 11, 2026 at 1:00 PM",2
-atletico madrid,US,now 7-d,2026-12-11T06:00:00+00:00,"Dec 11, 2026 at 2:00 PM",2
-atletico madrid,US,now 7-d,2026-12-11T07:00:00+00:00,"Dec 11, 2026 at 3:00 PM",2
-atletico madrid,US,now 7-d,2026-12-11T08:00:00+00:00,"Dec 11, 2026 at 4:00 PM",2
-atletico madrid,US,now 7-d,2026-12-11T09:00:00+00:00,"Dec 11, 2026 at 5:00 PM",2
-atletico madrid,US,now 7-d,2026-12-11T11:00:00+00:00,"Dec 11, 2026 at 7:00 PM",2
-atletico madrid,US,now 7-d,2026-12-11T12:00:00+00:00,"Dec 11, 2026 at 8:00 PM",1
-atletico madrid,US,now 7-d,2026-12-11T13:00:00+00:00,"Dec 11, 2026 at 9:00 PM",1
-atletico madrid,US,now 7-d,2026-12-11T14:00:00+00:00,"Dec 11, 2026 at 10:00 PM",1
-atletico madrid,US,now 7-d,2026-12-11T15:00:00+00:00,"Dec 11, 2026 at 11:00 PM",1
-atletico madrid,US,now 7-d,2026-12-11T16:00:00+00:00,"Dec 12, 2026 at 12:00 AM",1
-atletico madrid,US,now 7-d,2026-12-11T17:00:00+00:00,"Dec 12, 2026 at 1:00 AM",1
-atletico madrid,US,now 7-d,2026-12-11T18:00:00+00:00,"Dec 12, 2026 at 2:00 AM",1
-atletico madrid,US,now 7-d,2026-12-11T19:00:00+00:00,"Dec 12, 2026 at 3:00 AM",1
-atletico madrid,US,now 7-d,2026-12-11T20:00:00+00:00,"Dec 12, 2026 at 4:00 AM",1
-atletico madrid,US,now 7-d,2026-12-11T21:00:00+00:00,"Dec 12, 2026 at 5:00 AM",1
-atletico madrid,US,now 7-d,2026-12-11T22:00:00+00:00,"Dec 12, 2026 at 6:00 AM",1
-atletico madrid,US,now 7-d,2026-12-11T23:00:00+00:00,"Dec 12, 2026 at 7:00 AM",1
-atletico madrid,US,now 7-d,2026-12-12T00:00:00+00:00,"Dec 12, 2026 at 8:00 AM",1
-atletico madrid,US,now 7-d,2026-12-12T01:00:00+00:00,"Dec 12, 2026 at 9:00 AM",1
-atletico madrid,US,now 7-d,2026-12-12T02:00:00+00:00,"Dec 12, 2026 at 10:00 AM",2
-atletico madrid,US,now 7-d,2026-12-12T03:00:00+00:00,"Dec 12, 2026 at 11:00 AM",2
-atletico madrid,US,now 7-d,2026-12-12T04:00:00+00:00,"Dec 12, 2026 at 12:00 PM",1
-atletico madrid,US,now 7-d,2026-12-12T05:00:00+00:00,"Dec 12, 2026 at 1:00 PM",2
-atletico madrid,US,now 7-d,2026-12-12T06:00:00+00:00,"Dec 12, 2026 at 2:00 PM",2
-atletico madrid,US,now 7-d,2026-12-12T07:00:00+00:00,"Dec 12, 2026 at 3:00 PM",2
-atletico madrid,US,now 7-d,2026-12-12T08:00:00+00:00,"Dec 12, 2026 at 4:00 PM",2
-atletico madrid,US,now 7-d,2026-12-12T09:00:00+00:00,"Dec 12, 2026 at 5:00 PM",4
-atletico madrid,US,now 7-d,2026-12-12T11:00:00+00:00,"Dec 12, 2026 at 7:00 PM",2
-atletico madrid,US,now 7-d,2026-12-12T12:00:00+00:00,"Dec 12, 2026 at 8:00 PM",2
-atletico madrid,US,now 7-d,2026-12-12T13:00:00+00:00,"Dec 12, 2026 at 9:00 PM",2
-atletico madrid,US,now 7-d,2026-12-12T14:00:00+00:00,"Dec 12, 2026 at 10:00 PM",2
-atletico madrid,US,now 7-d,2026-12-12T15:00:00+00:00,"Dec 12, 2026 at 11:00 PM",2
-atletico madrid,US,now 7-d,2026-12-12T16:00:00+00:00,"Dec 13, 2026 at 12:00 AM",3
-atletico madrid,US,now 7-d,2026-12-12T17:00:00+00:00,"Dec 13, 2026 at 1:00 AM",2
-atletico madrid,US,now 7-d,2026-12-12T18:00:00+00:00,"Dec 13, 2026 at 2:00 AM",3
-atletico madrid,US,now 7-d,2026-12-12T19:00:00+00:00,"Dec 13, 2026 at 3:00 AM",4
-atletico madrid,US,now 7-d,2026-12-12T20:00:00+00:00,"Dec 13, 2026 at 4:00 AM",3
-atletico madrid,US,now 7-d,2026-12-12T21:00:00+00:00,"Dec 13, 2026 at 5:00 AM",3
-atletico madrid,US,now 7-d,2026-12-12T22:00:00+00:00,"Dec 13, 2026 at 6:00 AM",2
-atletico madrid,US,now 7-d,2026-12-12T23:00:00+00:00,"Dec 13, 2026 at 7:00 AM",2
-atletico madrid,US,now 7-d,2026-12-13T00:00:00+00:00,"Dec 13, 2026 at 8:00 AM",2
-atletico madrid,US,now 7-d,2026-12-13T01:00:00+00:00,"Dec 13, 2026 at 9:00 AM",2
-atletico madrid,US,now 7-d,2026-12-13T02:00:00+00:00,"Dec 13, 2026 at 10:00 AM",2
-atletico madrid,US,now 7-d,2026-12-13T03:00:00+00:00,"Dec 13, 2026 at 11:00 AM",2
-atletico madrid,US,now 7-d,2026-12-13T04:00:00+00:00,"Dec 13, 2026 at 12:00 PM",3
-atletico madrid,US,now 7-d,2026-12-13T05:00:00+00:00,"Dec 13, 2026 at 1:00 PM",4
-atletico madrid,US,now 7-d,2026-12-13T06:00:00+00:00,"Dec 13, 2026 at 2:00 PM",5
-atletico madrid,US,now 7-d,2026-12-13T07:00:00+00:00,"Dec 13, 2026 at 3:00 PM",6
-atletico madrid,US,now 7-d,2026-12-13T08:00:00+00:00,"Dec 13, 2026 at 4:00 PM",6
-atletico madrid,US,now 7-d,2026-12-13T09:00:00+00:00,"Dec 13, 2026 at 5:00 PM",6
-atletico madrid,US,now 7-d,2026-12-13T10:00:00+00:00,"Dec 13, 2026 at 6:00 PM",5
-atletico madrid,US,now 7-d,2026-12-13T11:00:00+00:00,"Dec 13, 2026 at 7:00 PM",6
-atletico madrid,US,now 7-d,2026-12-13T12:00:00+00:00,"Dec 13, 2026 at 8:00 PM",14
-atletico madrid,US,now 7-d,2026-12-13T13:00:00+00:00,"Dec 13, 2026 at 9:00 PM",37
-geminids,US,now 7-d,2026-12-06T13:00:00+00:00,"Dec 6, 2026 at 9:00 PM",9
-geminids,US,now 7-d,2026-12-06T14:00:00+00:00,"Dec 6, 2026 at 10:00 PM",12
-geminids,US,now 7-d,2026-12-06T15:00:00+00:00,"Dec 6, 2026 at 11:00 PM",6
-geminids,US,now 7-d,2026-12-06T16:00:00+00:00,"Dec 7, 2026 at 12:00 AM",7
-geminids,US,now 7-d,2026-12-06T17:00:00+00:00,"Dec 7, 2026 at 1:00 AM",4
-geminids,US,now 7-d,2026-12-06T18:00:00+00:00,"Dec 7, 2026 at 2:00 AM",5
-geminids,US,now 7-d,2026-12-06T19:00:00+00:00,"Dec 7, 2026 at 3:00 AM",3
-geminids,US,now 7-d,2026-12-06T20:00:00+00:00,"Dec 7, 2026 at 4:00 AM",3
-geminids,US,now 7-d,2026-12-06T21:00:00+00:00,"Dec 7, 2026 at 5:00 AM",4
-geminids,US,now 7-d,2026-12-06T22:00:00+00:00,"Dec 7, 2026 at 6:00 AM",4
-geminids,US,now 7-d,2026-12-06T23:00:00+00:00,"Dec 7, 2026 at 7:00 AM",4
-geminids,US,now 7-d,2026-12-07T00:00:00+00:00,"Dec 7, 2026 at 8:00 AM",4
-geminids,US,now 7-d,2026-12-07T01:00:00+00:00,"Dec 7, 2026 at 9:00 AM",6
-geminids,US,now 7-d,2026-12-07T02:00:00+00:00,"Dec 7, 2026 at 10:00 AM",4
-geminids,US,now 7-d,2026-12-07T03:00:00+00:00,"Dec 7, 2026 at 11:00 AM",5
-geminids,US,now 7-d,2026-12-07T04:00:00+00:00,"Dec 7, 2026 at 12:00 PM",6
-geminids,US,now 7-d,2026-12-07T05:00:00+00:00,"Dec 7, 2026 at 1:00 PM",7
-geminids,US,now 7-d,2026-12-07T06:00:00+00:00,"Dec 7, 2026 at 2:00 PM",11
-geminids,US,now 7-d,2026-12-07T08:00:00+00:00,"Dec 7, 2026 at 4:00 PM",9
-geminids,US,now 7-d,2026-12-07T10:00:00+00:00,"Dec 7, 2026 at 6:00 PM",12
-geminids,US,now 7-d,2026-12-07T11:00:00+00:00,"Dec 7, 2026 at 7:00 PM",9
-geminids,US,now 7-d,2026-12-07T12:00:00+00:00,"Dec 7, 2026 at 8:00 PM",6
-geminids,US,now 7-d,2026-12-07T13:00:00+00:00,"Dec 7, 2026 at 9:00 PM",5
-geminids,US,now 7-d,2026-12-07T14:00:00+00:00,"Dec 7, 2026 at 10:00 PM",4
-geminids,US,now 7-d,2026-12-07T15:00:00+00:00,"Dec 7, 2026 at 11:00 PM",7
-geminids,US,now 7-d,2026-12-07T16:00:00+00:00,"Dec 8, 2026 at 12:00 AM",4
-geminids,US,now 7-d,2026-12-07T17:00:00+00:00,"Dec 8, 2026 at 1:00 AM",4
-geminids,US,now 7-d,2026-12-07T18:00:00+00:00,"Dec 8, 2026 at 2:00 AM",4
-geminids,US,now 7-d,2026-12-07T19:00:00+00:00,"Dec 8, 2026 at 3:00 AM",4
-geminids,US,now 7-d,2026-12-07T20:00:00+00:00,"Dec 8, 2026 at 4:00 AM",3
-geminids,US,now 7-d,2026-12-07T21:00:00+00:00,"Dec 8, 2026 at 5:00 AM",4
-geminids,US,now 7-d,2026-12-07T22:00:00+00:00,"Dec 8, 2026 at 6:00 AM",5
-geminids,US,now 7-d,2026-12-07T23:00:00+00:00,"Dec 8, 2026 at 7:00 AM",5
-geminids,US,now 7-d,2026-12-08T00:00:00+00:00,"Dec 8, 2026 at 8:00 AM",4
-geminids,US,now 7-d,2026-12-08T01:00:00+00:00,"Dec 8, 2026 at 9:00 AM",5
-geminids,US,now 7-d,2026-12-08T02:00:00+00:00,"Dec 8, 2026 at 10:00 AM",6
-geminids,US,now 7-d,2026-12-08T03:00:00+00:00,"Dec 8, 2026 at 11:00 AM",8
-geminids,US,now 7-d,2026-12-08T04:00:00+00:00,"Dec 8, 2026 at 12:00 PM",9
-geminids,US,now 7-d,2026-12-08T05:00:00+00:00,"Dec 8, 2026 at 1:00 PM",8
-geminids,US,now 7-d,2026-12-08T06:00:00+00:00,"Dec 8, 2026 at 2:00 PM",7
-geminids,US,now 7-d,2026-12-08T07:00:00+00:00,"Dec 8, 2026 at 3:00 PM",9
-geminids,US,now 7-d,2026-12-08T08:00:00+00:00,"Dec 8, 2026 at 4:00 PM",12
-geminids,US,now 7-d,2026-12-08T10:00:00+00:00,"Dec 8, 2026 at 6:00 PM",15
-geminids,US,now 7-d,2026-12-08T11:00:00+00:00,"Dec 8, 2026 at 7:00 PM",9
-geminids,US,now 7-d,2026-12-08T12:00:00+00:00,"Dec 8, 2026 at 8:00 PM",7
-geminids,US,now 7-d,2026-12-08T13:00:00+00:00,"Dec 8, 2026 at 9:00 PM",5
-geminids,US,now 7-d,2026-12-08T14:00:00+00:00,"Dec 8, 2026 at 10:00 PM",5
-geminids,US,now 7-d,2026-12-08T15:00:00+00:00,"Dec 8, 2026 at 11:00 PM",3
-geminids,US,now 7-d,2026-12-08T16:00:00+00:00,"Dec 9, 2026 at 12:00 AM",3
-geminids,US,now 7-d,2026-12-08T17:00:00+00:00,"Dec 9, 2026 at 1:00 AM",3
-geminids,US,now 7-d,2026-12-08T18:00:00+00:00,"Dec 9, 2026 at 2:00 AM",2
-geminids,US,now 7-d,2026-12-08T19:00:00+00:00,"Dec 9, 2026 at 3:00 AM",3
-geminids,US,now 7-d,2026-12-08T20:00:00+00:00,"Dec 9, 2026 at 4:00 AM",4
-geminids,US,now 7-d,2026-12-08T21:00:00+00:00,"Dec 9, 2026 at 5:00 AM",2
-geminids,US,now 7-d,2026-12-08T22:00:00+00:00,"Dec 9, 2026 at 6:00 AM",3
-geminids,US,now 7-d,2026-12-08T23:00:00+00:00,"Dec 9, 2026 at 7:00 AM",6
-geminids,US,now 7-d,2026-12-09T00:00:00+00:00,"Dec 9, 2026 at 8:00 AM",7
-geminids,US,now 7-d,2026-12-09T01:00:00+00:00,"Dec 9, 2026 at 9:00 AM",8
-geminids,US,now 7-d,2026-12-09T02:00:00+00:00,"Dec 9, 2026 at 10:00 AM",8
-geminids,US,now 7-d,2026-12-09T03:00:00+00:00,"Dec 9, 2026 at 11:00 AM",9
-geminids,US,now 7-d,2026-12-09T04:00:00+00:00,"Dec 9, 2026 at 12:00 PM",10
-geminids,US,now 7-d,2026-12-09T05:00:00+00:00,"Dec 9, 2026 at 1:00 PM",12
-geminids,US,now 7-d,2026-12-09T06:00:00+00:00,"Dec 9, 2026 at 2:00 PM",14
-geminids,US,now 7-d,2026-12-09T07:00:00+00:00,"Dec 9, 2026 at 3:00 PM",10
-geminids,US,now 7-d,2026-12-09T08:00:00+00:00,"Dec 9, 2026 at 4:00 PM",16
-geminids,US,now 7-d,2026-12-09T09:00:00+00:00,"Dec 9, 2026 at 5:00 PM",13
-geminids,US,now 7-d,2026-12-09T10:00:00+00:00,"Dec 9, 2026 at 6:00 PM",12
-geminids,US,now 7-d,2026-12-09T11:00:00+00:00,"Dec 9, 2026 at 7:00 PM",14
-geminids,US,now 7-d,2026-12-09T12:00:00+00:00,"Dec 9, 2026 at 8:00 PM",9
-geminids,US,now 7-d,2026-12-09T13:00:00+00:00,"Dec 9, 2026 at 9:00 PM",7
-geminids,US,now 7-d,2026-12-09T14:00:00+00:00,"Dec 9, 2026 at 10:00 PM",5
-geminids,US,now 7-d,2026-12-09T15:00:00+00:00,"Dec 9, 2026 at 11:00 PM",5
-geminids,US,now 7-d,2026-12-09T16:00:00+00:00,"Dec 10, 2026 at 12:00 AM",5
-geminids,US,now 7-d,2026-12-09T17:00:00+00:00,"Dec 10, 2026 at 1:00 AM",5
-geminids,US,now 7-d,2026-12-09T18:00:00+00:00,"Dec 10, 2026 at 2:00 AM",4
-geminids,US,now 7-d,2026-12-09T19:00:00+00:00,"Dec 10, 2026 at 3:00 AM",3
-geminids,US,now 7-d,2026-12-09T20:00:00+00:00,"Dec 10, 2026 at 4:00 AM",3
-geminids,US,now 7-d,2026-12-09T21:00:00+00:00,"Dec 10, 2026 at 5:00 AM",5
-geminids,US,now 7-d,2026-12-09T22:00:00+00:00,"Dec 10, 2026 at 6:00 AM",5
-geminids,US,now 7-d,2026-12-09T23:00:00+00:00,"Dec 10, 2026 at 7:00 AM",5
-geminids,US,now 7-d,2026-12-10T00:00:00+00:00,"Dec 10, 2026 at 8:00 AM",5
-geminids,US,now 7-d,2026-12-10T01:00:00+00:00,"Dec 10, 2026 at 9:00 AM",5
-geminids,US,now 7-d,2026-12-10T02:00:00+00:00,"Dec 10, 2026 at 10:00 AM",6
-geminids,US,now 7-d,2026-12-10T03:00:00+00:00,"Dec 10, 2026 at 11:00 AM",9
-geminids,US,now 7-d,2026-12-10T04:00:00+00:00,"Dec 10, 2026 at 12:00 PM",9
-geminids,US,now 7-d,2026-12-10T05:00:00+00:00,"Dec 10, 2026 at 1:00 PM",8
-geminids,US,now 7-d,2026-12-10T06:00:00+00:00,"Dec 10, 2026 at 2:00 PM",8
-geminids,US,now 7-d,2026-12-10T07:00:00+00:00,"Dec 10, 2026 at 3:00 PM",11
-geminids,US,now 7-d,2026-12-10T11:00:00+00:00,"Dec 10, 2026 at 7:00 PM",13
-geminids,US,now 7-d,2026-12-10T12:00:00+00:00,"Dec 10, 2026 at 8:00 PM",8
-geminids,US,now 7-d,2026-12-10T13:00:00+00:00,"Dec 10, 2026 at 9:00 PM",8
-geminids,US,now 7-d,2026-12-10T14:00:00+00:00,"Dec 10, 2026 at 10:00 PM",8
-geminids,US,now 7-d,2026-12-10T15:00:00+00:00,"Dec 10, 2026 at 11:00 PM",8
-geminids,US,now 7-d,2026-12-10T16:00:00+00:00,"Dec 11, 2026 at 12:00 AM",6
-geminids,US,now 7-d,2026-12-10T17:00:00+00:00,"Dec 11, 2026 at 1:00 AM",8
-geminids,US,now 7-d,2026-12-10T18:00:00+00:00,"Dec 11, 2026 at 2:00 AM",5
-geminids,US,now 7-d,2026-12-10T19:00:00+00:00,"Dec 11, 2026 at 3:00 AM",5
-geminids,US,now 7-d,2026-12-10T20:00:00+00:00,"Dec 11, 2026 at 4:00 AM",7
-geminids,US,now 7-d,2026-12-10T21:00:00+00:00,"Dec 11, 2026 at 5:00 AM",6
-geminids,US,now 7-d,2026-12-10T22:00:00+00:00,"Dec 11, 2026 at 6:00 AM",10
-geminids,US,now 7-d,2026-12-10T23:00:00+00:00,"Dec 11, 2026 at 7:00 AM",8
-geminids,US,now 7-d,2026-12-11T00:00:00+00:00,"Dec 11, 2026 at 8:00 AM",10
-geminids,US,now 7-d,2026-12-11T01:00:00+00:00,"Dec 11, 2026 at 9:00 AM",10
-geminids,US,now 7-d,2026-12-11T02:00:00+00:00,"Dec 11, 2026 at 10:00 AM",9
-geminids,US,now 7-d,2026-12-11T03:00:00+00:00,"Dec 11, 2026 at 11:00 AM",7
-geminids,US,now 7-d,2026-12-11T04:00:00+00:00,"Dec 11, 2026 at 12:00 PM",10
-geminids,US,now 7-d,2026-12-11T05:00:00+00:00,"Dec 11, 2026 at 1:00 PM",10
-geminids,US,now 7-d,2026-12-11T06:00:00+00:00,"Dec 11, 2026 at 2:00 PM",10
-geminids,US,now 7-d,2026-12-11T07:00:00+00:00,"Dec 11, 2026 at 3:00 PM",15
-geminids,US,now 7-d,2026-12-11T08:00:00+00:00,"Dec 11, 2026 at 4:00 PM",17
-geminids,US,now 7-d,2026-12-11T10:00:00+00:00,"Dec 11, 2026 at 6:00 PM",18
-geminids,US,now 7-d,2026-12-11T11:00:00+00:00,"Dec 11, 2026 at 7:00 PM",12
-geminids,US,now 7-d,2026-12-11T12:00:00+00:00,"Dec 11, 2026 at 8:00 PM",12
-geminids,US,now 7-d,2026-12-11T13:00:00+00:00,"Dec 11, 2026 at 9:00 PM",10
-geminids,US,now 7-d,2026-12-11T14:00:00+00:00,"Dec 11, 2026 at 10:00 PM",10
-geminids,US,now 7-d,2026-12-11T15:00:00+00:00,"Dec 11, 2026 at 11:00 PM",8
-geminids,US,now 7-d,2026-12-11T16:00:00+00:00,"Dec 12, 2026 at 12:00 AM",9
-geminids,US,now 7-d,2026-12-11T17:00:00+00:00,"Dec 12, 2026 at 1:00 AM",10
-geminids,US,now 7-d,2026-12-11T18:00:00+00:00,"Dec 12, 2026 at 2:00 AM",10
-geminids,US,now 7-d,2026-12-11T19:00:00+00:00,"Dec 12, 2026 at 3:00 AM",9
-geminids,US,now 7-d,2026-12-11T20:00:00+00:00,"Dec 12, 2026 at 4:00 AM",8
-geminids,US,now 7-d,2026-12-11T21:00:00+00:00,"Dec 12, 2026 at 5:00 AM",9
-geminids,US,now 7-d,2026-12-11T22:00:00+00:00,"Dec 12, 2026 at 6:00 AM",13
-geminids,US,now 7-d,2026-12-11T23:00:00+00:00,"Dec 12, 2026 at 7:00 AM",18
-geminids,US,now 7-d,2026-12-12T00:00:00+00:00,"Dec 12, 2026 at 8:00 AM",19
-geminids,US,now 7-d,2026-12-12T01:00:00+00:00,"Dec 12, 2026 at 9:00 AM",31
-geminids,US,now 7-d,2026-12-12T02:00:00+00:00,"Dec 12, 2026 at 10:00 AM",23
-geminids,US,now 7-d,2026-12-12T03:00:00+00:00,"Dec 12, 2026 at 11:00 AM",42
-geminids,US,now 7-d,2026-12-12T04:00:00+00:00,"Dec 12, 2026 at 12:00 PM",56
-geminids,US,now 7-d,2026-12-12T05:00:00+00:00,"Dec 12, 2026 at 1:00 PM",57
-geminids,US,now 7-d,2026-12-12T06:00:00+00:00,"Dec 12, 2026 at 2:00 PM",64
-geminids,US,now 7-d,2026-12-12T07:00:00+00:00,"Dec 12, 2026 at 3:00 PM",63
-geminids,US,now 7-d,2026-12-12T08:00:00+00:00,"Dec 12, 2026 at 4:00 PM",65
-geminids,US,now 7-d,2026-12-12T09:00:00+00:00,"Dec 12, 2026 at 5:00 PM",77
-geminids,US,now 7-d,2026-12-12T10:00:00+00:00,"Dec 12, 2026 at 6:00 PM",82
-geminids,US,now 7-d,2026-12-12T11:00:00+00:00,"Dec 12, 2026 at 7:00 PM",76
-geminids,US,now 7-d,2026-12-12T12:00:00+00:00,"Dec 12, 2026 at 8:00 PM",76
-geminids,US,now 7-d,2026-12-12T13:00:00+00:00,"Dec 12, 2026 at 9:00 PM",50
-geminids,US,now 7-d,2026-12-12T14:00:00+00:00,"Dec 12, 2026 at 10:00 PM",48
-geminids,US,now 7-d,2026-12-12T15:00:00+00:00,"Dec 12, 2026 at 11:00 PM",40
-geminids,US,now 7-d,2026-12-12T16:00:00+00:00,"Dec 13, 2026 at 12:00 AM",36
-geminids,US,now 7-d,2026-12-12T17:00:00+00:00,"Dec 13, 2026 at 1:00 AM",34
-geminids,US,now 7-d,2026-12-12T18:00:00+00:00,"Dec 13, 2026 at 2:00 AM",31
-geminids,US,now 7-d,2026-12-12T19:00:00+00:00,"Dec 13, 2026 at 3:00 AM",33
-geminids,US,now 7-d,2026-12-12T20:00:00+00:00,"Dec 13, 2026 at 4:00 AM",32
-geminids,US,now 7-d,2026-12-12T21:00:00+00:00,"Dec 13, 2026 at 5:00 AM",26
-geminids,US,now 7-d,2026-12-12T22:00:00+00:00,"Dec 13, 2026 at 6:00 AM",36
-geminids,US,now 7-d,2026-12-12T23:00:00+00:00,"Dec 13, 2026 at 7:00 AM",51
-geminids,US,now 7-d,2026-12-13T00:00:00+00:00,"Dec 13, 2026 at 8:00 AM",56
-geminids,US,now 7-d,2026-12-13T01:00:00+00:00,"Dec 13, 2026 at 9:00 AM",62
-geminids,US,now 7-d,2026-12-13T02:00:00+00:00,"Dec 13, 2026 at 10:00 AM",70
-geminids,US,now 7-d,2026-12-13T03:00:00+00:00,"Dec 13, 2026 at 11:00 AM",64
-geminids,US,now 7-d,2026-12-13T04:00:00+00:00,"Dec 13, 2026 at 12:00 PM",68
-geminids,US,now 7-d,2026-12-13T05:00:00+00:00,"Dec 13, 2026 at 1:00 PM",75
-geminids,US,now 7-d,2026-12-13T06:00:00+00:00,"Dec 13, 2026 at 2:00 PM",72
-geminids,US,now 7-d,2026-12-13T07:00:00+00:00,"Dec 13, 2026 at 3:00 PM",72
-geminids,US,now 7-d,2026-12-13T08:00:00+00:00,"Dec 13, 2026 at 4:00 PM",79
-geminids,US,now 7-d,2026-12-13T09:00:00+00:00,"Dec 13, 2026 at 5:00 PM",87
-geminids,US,now 7-d,2026-12-13T10:00:00+00:00,"Dec 13, 2026 at 6:00 PM",100
-geminids,US,now 7-d,2026-12-13T11:00:00+00:00,"Dec 13, 2026 at 7:00 PM",88
-geminids,US,now 7-d,2026-12-13T12:00:00+00:00,"Dec 13, 2026 at 8:00 PM",81
-geminids,US,now 7-d,2026-12-13T13:00:00+00:00,"Dec 13, 2026 at 9:00 PM",79
-inter vs torino,US,now 7-d,2026-12-12T20:00:00+00:00,"Dec 13, 2026 at 4:00 AM",2
-inter vs torino,US,now 7-d,2026-12-12T21:00:00+00:00,"Dec 13, 2026 at 5:00 AM",2
-inter vs torino,US,now 7-d,2026-12-12T22:00:00+00:00,"Dec 13, 2026 at 6:00 AM",2
-inter vs torino,US,now 7-d,2026-12-13T03:00:00+00:00,"Dec 13, 2026 at 11:00 AM",3
-inter vs torino,US,now 7-d,2026-12-13T04:00:00+00:00,"Dec 13, 2026 at 12:00 PM",3
-inter vs torino,US,now 7-d,2026-12-13T05:00:00+00:00,"Dec 13, 2026 at 1:00 PM",6
-inter vs torino,US,now 7-d,2026-12-13T06:00:00+00:00,"Dec 13, 2026 at 2:00 PM",10
-inter vs torino,US,now 7-d,2026-12-13T07:00:00+00:00,"Dec 13, 2026 at 3:00 PM",9
-inter vs torino,US,now 7-d,2026-12-13T09:00:00+00:00,"Dec 13, 2026 at 5:00 PM",11
-inter vs torino,US,now 7-d,2026-12-13T10:00:00+00:00,"Dec 13, 2026 at 6:00 PM",20
-inter vs torino,US,now 7-d,2026-12-13T11:00:00+00:00,"Dec 13, 2026 at 7:00 PM",13
-inter vs torino,US,now 7-d,2026-12-13T12:00:00+00:00,"Dec 13, 2026 at 8:00 PM",14
-inter vs torino,US,now 7-d,2026-12-13T13:00:00+00:00,"Dec 13, 2026 at 9:00 PM",100
+jamey johnson cancelled tour dates,US,now 7-d,2026-12-09T00:00:00+00:00,"Dec 9, 2026 at 8:00 AM",2
+jamey johnson cancelled tour dates,US,now 7-d,2026-12-14T14:00:00+00:00,"Dec 14, 2026 at 10:00 PM",100
+regina king,US,now 7-d,2026-12-07T15:00:00+00:00,"Dec 7, 2026 at 11:00 PM",3
+regina king,US,now 7-d,2026-12-07T16:00:00+00:00,"Dec 8, 2026 at 12:00 AM",3
+regina king,US,now 7-d,2026-12-07T17:00:00+00:00,"Dec 8, 2026 at 1:00 AM",3
+regina king,US,now 7-d,2026-12-07T18:00:00+00:00,"Dec 8, 2026 at 2:00 AM",4
+regina king,US,now 7-d,2026-12-07T19:00:00+00:00,"Dec 8, 2026 at 3:00 AM",4
+regina king,US,now 7-d,2026-12-07T20:00:00+00:00,"Dec 8, 2026 at 4:00 AM",4
+regina king,US,now 7-d,2026-12-07T21:00:00+00:00,"Dec 8, 2026 at 5:00 AM",4
+regina king,US,now 7-d,2026-12-07T22:00:00+00:00,"Dec 8, 2026 at 6:00 AM",4
+regina king,US,now 7-d,2026-12-07T23:00:00+00:00,"Dec 8, 2026 at 7:00 AM",6
+regina king,US,now 7-d,2026-12-08T00:00:00+00:00,"Dec 8, 2026 at 8:00 AM",6
+regina king,US,now 7-d,2026-12-08T01:00:00+00:00,"Dec 8, 2026 at 9:00 AM",7
+regina king,US,now 7-d,2026-12-08T02:00:00+00:00,"Dec 8, 2026 at 10:00 AM",4
+regina king,US,now 7-d,2026-12-08T03:00:00+00:00,"Dec 8, 2026 at 11:00 AM",6
+regina king,US,now 7-d,2026-12-08T04:00:00+00:00,"Dec 8, 2026 at 12:00 PM",7
+regina king,US,now 7-d,2026-12-08T05:00:00+00:00,"Dec 8, 2026 at 1:00 PM",5
+regina king,US,now 7-d,2026-12-08T06:00:00+00:00,"Dec 8, 2026 at 2:00 PM",8
+regina king,US,now 7-d,2026-12-08T07:00:00+00:00,"Dec 8, 2026 at 3:00 PM",13
+regina king,US,now 7-d,2026-12-08T13:00:00+00:00,"Dec 8, 2026 at 9:00 PM",5
+regina king,US,now 7-d,2026-12-08T14:00:00+00:00,"Dec 8, 2026 at 10:00 PM",3
+regina king,US,now 7-d,2026-12-08T15:00:00+00:00,"Dec 8, 2026 at 11:00 PM",4
+regina king,US,now 7-d,2026-12-08T16:00:00+00:00,"Dec 9, 2026 at 12:00 AM",4
+regina king,US,now 7-d,2026-12-08T17:00:00+00:00,"Dec 9, 2026 at 1:00 AM",4
+regina king,US,now 7-d,2026-12-08T18:00:00+00:00,"Dec 9, 2026 at 2:00 AM",3
+regina king,US,now 7-d,2026-12-08T19:00:00+00:00,"Dec 9, 2026 at 3:00 AM",4
+regina king,US,now 7-d,2026-12-08T20:00:00+00:00,"Dec 9, 2026 at 4:00 AM",5
+regina king,US,now 7-d,2026-12-08T21:00:00+00:00,"Dec 9, 2026 at 5:00 AM",2
+regina king,US,now 7-d,2026-12-08T22:00:00+00:00,"Dec 9, 2026 at 6:00 AM",5
+regina king,US,now 7-d,2026-12-08T23:00:00+00:00,"Dec 9, 2026 at 7:00 AM",4
+regina king,US,now 7-d,2026-12-09T00:00:00+00:00,"Dec 9, 2026 at 8:00 AM",5
+regina king,US,now 7-d,2026-12-09T01:00:00+00:00,"Dec 9, 2026 at 9:00 AM",9
+regina king,US,now 7-d,2026-12-09T02:00:00+00:00,"Dec 9, 2026 at 10:00 AM",6
+regina king,US,now 7-d,2026-12-09T03:00:00+00:00,"Dec 9, 2026 at 11:00 AM",8
+regina king,US,now 7-d,2026-12-09T04:00:00+00:00,"Dec 9, 2026 at 12:00 PM",9
+regina king,US,now 7-d,2026-12-09T05:00:00+00:00,"Dec 9, 2026 at 1:00 PM",10
+regina king,US,now 7-d,2026-12-09T06:00:00+00:00,"Dec 9, 2026 at 2:00 PM",10
+regina king,US,now 7-d,2026-12-09T07:00:00+00:00,"Dec 9, 2026 at 3:00 PM",13
+regina king,US,now 7-d,2026-12-09T13:00:00+00:00,"Dec 9, 2026 at 9:00 PM",7
+regina king,US,now 7-d,2026-12-09T14:00:00+00:00,"Dec 9, 2026 at 10:00 PM",4
+regina king,US,now 7-d,2026-12-09T15:00:00+00:00,"Dec 9, 2026 at 11:00 PM",6
+regina king,US,now 7-d,2026-12-09T16:00:00+00:00,"Dec 10, 2026 at 12:00 AM",5
+regina king,US,now 7-d,2026-12-09T17:00:00+00:00,"Dec 10, 2026 at 1:00 AM",4
+regina king,US,now 7-d,2026-12-09T18:00:00+00:00,"Dec 10, 2026 at 2:00 AM",4
+regina king,US,now 7-d,2026-12-09T19:00:00+00:00,"Dec 10, 2026 at 3:00 AM",5
+regina king,US,now 7-d,2026-12-09T20:00:00+00:00,"Dec 10, 2026 at 4:00 AM",6
+regina king,US,now 7-d,2026-12-09T21:00:00+00:00,"Dec 10, 2026 at 5:00 AM",5
+regina king,US,now 7-d,2026-12-09T22:00:00+00:00,"Dec 10, 2026 at 6:00 AM",3
+regina king,US,now 7-d,2026-12-09T23:00:00+00:00,"Dec 10, 2026 at 7:00 AM",4
+regina king,US,now 7-d,2026-12-10T00:00:00+00:00,"Dec 10, 2026 at 8:00 AM",8
+regina king,US,now 7-d,2026-12-10T01:00:00+00:00,"Dec 10, 2026 at 9:00 AM",6
+regina king,US,now 7-d,2026-12-10T02:00:00+00:00,"Dec 10, 2026 at 10:00 AM",8
+regina king,US,now 7-d,2026-12-10T03:00:00+00:00,"Dec 10, 2026 at 11:00 AM",8
+regina king,US,now 7-d,2026-12-10T04:00:00+00:00,"Dec 10, 2026 at 12:00 PM",9
+regina king,US,now 7-d,2026-12-10T05:00:00+00:00,"Dec 10, 2026 at 1:00 PM",9
+regina king,US,now 7-d,2026-12-10T06:00:00+00:00,"Dec 10, 2026 at 2:00 PM",11
+regina king,US,now 7-d,2026-12-10T07:00:00+00:00,"Dec 10, 2026 at 3:00 PM",10
+regina king,US,now 7-d,2026-12-10T14:00:00+00:00,"Dec 10, 2026 at 10:00 PM",5
+regina king,US,now 7-d,2026-12-10T15:00:00+00:00,"Dec 10, 2026 at 11:00 PM",3
+regina king,US,now 7-d,2026-12-10T16:00:00+00:00,"Dec 11, 2026 at 12:00 AM",4
+regina king,US,now 7-d,2026-12-10T17:00:00+00:00,"Dec 11, 2026 at 1:00 AM",4
+regina king,US,now 7-d,2026-12-10T18:00:00+00:00,"Dec 11, 2026 at 2:00 AM",6
+regina king,US,now 7-d,2026-12-10T19:00:00+00:00,"Dec 11, 2026 at 3:00 AM",4
+regina king,US,now 7-d,2026-12-10T20:00:00+00:00,"Dec 11, 2026 at 4:00 AM",5
+regina king,US,now 7-d,2026-12-10T21:00:00+00:00,"Dec 11, 2026 at 5:00 AM",5
+regina king,US,now 7-d,2026-12-10T22:00:00+00:00,"Dec 11, 2026 at 6:00 AM",3
+regina king,US,now 7-d,2026-12-10T23:00:00+00:00,"Dec 11, 2026 at 7:00 AM",4
+regina king,US,now 7-d,2026-12-11T00:00:00+00:00,"Dec 11, 2026 at 8:00 AM",12
+regina king,US,now 7-d,2026-12-11T01:00:00+00:00,"Dec 11, 2026 at 9:00 AM",4
+regina king,US,now 7-d,2026-12-11T02:00:00+00:00,"Dec 11, 2026 at 10:00 AM",5
+regina king,US,now 7-d,2026-12-11T03:00:00+00:00,"Dec 11, 2026 at 11:00 AM",6
+regina king,US,now 7-d,2026-12-11T04:00:00+00:00,"Dec 11, 2026 at 12:00 PM",7
+regina king,US,now 7-d,2026-12-11T05:00:00+00:00,"Dec 11, 2026 at 1:00 PM",9
+regina king,US,now 7-d,2026-12-11T06:00:00+00:00,"Dec 11, 2026 at 2:00 PM",11
+regina king,US,now 7-d,2026-12-11T07:00:00+00:00,"Dec 11, 2026 at 3:00 PM",12
+regina king,US,now 7-d,2026-12-11T08:00:00+00:00,"Dec 11, 2026 at 4:00 PM",13
+regina king,US,now 7-d,2026-12-11T13:00:00+00:00,"Dec 11, 2026 at 9:00 PM",4
+regina king,US,now 7-d,2026-12-11T14:00:00+00:00,"Dec 11, 2026 at 10:00 PM",6
+regina king,US,now 7-d,2026-12-11T15:00:00+00:00,"Dec 11, 2026 at 11:00 PM",5
+regina king,US,now 7-d,2026-12-11T16:00:00+00:00,"Dec 12, 2026 at 12:00 AM",6
+regina king,US,now 7-d,2026-12-11T17:00:00+00:00,"Dec 12, 2026 at 1:00 AM",7
+regina king,US,now 7-d,2026-12-11T18:00:00+00:00,"Dec 12, 2026 at 2:00 AM",4
+regina king,US,now 7-d,2026-12-11T19:00:00+00:00,"Dec 12, 2026 at 3:00 AM",4
+regina king,US,now 7-d,2026-12-11T20:00:00+00:00,"Dec 12, 2026 at 4:00 AM",5
+regina king,US,now 7-d,2026-12-11T21:00:00+00:00,"Dec 12, 2026 at 5:00 AM",5
+regina king,US,now 7-d,2026-12-11T22:00:00+00:00,"Dec 12, 2026 at 6:00 AM",4
+regina king,US,now 7-d,2026-12-11T23:00:00+00:00,"Dec 12, 2026 at 7:00 AM",8
+regina king,US,now 7-d,2026-12-12T00:00:00+00:00,"Dec 12, 2026 at 8:00 AM",8
+regina king,US,now 7-d,2026-12-12T01:00:00+00:00,"Dec 12, 2026 at 9:00 AM",8
+regina king,US,now 7-d,2026-12-12T02:00:00+00:00,"Dec 12, 2026 at 10:00 AM",6
+regina king,US,now 7-d,2026-12-12T03:00:00+00:00,"Dec 12, 2026 at 11:00 AM",9
+regina king,US,now 7-d,2026-12-12T04:00:00+00:00,"Dec 12, 2026 at 12:00 PM",6
+regina king,US,now 7-d,2026-12-12T05:00:00+00:00,"Dec 12, 2026 at 1:00 PM",9
+regina king,US,now 7-d,2026-12-12T06:00:00+00:00,"Dec 12, 2026 at 2:00 PM",10
+regina king,US,now 7-d,2026-12-12T09:00:00+00:00,"Dec 12, 2026 at 5:00 PM",15
+regina king,US,now 7-d,2026-12-12T11:00:00+00:00,"Dec 12, 2026 at 7:00 PM",12
+regina king,US,now 7-d,2026-12-12T12:00:00+00:00,"Dec 12, 2026 at 8:00 PM",8
+regina king,US,now 7-d,2026-12-12T13:00:00+00:00,"Dec 12, 2026 at 9:00 PM",6
+regina king,US,now 7-d,2026-12-12T14:00:00+00:00,"Dec 12, 2026 at 10:00 PM",4
+regina king,US,now 7-d,2026-12-12T15:00:00+00:00,"Dec 12, 2026 at 11:00 PM",6
+regina king,US,now 7-d,2026-12-12T16:00:00+00:00,"Dec 13, 2026 at 12:00 AM",6
+regina king,US,now 7-d,2026-12-12T17:00:00+00:00,"Dec 13, 2026 at 1:00 AM",7
+regina king,US,now 7-d,2026-12-12T18:00:00+00:00,"Dec 13, 2026 at 2:00 AM",5
+regina king,US,now 7-d,2026-12-12T19:00:00+00:00,"Dec 13, 2026 at 3:00 AM",6
+regina king,US,now 7-d,2026-12-12T20:00:00+00:00,"Dec 13, 2026 at 4:00 AM",6
+regina king,US,now 7-d,2026-12-12T21:00:00+00:00,"Dec 13, 2026 at 5:00 AM",8
+regina king,US,now 7-d,2026-12-12T22:00:00+00:00,"Dec 13, 2026 at 6:00 AM",6
+regina king,US,now 7-d,2026-12-12T23:00:00+00:00,"Dec 13, 2026 at 7:00 AM",6
+regina king,US,now 7-d,2026-12-13T00:00:00+00:00,"Dec 13, 2026 at 8:00 AM",8
+regina king,US,now 7-d,2026-12-13T01:00:00+00:00,"Dec 13, 2026 at 9:00 AM",7
+regina king,US,now 7-d,2026-12-13T02:00:00+00:00,"Dec 13, 2026 at 10:00 AM",11
+regina king,US,now 7-d,2026-12-13T03:00:00+00:00,"Dec 13, 2026 at 11:00 AM",10
+regina king,US,now 7-d,2026-12-13T04:00:00+00:00,"Dec 13, 2026 at 12:00 PM",8
+regina king,US,now 7-d,2026-12-13T05:00:00+00:00,"Dec 13, 2026 at 1:00 PM",11
+regina king,US,now 7-d,2026-12-13T06:00:00+00:00,"Dec 13, 2026 at 2:00 PM",12
+regina king,US,now 7-d,2026-12-13T07:00:00+00:00,"Dec 13, 2026 at 3:00 PM",9
+regina king,US,now 7-d,2026-12-13T14:00:00+00:00,"Dec 13, 2026 at 10:00 PM",9
+regina king,US,now 7-d,2026-12-13T15:00:00+00:00,"Dec 13, 2026 at 11:00 PM",9
+regina king,US,now 7-d,2026-12-13T16:00:00+00:00,"Dec 14, 2026 at 12:00 AM",6
+regina king,US,now 7-d,2026-12-13T17:00:00+00:00,"Dec 14, 2026 at 1:00 AM",5
+regina king,US,now 7-d,2026-12-13T18:00:00+00:00,"Dec 14, 2026 at 2:00 AM",3
+regina king,US,now 7-d,2026-12-13T19:00:00+00:00,"Dec 14, 2026 at 3:00 AM",4
+regina king,US,now 7-d,2026-12-13T20:00:00+00:00,"Dec 14, 2026 at 4:00 AM",6
+regina king,US,now 7-d,2026-12-13T21:00:00+00:00,"Dec 14, 2026 at 5:00 AM",4
+regina king,US,now 7-d,2026-12-13T22:00:00+00:00,"Dec 14, 2026 at 6:00 AM",6
+regina king,US,now 7-d,2026-12-13T23:00:00+00:00,"Dec 14, 2026 at 7:00 AM",6
+regina king,US,now 7-d,2026-12-14T00:00:00+00:00,"Dec 14, 2026 at 8:00 AM",6
+regina king,US,now 7-d,2026-12-14T01:00:00+00:00,"Dec 14, 2026 at 9:00 AM",7
+regina king,US,now 7-d,2026-12-14T02:00:00+00:00,"Dec 14, 2026 at 10:00 AM",6
+regina king,US,now 7-d,2026-12-14T03:00:00+00:00,"Dec 14, 2026 at 11:00 AM",5
+regina king,US,now 7-d,2026-12-14T04:00:00+00:00,"Dec 14, 2026 at 12:00 PM",5
+regina king,US,now 7-d,2026-12-14T05:00:00+00:00,"Dec 14, 2026 at 1:00 PM",8
+regina king,US,now 7-d,2026-12-14T06:00:00+00:00,"Dec 14, 2026 at 2:00 PM",8
+regina king,US,now 7-d,2026-12-14T07:00:00+00:00,"Dec 14, 2026 at 3:00 PM",9
+regina king,US,now 7-d,2026-12-14T12:00:00+00:00,"Dec 14, 2026 at 8:00 PM",8
+regina king,US,now 7-d,2026-12-14T13:00:00+00:00,"Dec 14, 2026 at 9:00 PM",4
+regina king,US,now 7-d,2026-12-14T14:00:00+00:00,"Dec 14, 2026 at 10:00 PM",100
+politics,US,now 7-d,2026-12-07T14:00:00+00:00,"Dec 7, 2026 at 10:00 PM",84
+politics,US,now 7-d,2026-12-07T15:00:00+00:00,"Dec 7, 2026 at 11:00 PM",85
+politics,US,now 7-d,2026-12-07T16:00:00+00:00,"Dec 8, 2026 at 12:00 AM",83
+politics,US,now 7-d,2026-12-07T17:00:00+00:00,"Dec 8, 2026 at 1:00 AM",87
+politics,US,now 7-d,2026-12-07T18:00:00+00:00,"Dec 8, 2026 at 2:00 AM",84
+politics,US,now 7-d,2026-12-07T19:00:00+00:00,"Dec 8, 2026 at 3:00 AM",87
+politics,US,now 7-d,2026-12-07T20:00:00+00:00,"Dec 8, 2026 at 4:00 AM",77
+politics,US,now 7-d,2026-12-07T21:00:00+00:00,"Dec 8, 2026 at 5:00 AM",70
+politics,US,now 7-d,2026-12-07T22:00:00+00:00,"Dec 8, 2026 at 6:00 AM",70
+politics,US,now 7-d,2026-12-07T23:00:00+00:00,"Dec 8, 2026 at 7:00 AM",72
+politics,US,now 7-d,2026-12-08T00:00:00+00:00,"Dec 8, 2026 at 8:00 AM",72
+politics,US,now 7-d,2026-12-08T01:00:00+00:00,"Dec 8, 2026 at 9:00 AM",71
+politics,US,now 7-d,2026-12-08T02:00:00+00:00,"Dec 8, 2026 at 10:00 AM",77
+politics,US,now 7-d,2026-12-08T03:00:00+00:00,"Dec 8, 2026 at 11:00 AM",78
+politics,US,now 7-d,2026-12-08T04:00:00+00:00,"Dec 8, 2026 at 12:00 PM",95
+politics,US,now 7-d,2026-12-08T05:00:00+00:00,"Dec 8, 2026 at 1:00 PM",91
+politics,US,now 7-d,2026-12-08T06:00:00+00:00,"Dec 8, 2026 at 2:00 PM",94
+politics,US,now 7-d,2026-12-08T07:00:00+00:00,"Dec 8, 2026 at 3:00 PM",89
+politics,US,now 7-d,2026-12-08T08:00:00+00:00,"Dec 8, 2026 at 4:00 PM",85
+politics,US,now 7-d,2026-12-08T09:00:00+00:00,"Dec 8, 2026 at 5:00 PM",88
+politics,US,now 7-d,2026-12-08T10:00:00+00:00,"Dec 8, 2026 at 6:00 PM",80
+politics,US,now 7-d,2026-12-08T11:00:00+00:00,"Dec 8, 2026 at 7:00 PM",68
+politics,US,now 7-d,2026-12-08T12:00:00+00:00,"Dec 8, 2026 at 8:00 PM",86
+politics,US,now 7-d,2026-12-08T13:00:00+00:00,"Dec 8, 2026 at 9:00 PM",100
+politics,US,now 7-d,2026-12-08T14:00:00+00:00,"Dec 8, 2026 at 10:00 PM",93
+politics,US,now 7-d,2026-12-08T15:00:00+00:00,"Dec 8, 2026 at 11:00 PM",96
+politics,US,now 7-d,2026-12-08T16:00:00+00:00,"Dec 9, 2026 at 12:00 AM",92
+politics,US,now 7-d,2026-12-08T17:00:00+00:00,"Dec 9, 2026 at 1:00 AM",95
+politics,US,now 7-d,2026-12-08T18:00:00+00:00,"Dec 9, 2026 at 2:00 AM",96
+politics,US,now 7-d,2026-12-08T19:00:00+00:00,"Dec 9, 2026 at 3:00 AM",86
+politics,US,now 7-d,2026-12-08T20:00:00+00:00,"Dec 9, 2026 at 4:00 AM",81
+politics,US,now 7-d,2026-12-08T21:00:00+00:00,"Dec 9, 2026 at 5:00 AM",82
+politics,US,now 7-d,2026-12-08T22:00:00+00:00,"Dec 9, 2026 at 6:00 AM",85
+politics,US,now 7-d,2026-12-08T23:00:00+00:00,"Dec 9, 2026 at 7:00 AM",79
+politics,US,now 7-d,2026-12-09T00:00:00+00:00,"Dec 9, 2026 at 8:00 AM",81
+politics,US,now 7-d,2026-12-09T01:00:00+00:00,"Dec 9, 2026 at 9:00 AM",81
+politics,US,now 7-d,2026-12-09T02:00:00+00:00,"Dec 9, 2026 at 10:00 AM",83
+politics,US,now 7-d,2026-12-09T03:00:00+00:00,"Dec 9, 2026 at 11:00 AM",88
+politics,US,now 7-d,2026-12-09T04:00:00+00:00,"Dec 9, 2026 at 12:00 PM",90
+politics,US,now 7-d,2026-12-09T05:00:00+00:00,"Dec 9, 2026 at 1:00 PM",94
+politics,US,now 7-d,2026-12-09T06:00:00+00:00,"Dec 9, 2026 at 2:00 PM",96
+politics,US,now 7-d,2026-12-09T07:00:00+00:00,"Dec 9, 2026 at 3:00 PM",88
+politics,US,now 7-d,2026-12-09T08:00:00+00:00,"Dec 9, 2026 at 4:00 PM",92
+politics,US,now 7-d,2026-12-09T09:00:00+00:00,"Dec 9, 2026 at 5:00 PM",79
+politics,US,now 7-d,2026-12-09T10:00:00+00:00,"Dec 9, 2026 at 6:00 PM",84
+politics,US,now 7-d,2026-12-09T11:00:00+00:00,"Dec 9, 2026 at 7:00 PM",77
+politics,US,now 7-d,2026-12-09T12:00:00+00:00,"Dec 9, 2026 at 8:00 PM",82
+politics,US,now 7-d,2026-12-09T13:00:00+00:00,"Dec 9, 2026 at 9:00 PM",83
+politics,US,now 7-d,2026-12-09T14:00:00+00:00,"Dec 9, 2026 at 10:00 PM",87
+politics,US,now 7-d,2026-12-09T15:00:00+00:00,"Dec 9, 2026 at 11:00 PM",87
+politics,US,now 7-d,2026-12-09T16:00:00+00:00,"Dec 10, 2026 at 12:00 AM",79
+politics,US,now 7-d,2026-12-09T17:00:00+00:00,"Dec 10, 2026 at 1:00 AM",90
+politics,US,now 7-d,2026-12-09T18:00:00+00:00,"Dec 10, 2026 at 2:00 AM",82
+politics,US,now 7-d,2026-12-09T19:00:00+00:00,"Dec 10, 2026 at 3:00 AM",84
+politics,US,now 7-d,2026-12-09T20:00:00+00:00,"Dec 10, 2026 at 4:00 AM",77
+politics,US,now 7-d,2026-12-09T21:00:00+00:00,"Dec 10, 2026 at 5:00 AM",76
+politics,US,now 7-d,2026-12-09T22:00:00+00:00,"Dec 10, 2026 at 6:00 AM",71
+politics,US,now 7-d,2026-12-09T23:00:00+00:00,"Dec 10, 2026 at 7:00 AM",71
+politics,US,now 7-d,2026-12-10T00:00:00+00:00,"Dec 10, 2026 at 8:00 AM",79
+politics,US,now 7-d,2026-12-10T01:00:00+00:00,"Dec 10, 2026 at 9:00 AM",76
+politics,US,now 7-d,2026-12-10T02:00:00+00:00,"Dec 10, 2026 at 10:00 AM",76
+politics,US,now 7-d,2026-12-10T03:00:00+00:00,"Dec 10, 2026 at 11:00 AM",86
+politics,US,now 7-d,2026-12-10T04:00:00+00:00,"Dec 10, 2026 at 12:00 PM",92
+politics,US,now 7-d,2026-12-10T05:00:00+00:00,"Dec 10, 2026 at 1:00 PM",91
+politics,US,now 7-d,2026-12-10T06:00:00+00:00,"Dec 10, 2026 at 2:00 PM",95
+politics,US,now 7-d,2026-12-10T07:00:00+00:00,"Dec 10, 2026 at 3:00 PM",88
+politics,US,now 7-d,2026-12-10T08:00:00+00:00,"Dec 10, 2026 at 4:00 PM",91
+politics,US,now 7-d,2026-12-10T09:00:00+00:00,"Dec 10, 2026 at 5:00 PM",83
+politics,US,now 7-d,2026-12-10T10:00:00+00:00,"Dec 10, 2026 at 6:00 PM",81
+politics,US,now 7-d,2026-12-10T11:00:00+00:00,"Dec 10, 2026 at 7:00 PM",64
+politics,US,now 7-d,2026-12-10T12:00:00+00:00,"Dec 10, 2026 at 8:00 PM",71
+politics,US,now 7-d,2026-12-10T13:00:00+00:00,"Dec 10, 2026 at 9:00 PM",82
+politics,US,now 7-d,2026-12-10T14:00:00+00:00,"Dec 10, 2026 at 10:00 PM",84
+politics,US,now 7-d,2026-12-10T15:00:00+00:00,"Dec 10, 2026 at 11:00 PM",85
+politics,US,now 7-d,2026-12-10T16:00:00+00:00,"Dec 11, 2026 at 12:00 AM",81
+politics,US,now 7-d,2026-12-10T17:00:00+00:00,"Dec 11, 2026 at 1:00 AM",87
+politics,US,now 7-d,2026-12-10T18:00:00+00:00,"Dec 11, 2026 at 2:00 AM",87
+politics,US,now 7-d,2026-12-10T19:00:00+00:00,"Dec 11, 2026 at 3:00 AM",82
+politics,US,now 7-d,2026-12-10T20:00:00+00:00,"Dec 11, 2026 at 4:00 AM",79
+politics,US,now 7-d,2026-12-10T21:00:00+00:00,"Dec 11, 2026 at 5:00 AM",81
+politics,US,now 7-d,2026-12-10T22:00:00+00:00,"Dec 11, 2026 at 6:00 AM",76
+politics,US,now 7-d,2026-12-10T23:00:00+00:00,"Dec 11, 2026 at 7:00 AM",72
+politics,US,now 7-d,2026-12-11T00:00:00+00:00,"Dec 11, 2026 at 8:00 AM",70
+politics,US,now 7-d,2026-12-11T01:00:00+00:00,"Dec 11, 2026 at 9:00 AM",77
+politics,US,now 7-d,2026-12-11T02:00:00+00:00,"Dec 11, 2026 at 10:00 AM",85
+politics,US,now 7-d,2026-12-11T03:00:00+00:00,"Dec 11, 2026 at 11:00 AM",86
+politics,US,now 7-d,2026-12-11T04:00:00+00:00,"Dec 11, 2026 at 12:00 PM",84
+politics,US,now 7-d,2026-12-11T05:00:00+00:00,"Dec 11, 2026 at 1:00 PM",93
+politics,US,now 7-d,2026-12-11T06:00:00+00:00,"Dec 11, 2026 at 2:00 PM",89
+politics,US,now 7-d,2026-12-11T07:00:00+00:00,"Dec 11, 2026 at 3:00 PM",93
+politics,US,now 7-d,2026-12-11T08:00:00+00:00,"Dec 11, 2026 at 4:00 PM",82
+politics,US,now 7-d,2026-12-11T09:00:00+00:00,"Dec 11, 2026 at 5:00 PM",85
+politics,US,now 7-d,2026-12-11T10:00:00+00:00,"Dec 11, 2026 at 6:00 PM",76
+politics,US,now 7-d,2026-12-11T11:00:00+00:00,"Dec 11, 2026 at 7:00 PM",64
+politics,US,now 7-d,2026-12-11T12:00:00+00:00,"Dec 11, 2026 at 8:00 PM",74
+politics,US,now 7-d,2026-12-11T13:00:00+00:00,"Dec 11, 2026 at 9:00 PM",77
+politics,US,now 7-d,2026-12-11T14:00:00+00:00,"Dec 11, 2026 at 10:00 PM",76
+politics,US,now 7-d,2026-12-11T15:00:00+00:00,"Dec 11, 2026 at 11:00 PM",84
+politics,US,now 7-d,2026-12-11T16:00:00+00:00,"Dec 12, 2026 at 12:00 AM",77
+politics,US,now 7-d,2026-12-11T17:00:00+00:00,"Dec 12, 2026 at 1:00 AM",78
+politics,US,now 7-d,2026-12-11T18:00:00+00:00,"Dec 12, 2026 at 2:00 AM",80
+politics,US,now 7-d,2026-12-11T19:00:00+00:00,"Dec 12, 2026 at 3:00 AM",72
+politics,US,now 7-d,2026-12-11T20:00:00+00:00,"Dec 12, 2026 at 4:00 AM",68
+politics,US,now 7-d,2026-12-11T21:00:00+00:00,"Dec 12, 2026 at 5:00 AM",67
+politics,US,now 7-d,2026-12-11T22:00:00+00:00,"Dec 12, 2026 at 6:00 AM",63
+politics,US,now 7-d,2026-12-11T23:00:00+00:00,"Dec 12, 2026 at 7:00 AM",60
+politics,US,now 7-d,2026-12-12T00:00:00+00:00,"Dec 12, 2026 at 8:00 AM",58
+politics,US,now 7-d,2026-12-12T01:00:00+00:00,"Dec 12, 2026 at 9:00 AM",61
+politics,US,now 7-d,2026-12-12T02:00:00+00:00,"Dec 12, 2026 at 10:00 AM",60
+politics,US,now 7-d,2026-12-12T03:00:00+00:00,"Dec 12, 2026 at 11:00 AM",69
+politics,US,now 7-d,2026-12-12T04:00:00+00:00,"Dec 12, 2026 at 12:00 PM",69
+politics,US,now 7-d,2026-12-12T05:00:00+00:00,"Dec 12, 2026 at 1:00 PM",70
+politics,US,now 7-d,2026-12-12T06:00:00+00:00,"Dec 12, 2026 at 2:00 PM",79
+politics,US,now 7-d,2026-12-12T07:00:00+00:00,"Dec 12, 2026 at 3:00 PM",77
+politics,US,now 7-d,2026-12-12T08:00:00+00:00,"Dec 12, 2026 at 4:00 PM",67
+politics,US,now 7-d,2026-12-12T09:00:00+00:00,"Dec 12, 2026 at 5:00 PM",68
+politics,US,now 7-d,2026-12-12T10:00:00+00:00,"Dec 12, 2026 at 6:00 PM",54
+politics,US,now 7-d,2026-12-12T11:00:00+00:00,"Dec 12, 2026 at 7:00 PM",62
+politics,US,now 7-d,2026-12-12T12:00:00+00:00,"Dec 12, 2026 at 8:00 PM",50
+politics,US,now 7-d,2026-12-12T13:00:00+00:00,"Dec 12, 2026 at 9:00 PM",53
+politics,US,now 7-d,2026-12-12T14:00:00+00:00,"Dec 12, 2026 at 10:00 PM",48
+politics,US,now 7-d,2026-12-12T15:00:00+00:00,"Dec 12, 2026 at 11:00 PM",61
+politics,US,now 7-d,2026-12-12T16:00:00+00:00,"Dec 13, 2026 at 12:00 AM",57
+politics,US,now 7-d,2026-12-12T17:00:00+00:00,"Dec 13, 2026 at 1:00 AM",60
+politics,US,now 7-d,2026-12-12T18:00:00+00:00,"Dec 13, 2026 at 2:00 AM",50
+politics,US,now 7-d,2026-12-12T19:00:00+00:00,"Dec 13, 2026 at 3:00 AM",55
+politics,US,now 7-d,2026-12-12T20:00:00+00:00,"Dec 13, 2026 at 4:00 AM",53
+politics,US,now 7-d,2026-12-12T21:00:00+00:00,"Dec 13, 2026 at 5:00 AM",60
+politics,US,now 7-d,2026-12-12T22:00:00+00:00,"Dec 13, 2026 at 6:00 AM",54
+politics,US,now 7-d,2026-12-12T23:00:00+00:00,"Dec 13, 2026 at 7:00 AM",51
+politics,US,now 7-d,2026-12-13T00:00:00+00:00,"Dec 13, 2026 at 8:00 AM",56
+politics,US,now 7-d,2026-12-13T01:00:00+00:00,"Dec 13, 2026 at 9:00 AM",53
+politics,US,now 7-d,2026-12-13T02:00:00+00:00,"Dec 13, 2026 at 10:00 AM",56
+politics,US,now 7-d,2026-12-13T03:00:00+00:00,"Dec 13, 2026 at 11:00 AM",61
+politics,US,now 7-d,2026-12-13T04:00:00+00:00,"Dec 13, 2026 at 12:00 PM",65
+politics,US,now 7-d,2026-12-13T05:00:00+00:00,"Dec 13, 2026 at 1:00 PM",71
+politics,US,now 7-d,2026-12-13T06:00:00+00:00,"Dec 13, 2026 at 2:00 PM",72
+politics,US,now 7-d,2026-12-13T07:00:00+00:00,"Dec 13, 2026 at 3:00 PM",74
+politics,US,now 7-d,2026-12-13T08:00:00+00:00,"Dec 13, 2026 at 4:00 PM",74
+politics,US,now 7-d,2026-12-13T09:00:00+00:00,"Dec 13, 2026 at 5:00 PM",62
+politics,US,now 7-d,2026-12-13T10:00:00+00:00,"Dec 13, 2026 at 6:00 PM",70
+politics,US,now 7-d,2026-12-13T11:00:00+00:00,"Dec 13, 2026 at 7:00 PM",63
+politics,US,now 7-d,2026-12-13T12:00:00+00:00,"Dec 13, 2026 at 8:00 PM",58
+politics,US,now 7-d,2026-12-13T13:00:00+00:00,"Dec 13, 2026 at 9:00 PM",64
+politics,US,now 7-d,2026-12-13T14:00:00+00:00,"Dec 13, 2026 at 10:00 PM",62
+politics,US,now 7-d,2026-12-13T15:00:00+00:00,"Dec 13, 2026 at 11:00 PM",67
+politics,US,now 7-d,2026-12-13T16:00:00+00:00,"Dec 14, 2026 at 12:00 AM",56
+politics,US,now 7-d,2026-12-13T17:00:00+00:00,"Dec 14, 2026 at 1:00 AM",50
+politics,US,now 7-d,2026-12-13T18:00:00+00:00,"Dec 14, 2026 at 2:00 AM",45
+politics,US,now 7-d,2026-12-13T19:00:00+00:00,"Dec 14, 2026 at 3:00 AM",50
+politics,US,now 7-d,2026-12-13T20:00:00+00:00,"Dec 14, 2026 at 4:00 AM",49
+politics,US,now 7-d,2026-12-13T21:00:00+00:00,"Dec 14, 2026 at 5:00 AM",49
+politics,US,now 7-d,2026-12-13T22:00:00+00:00,"Dec 14, 2026 at 6:00 AM",51
+politics,US,now 7-d,2026-12-13T23:00:00+00:00,"Dec 14, 2026 at 7:00 AM",51
+politics,US,now 7-d,2026-12-14T00:00:00+00:00,"Dec 14, 2026 at 8:00 AM",54
+politics,US,now 7-d,2026-12-14T01:00:00+00:00,"Dec 14, 2026 at 9:00 AM",60
+politics,US,now 7-d,2026-12-14T02:00:00+00:00,"Dec 14, 2026 at 10:00 AM",58
+politics,US,now 7-d,2026-12-14T03:00:00+00:00,"Dec 14, 2026 at 11:00 AM",63
+politics,US,now 7-d,2026-12-14T04:00:00+00:00,"Dec 14, 2026 at 12:00 PM",58
+politics,US,now 7-d,2026-12-14T05:00:00+00:00,"Dec 14, 2026 at 1:00 PM",61
+politics,US,now 7-d,2026-12-14T06:00:00+00:00,"Dec 14, 2026 at 2:00 PM",68
+politics,US,now 7-d,2026-12-14T07:00:00+00:00,"Dec 14, 2026 at 3:00 PM",72
+politics,US,now 7-d,2026-12-14T08:00:00+00:00,"Dec 14, 2026 at 4:00 PM",71
+politics,US,now 7-d,2026-12-14T09:00:00+00:00,"Dec 14, 2026 at 5:00 PM",52
+politics,US,now 7-d,2026-12-14T10:00:00+00:00,"Dec 14, 2026 at 6:00 PM",59
+politics,US,now 7-d,2026-12-14T11:00:00+00:00,"Dec 14, 2026 at 7:00 PM",47
+politics,US,now 7-d,2026-12-14T12:00:00+00:00,"Dec 14, 2026 at 8:00 PM",58
+politics,US,now 7-d,2026-12-14T13:00:00+00:00,"Dec 14, 2026 at 9:00 PM",78
+politics,US,now 7-d,2026-12-14T14:00:00+00:00,"Dec 14, 2026 at 10:00 PM",88
+sophia bush,US,now 7-d,2026-12-07T14:00:00+00:00,"Dec 7, 2026 at 10:00 PM",14
+sophia bush,US,now 7-d,2026-12-07T15:00:00+00:00,"Dec 7, 2026 at 11:00 PM",21
+sophia bush,US,now 7-d,2026-12-07T16:00:00+00:00,"Dec 8, 2026 at 12:00 AM",13
+sophia bush,US,now 7-d,2026-12-07T17:00:00+00:00,"Dec 8, 2026 at 1:00 AM",14
+sophia bush,US,now 7-d,2026-12-07T18:00:00+00:00,"Dec 8, 2026 at 2:00 AM",12
+sophia bush,US,now 7-d,2026-12-07T19:00:00+00:00,"Dec 8, 2026 at 3:00 AM",13
+sophia bush,US,now 7-d,2026-12-07T20:00:00+00:00,"Dec 8, 2026 at 4:00 AM",17
+sophia bush,US,now 7-d,2026-12-07T21:00:00+00:00,"Dec 8, 2026 at 5:00 AM",17
+sophia bush,US,now 7-d,2026-12-07T22:00:00+00:00,"Dec 8, 2026 at 6:00 AM",13
+sophia bush,US,now 7-d,2026-12-07T23:00:00+00:00,"Dec 8, 2026 at 7:00 AM",16
+sophia bush,US,now 7-d,2026-12-08T00:00:00+00:00,"Dec 8, 2026 at 8:00 AM",17
+sophia bush,US,now 7-d,2026-12-08T01:00:00+00:00,"Dec 8, 2026 at 9:00 AM",24
+sophia bush,US,now 7-d,2026-12-08T02:00:00+00:00,"Dec 8, 2026 at 10:00 AM",17
+sophia bush,US,now 7-d,2026-12-08T03:00:00+00:00,"Dec 8, 2026 at 11:00 AM",24
+sophia bush,US,now 7-d,2026-12-08T04:00:00+00:00,"Dec 8, 2026 at 12:00 PM",20
+sophia bush,US,now 7-d,2026-12-08T05:00:00+00:00,"Dec 8, 2026 at 1:00 PM",38
+sophia bush,US,now 7-d,2026-12-08T06:00:00+00:00,"Dec 8, 2026 at 2:00 PM",22
+sophia bush,US,now 7-d,2026-12-08T07:00:00+00:00,"Dec 8, 2026 at 3:00 PM",30
+sophia bush,US,now 7-d,2026-12-08T13:00:00+00:00,"Dec 8, 2026 at 9:00 PM",12
+sophia bush,US,now 7-d,2026-12-08T14:00:00+00:00,"Dec 8, 2026 at 10:00 PM",9
+sophia bush,US,now 7-d,2026-12-08T15:00:00+00:00,"Dec 8, 2026 at 11:00 PM",16
+sophia bush,US,now 7-d,2026-12-08T16:00:00+00:00,"Dec 9, 2026 at 12:00 AM",12
+sophia bush,US,now 7-d,2026-12-08T17:00:00+00:00,"Dec 9, 2026 at 1:00 AM",10
+sophia bush,US,now 7-d,2026-12-08T18:00:00+00:00,"Dec 9, 2026 at 2:00 AM",10
+sophia bush,US,now 7-d,2026-12-08T19:00:00+00:00,"Dec 9, 2026 at 3:00 AM",10
+sophia bush,US,now 7-d,2026-12-08T20:00:00+00:00,"Dec 9, 2026 at 4:00 AM",17
+sophia bush,US,now 7-d,2026-12-08T21:00:00+00:00,"Dec 9, 2026 at 5:00 AM",10
+sophia bush,US,now 7-d,2026-12-08T22:00:00+00:00,"Dec 9, 2026 at 6:00 AM",12
+sophia bush,US,now 7-d,2026-12-08T23:00:00+00:00,"Dec 9, 2026 at 7:00 AM",11
+sophia bush,US,now 7-d,2026-12-09T00:00:00+00:00,"Dec 9, 2026 at 8:00 AM",17
+sophia bush,US,now 7-d,2026-12-09T01:00:00+00:00,"Dec 9, 2026 at 9:00 AM",20
+sophia bush,US,now 7-d,2026-12-09T02:00:00+00:00,"Dec 9, 2026 at 10:00 AM",24
+sophia bush,US,now 7-d,2026-12-09T03:00:00+00:00,"Dec 9, 2026 at 11:00 AM",22
+sophia bush,US,now 7-d,2026-12-09T04:00:00+00:00,"Dec 9, 2026 at 12:00 PM",28
+sophia bush,US,now 7-d,2026-12-09T05:00:00+00:00,"Dec 9, 2026 at 1:00 PM",23
+sophia bush,US,now 7-d,2026-12-09T06:00:00+00:00,"Dec 9, 2026 at 2:00 PM",17
+sophia bush,US,now 7-d,2026-12-09T09:00:00+00:00,"Dec 9, 2026 at 5:00 PM",50
+sophia bush,US,now 7-d,2026-12-09T11:00:00+00:00,"Dec 9, 2026 at 7:00 PM",28
+sophia bush,US,now 7-d,2026-12-09T12:00:00+00:00,"Dec 9, 2026 at 8:00 PM",25
+sophia bush,US,now 7-d,2026-12-09T13:00:00+00:00,"Dec 9, 2026 at 9:00 PM",11
+sophia bush,US,now 7-d,2026-12-09T14:00:00+00:00,"Dec 9, 2026 at 10:00 PM",17
+sophia bush,US,now 7-d,2026-12-09T15:00:00+00:00,"Dec 9, 2026 at 11:00 PM",19
+sophia bush,US,now 7-d,2026-12-09T16:00:00+00:00,"Dec 10, 2026 at 12:00 AM",21
+sophia bush,US,now 7-d,2026-12-09T17:00:00+00:00,"Dec 10, 2026 at 1:00 AM",15
+sophia bush,US,now 7-d,2026-12-09T18:00:00+00:00,"Dec 10, 2026 at 2:00 AM",18
+sophia bush,US,now 7-d,2026-12-09T19:00:00+00:00,"Dec 10, 2026 at 3:00 AM",15
+sophia bush,US,now 7-d,2026-12-09T20:00:00+00:00,"Dec 10, 2026 at 4:00 AM",16
+sophia bush,US,now 7-d,2026-12-09T21:00:00+00:00,"Dec 10, 2026 at 5:00 AM",17
+sophia bush,US,now 7-d,2026-12-09T22:00:00+00:00,"Dec 10, 2026 at 6:00 AM",10
+sophia bush,US,now 7-d,2026-12-09T23:00:00+00:00,"Dec 10, 2026 at 7:00 AM",13
+sophia bush,US,now 7-d,2026-12-10T00:00:00+00:00,"Dec 10, 2026 at 8:00 AM",15
+sophia bush,US,now 7-d,2026-12-10T01:00:00+00:00,"Dec 10, 2026 at 9:00 AM",17
+sophia bush,US,now 7-d,2026-12-10T02:00:00+00:00,"Dec 10, 2026 at 10:00 AM",27
+sophia bush,US,now 7-d,2026-12-10T03:00:00+00:00,"Dec 10, 2026 at 11:00 AM",28
+sophia bush,US,now 7-d,2026-12-10T04:00:00+00:00,"Dec 10, 2026 at 12:00 PM",31
+sophia bush,US,now 7-d,2026-12-10T05:00:00+00:00,"Dec 10, 2026 at 1:00 PM",31
+sophia bush,US,now 7-d,2026-12-10T06:00:00+00:00,"Dec 10, 2026 at 2:00 PM",21
+sophia bush,US,now 7-d,2026-12-10T12:00:00+00:00,"Dec 10, 2026 at 8:00 PM",33
+sophia bush,US,now 7-d,2026-12-10T13:00:00+00:00,"Dec 10, 2026 at 9:00 PM",9
+sophia bush,US,now 7-d,2026-12-10T14:00:00+00:00,"Dec 10, 2026 at 10:00 PM",11
+sophia bush,US,now 7-d,2026-12-10T15:00:00+00:00,"Dec 10, 2026 at 11:00 PM",15
+sophia bush,US,now 7-d,2026-12-10T16:00:00+00:00,"Dec 11, 2026 at 12:00 AM",13
+sophia bush,US,now 7-d,2026-12-10T17:00:00+00:00,"Dec 11, 2026 at 1:00 AM",15
+sophia bush,US,now 7-d,2026-12-10T18:00:00+00:00,"Dec 11, 2026 at 2:00 AM",19
+sophia bush,US,now 7-d,2026-12-10T19:00:00+00:00,"Dec 11, 2026 at 3:00 AM",21
+sophia bush,US,now 7-d,2026-12-10T20:00:00+00:00,"Dec 11, 2026 at 4:00 AM",22
+sophia bush,US,now 7-d,2026-12-10T21:00:00+00:00,"Dec 11, 2026 at 5:00 AM",17
+sophia bush,US,now 7-d,2026-12-10T22:00:00+00:00,"Dec 11, 2026 at 6:00 AM",19
+sophia bush,US,now 7-d,2026-12-10T23:00:00+00:00,"Dec 11, 2026 at 7:00 AM",14
+sophia bush,US,now 7-d,2026-12-11T00:00:00+00:00,"Dec 11, 2026 at 8:00 AM",22
+sophia bush,US,now 7-d,2026-12-11T01:00:00+00:00,"Dec 11, 2026 at 9:00 AM",21
+sophia bush,US,now 7-d,2026-12-11T02:00:00+00:00,"Dec 11, 2026 at 10:00 AM",23
+sophia bush,US,now 7-d,2026-12-11T03:00:00+00:00,"Dec 11, 2026 at 11:00 AM",32
+sophia bush,US,now 7-d,2026-12-11T04:00:00+00:00,"Dec 11, 2026 at 12:00 PM",20
+sophia bush,US,now 7-d,2026-12-11T05:00:00+00:00,"Dec 11, 2026 at 1:00 PM",26
+sophia bush,US,now 7-d,2026-12-11T06:00:00+00:00,"Dec 11, 2026 at 2:00 PM",15
+sophia bush,US,now 7-d,2026-12-11T11:00:00+00:00,"Dec 11, 2026 at 7:00 PM",22
+sophia bush,US,now 7-d,2026-12-11T12:00:00+00:00,"Dec 11, 2026 at 8:00 PM",13
+sophia bush,US,now 7-d,2026-12-11T13:00:00+00:00,"Dec 11, 2026 at 9:00 PM",9
+sophia bush,US,now 7-d,2026-12-11T14:00:00+00:00,"Dec 11, 2026 at 10:00 PM",9
+sophia bush,US,now 7-d,2026-12-11T15:00:00+00:00,"Dec 11, 2026 at 11:00 PM",11
+sophia bush,US,now 7-d,2026-12-11T16:00:00+00:00,"Dec 12, 2026 at 12:00 AM",13
+sophia bush,US,now 7-d,2026-12-11T17:00:00+00:00,"Dec 12, 2026 at 1:00 AM",22
+sophia bush,US,now 7-d,2026-12-11T18:00:00+00:00,"Dec 12, 2026 at 2:00 AM",14
+sophia bush,US,now 7-d,2026-12-11T19:00:00+00:00,"Dec 12, 2026 at 3:00 AM",15
+sophia bush,US,now 7-d,2026-12-11T20:00:00+00:00,"Dec 12, 2026 at 4:00 AM",18
+sophia bush,US,now 7-d,2026-12-11T21:00:00+00:00,"Dec 12, 2026 at 5:00 AM",12
+sophia bush,US,now 7-d,2026-12-11T22:00:00+00:00,"Dec 12, 2026 at 6:00 AM",12
+sophia bush,US,now 7-d,2026-12-11T23:00:00+00:00,"Dec 12, 2026 at 7:00 AM",18
+sophia bush,US,now 7-d,2026-12-12T00:00:00+00:00,"Dec 12, 2026 at 8:00 AM",14
+sophia bush,US,now 7-d,2026-12-12T01:00:00+00:00,"Dec 12, 2026 at 9:00 AM",21
+sophia bush,US,now 7-d,2026-12-12T02:00:00+00:00,"Dec 12, 2026 at 10:00 AM",22
+sophia bush,US,now 7-d,2026-12-12T03:00:00+00:00,"Dec 12, 2026 at 11:00 AM",24
+sophia bush,US,now 7-d,2026-12-12T04:00:00+00:00,"Dec 12, 2026 at 12:00 PM",28
+sophia bush,US,now 7-d,2026-12-12T05:00:00+00:00,"Dec 12, 2026 at 1:00 PM",23
+sophia bush,US,now 7-d,2026-12-12T06:00:00+00:00,"Dec 12, 2026 at 2:00 PM",18
+sophia bush,US,now 7-d,2026-12-12T07:00:00+00:00,"Dec 12, 2026 at 3:00 PM",38
+sophia bush,US,now 7-d,2026-12-12T12:00:00+00:00,"Dec 12, 2026 at 8:00 PM",21
+sophia bush,US,now 7-d,2026-12-12T13:00:00+00:00,"Dec 12, 2026 at 9:00 PM",16
+sophia bush,US,now 7-d,2026-12-12T14:00:00+00:00,"Dec 12, 2026 at 10:00 PM",14
+sophia bush,US,now 7-d,2026-12-12T15:00:00+00:00,"Dec 12, 2026 at 11:00 PM",17
+sophia bush,US,now 7-d,2026-12-12T16:00:00+00:00,"Dec 13, 2026 at 12:00 AM",11
+sophia bush,US,now 7-d,2026-12-12T17:00:00+00:00,"Dec 13, 2026 at 1:00 AM",13
+sophia bush,US,now 7-d,2026-12-12T18:00:00+00:00,"Dec 13, 2026 at 2:00 AM",16
+sophia bush,US,now 7-d,2026-12-12T19:00:00+00:00,"Dec 13, 2026 at 3:00 AM",12
+sophia bush,US,now 7-d,2026-12-12T20:00:00+00:00,"Dec 13, 2026 at 4:00 AM",15
+sophia bush,US,now 7-d,2026-12-12T21:00:00+00:00,"Dec 13, 2026 at 5:00 AM",13
+sophia bush,US,now 7-d,2026-12-12T22:00:00+00:00,"Dec 13, 2026 at 6:00 AM",17
+sophia bush,US,now 7-d,2026-12-12T23:00:00+00:00,"Dec 13, 2026 at 7:00 AM",16
+sophia bush,US,now 7-d,2026-12-13T00:00:00+00:00,"Dec 13, 2026 at 8:00 AM",25
+sophia bush,US,now 7-d,2026-12-13T01:00:00+00:00,"Dec 13, 2026 at 9:00 AM",19
+sophia bush,US,now 7-d,2026-12-13T02:00:00+00:00,"Dec 13, 2026 at 10:00 AM",22
+sophia bush,US,now 7-d,2026-12-13T03:00:00+00:00,"Dec 13, 2026 at 11:00 AM",24
+sophia bush,US,now 7-d,2026-12-13T04:00:00+00:00,"Dec 13, 2026 at 12:00 PM",20
+sophia bush,US,now 7-d,2026-12-13T05:00:00+00:00,"Dec 13, 2026 at 1:00 PM",19
+sophia bush,US,now 7-d,2026-12-13T06:00:00+00:00,"Dec 13, 2026 at 2:00 PM",26
+sophia bush,US,now 7-d,2026-12-13T07:00:00+00:00,"Dec 13, 2026 at 3:00 PM",21
+sophia bush,US,now 7-d,2026-12-13T10:00:00+00:00,"Dec 13, 2026 at 6:00 PM",40
+sophia bush,US,now 7-d,2026-12-13T11:00:00+00:00,"Dec 13, 2026 at 7:00 PM",30
+sophia bush,US,now 7-d,2026-12-13T12:00:00+00:00,"Dec 13, 2026 at 8:00 PM",23
+sophia bush,US,now 7-d,2026-12-13T13:00:00+00:00,"Dec 13, 2026 at 9:00 PM",15
+sophia bush,US,now 7-d,2026-12-13T14:00:00+00:00,"Dec 13, 2026 at 10:00 PM",13
+sophia bush,US,now 7-d,2026-12-13T15:00:00+00:00,"Dec 13, 2026 at 11:00 PM",17
+sophia bush,US,now 7-d,2026-12-13T16:00:00+00:00,"Dec 14, 2026 at 12:00 AM",10
+sophia bush,US,now 7-d,2026-12-13T17:00:00+00:00,"Dec 14, 2026 at 1:00 AM",11
+sophia bush,US,now 7-d,2026-12-13T18:00:00+00:00,"Dec 14, 2026 at 2:00 AM",13
+sophia bush,US,now 7-d,2026-12-13T19:00:00+00:00,"Dec 14, 2026 at 3:00 AM",8
+sophia bush,US,now 7-d,2026-12-13T20:00:00+00:00,"Dec 14, 2026 at 4:00 AM",14
+sophia bush,US,now 7-d,2026-12-13T21:00:00+00:00,"Dec 14, 2026 at 5:00 AM",11
+sophia bush,US,now 7-d,2026-12-13T22:00:00+00:00,"Dec 14, 2026 at 6:00 AM",12
+sophia bush,US,now 7-d,2026-12-13T23:00:00+00:00,"Dec 14, 2026 at 7:00 AM",12
+sophia bush,US,now 7-d,2026-12-14T00:00:00+00:00,"Dec 14, 2026 at 8:00 AM",20
+sophia bush,US,now 7-d,2026-12-14T01:00:00+00:00,"Dec 14, 2026 at 9:00 AM",16
+sophia bush,US,now 7-d,2026-12-14T02:00:00+00:00,"Dec 14, 2026 at 10:00 AM",19
+sophia bush,US,now 7-d,2026-12-14T03:00:00+00:00,"Dec 14, 2026 at 11:00 AM",20
+sophia bush,US,now 7-d,2026-12-14T04:00:00+00:00,"Dec 14, 2026 at 12:00 PM",24
+sophia bush,US,now 7-d,2026-12-14T05:00:00+00:00,"Dec 14, 2026 at 1:00 PM",23
+sophia bush,US,now 7-d,2026-12-14T06:00:00+00:00,"Dec 14, 2026 at 2:00 PM",27
+sophia bush,US,now 7-d,2026-12-14T07:00:00+00:00,"Dec 14, 2026 at 3:00 PM",20
+sophia bush,US,now 7-d,2026-12-14T08:00:00+00:00,"Dec 14, 2026 at 4:00 PM",25
+sophia bush,US,now 7-d,2026-12-14T10:00:00+00:00,"Dec 14, 2026 at 6:00 PM",33
+sophia bush,US,now 7-d,2026-12-14T11:00:00+00:00,"Dec 14, 2026 at 7:00 PM",22
+sophia bush,US,now 7-d,2026-12-14T12:00:00+00:00,"Dec 14, 2026 at 8:00 PM",22
+sophia bush,US,now 7-d,2026-12-14T13:00:00+00:00,"Dec 14, 2026 at 9:00 PM",13
+sophia bush,US,now 7-d,2026-12-14T14:00:00+00:00,"Dec 14, 2026 at 10:00 PM",100
