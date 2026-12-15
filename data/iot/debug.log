@@ -1,24 +1,24 @@
 预热首页 HTTP 200，cookies=['NID']
-HK 关键词: ['警是個大佬', '吳卓羲', '新 豐 中心', '王曼昱']
-explore[警是個大佬] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 警是個大佬: 12 点, 峰值 100
-explore[吳卓羲] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 吳卓羲: 32 点, 峰值 100
-explore[新 豐 中心] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 新 豐 中心: 9 点, 峰值 100
-explore[王曼昱] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 王曼昱: 16 点, 峰值 100
-写出 data/iot/HK-2026-12-14.csv (69 行)
-写出 data/iot/latest-hk.csv (69 行)
-US 关键词: ['jamey johnson cancelled tour dates', 'regina king', 'politics', 'sophia bush']
-explore[jamey johnson cancelled tour dates] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK jamey johnson cancelled tour dates: 2 点, 峰值 100
-explore[regina king] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK regina king: 135 点, 峰值 100
-explore[politics] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK politics: 169 点, 峰值 100
-explore[sophia bush] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK sophia bush: 145 点, 峰值 100
-写出 data/iot/US-2026-12-14.csv (451 行)
-写出 data/iot/latest-us.csv (451 行)
-完成，共 520 行
+HK 关键词: ['生日', 'honor', '袁文傑', '李亞男']
+explore[生日] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 生日: 161 点, 峰值 100
+explore[honor] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK honor: 148 点, 峰值 100
+explore[袁文傑] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 袁文傑: 7 点, 峰值 100
+explore[李亞男] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 李亞男: 5 点, 峰值 100
+写出 data/iot/HK-2026-12-15.csv (321 行)
+写出 data/iot/latest-hk.csv (321 行)
+US 关键词: ['real zaragoza - barcelona', 'real zaragoza vs barcelona', 'man city vs bradford city', 'thomas castellanos']
+explore[real zaragoza - barcelona] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK real zaragoza - barcelona: 31 点, 峰值 100
+explore[real zaragoza vs barcelona] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK real zaragoza vs barcelona: 26 点, 峰值 100
+explore[man city vs bradford city] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK man city vs bradford city: 18 点, 峰值 100
+explore[thomas castellanos] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK thomas castellanos: 18 点, 峰值 100
+写出 data/iot/US-2026-12-15.csv (93 行)
+写出 data/iot/latest-us.csv (93 行)
+完成，共 414 行
