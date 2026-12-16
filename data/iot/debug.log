@@ -1,24 +1,24 @@
 预热首页 HTTP 200，cookies=['NID']
-HK 关键词: ['生日', 'honor', '袁文傑', '李亞男']
-explore[生日] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 生日: 161 点, 峰值 100
-explore[honor] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK honor: 148 点, 峰值 100
-explore[袁文傑] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 袁文傑: 7 点, 峰值 100
-explore[李亞男] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 李亞男: 5 点, 峰值 100
-写出 data/iot/HK-2026-12-15.csv (321 行)
-写出 data/iot/latest-hk.csv (321 行)
-US 关键词: ['real zaragoza - barcelona', 'real zaragoza vs barcelona', 'man city vs bradford city', 'thomas castellanos']
-explore[real zaragoza - barcelona] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK real zaragoza - barcelona: 31 点, 峰值 100
-explore[real zaragoza vs barcelona] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK real zaragoza vs barcelona: 26 点, 峰值 100
-explore[man city vs bradford city] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK man city vs bradford city: 18 点, 峰值 100
-explore[thomas castellanos] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK thomas castellanos: 18 点, 峰值 100
-写出 data/iot/US-2026-12-15.csv (93 行)
-写出 data/iot/latest-us.csv (93 行)
-完成，共 414 行
+HK 关键词: ['老年', '失踪者', '许晋亨', 'india vs sri lanka']
+explore[老年] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 老年: 20 点, 峰值 100
+explore[失踪者] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 失踪者: 5 点, 峰值 100
+explore[许晋亨] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 许晋亨: 5 点, 峰值 100
+explore[india vs sri lanka] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK india vs sri lanka: 14 点, 峰值 100
+写出 data/iot/HK-2026-12-16.csv (44 行)
+写出 data/iot/latest-hk.csv (44 行)
+US 关键词: ['world', 'donald trump g20 summit', 'lindsey vonn net worth', 'погода']
+explore[world] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK world: 169 点, 峰值 100
+explore[donald trump g20 summit] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK donald trump g20 summit: 29 点, 峰值 100
+explore[lindsey vonn net worth] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK lindsey vonn net worth: 4 点, 峰值 100
+explore[погода] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK погода: 169 点, 峰值 100
+写出 data/iot/US-2026-12-16.csv (371 行)
+写出 data/iot/latest-us.csv (371 行)
+完成，共 415 行
