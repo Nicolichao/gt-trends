@@ -1,24 +1,24 @@
 预热首页 HTTP 200，cookies=['NID']
-HK 关键词: ['老年', '失踪者', '许晋亨', 'india vs sri lanka']
-explore[老年] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 老年: 20 点, 峰值 100
-explore[失踪者] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 失踪者: 5 点, 峰值 100
-explore[许晋亨] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 许晋亨: 5 点, 峰值 100
-explore[india vs sri lanka] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK india vs sri lanka: 14 点, 峰值 100
-写出 data/iot/HK-2026-12-16.csv (44 行)
-写出 data/iot/latest-hk.csv (44 行)
-US 关键词: ['world', 'donald trump g20 summit', 'lindsey vonn net worth', 'погода']
-explore[world] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK world: 169 点, 峰值 100
-explore[donald trump g20 summit] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK donald trump g20 summit: 29 点, 峰值 100
-explore[lindsey vonn net worth] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK lindsey vonn net worth: 4 点, 峰值 100
-explore[погода] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK погода: 169 点, 峰值 100
-写出 data/iot/US-2026-12-16.csv (371 行)
-写出 data/iot/latest-us.csv (371 行)
-完成，共 415 行
+HK 关键词: ['翱然', '赛马', 'lakers', '灰狼對湖人']
+explore[翱然] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 翱然: 5 点, 峰值 100
+explore[赛马] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 赛马: 105 点, 峰值 100
+explore[lakers] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK lakers: 22 点, 峰值 100
+explore[灰狼對湖人] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 灰狼對湖人: 5 点, 峰值 100
+写出 data/iot/HK-2026-12-17.csv (137 行)
+写出 data/iot/latest-hk.csv (137 行)
+US 关键词: ['insurance', 'spacex launch', 'andrew garfield', 'covid test']
+explore[insurance] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK insurance: 169 点, 峰值 100
+explore[spacex launch] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK spacex launch: 145 点, 峰值 100
+explore[andrew garfield] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK andrew garfield: 169 点, 峰值 100
+explore[covid test] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK covid test: 169 点, 峰值 100
+写出 data/iot/US-2026-12-17.csv (652 行)
+写出 data/iot/latest-us.csv (652 行)
+完成，共 789 行
