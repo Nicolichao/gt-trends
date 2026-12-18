@@ -1,24 +1,24 @@
 预热首页 HTTP 200，cookies=['NID']
-HK 关键词: ['翱然', '赛马', 'lakers', '灰狼對湖人']
-explore[翱然] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 翱然: 5 点, 峰值 100
-explore[赛马] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 赛马: 105 点, 峰值 100
-explore[lakers] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK lakers: 22 点, 峰值 100
-explore[灰狼對湖人] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 灰狼對湖人: 5 点, 峰值 100
-写出 data/iot/HK-2026-12-17.csv (137 行)
-写出 data/iot/latest-hk.csv (137 行)
-US 关键词: ['insurance', 'spacex launch', 'andrew garfield', 'covid test']
-explore[insurance] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK insurance: 169 点, 峰值 100
-explore[spacex launch] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK spacex launch: 145 点, 峰值 100
-explore[andrew garfield] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK andrew garfield: 169 点, 峰值 100
-explore[covid test] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK covid test: 169 点, 峰值 100
-写出 data/iot/US-2026-12-17.csv (652 行)
-写出 data/iot/latest-us.csv (652 行)
-完成，共 789 行
+HK 关键词: ['吳若希', '港漂', '轉會', 'hibor']
+explore[吳若希] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 吳若希: 5 点, 峰值 100
+explore[港漂] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 港漂: 6 点, 峰值 100
+explore[轉會] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 轉會: 110 点, 峰值 100
+explore[hibor] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK hibor: 47 点, 峰值 100
+写出 data/iot/HK-2026-12-18.csv (168 行)
+写出 data/iot/latest-hk.csv (168 行)
+US 关键词: ['viola davis', 'anya taylor-joy', 'loki', 'green card social media requirement']
+explore[viola davis] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK viola davis: 146 点, 峰值 100
+explore[anya taylor-joy] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK anya taylor-joy: 169 点, 峰值 100
+explore[loki] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK loki: 169 点, 峰值 100
+explore[green card social media requirement] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK green card social media requirement: 2 点, 峰值 100
+写出 data/iot/US-2026-12-18.csv (486 行)
+写出 data/iot/latest-us.csv (486 行)
+完成，共 654 行
