@@ -1,24 +1,24 @@
 预热首页 HTTP 200，cookies=['NID']
-HK 关键词: ['吳若希', '港漂', '轉會', 'hibor']
-explore[吳若希] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 吳若希: 5 点, 峰值 100
-explore[港漂] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 港漂: 6 点, 峰值 100
-explore[轉會] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 轉會: 110 点, 峰值 100
-explore[hibor] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK hibor: 47 点, 峰值 100
-写出 data/iot/HK-2026-12-18.csv (168 行)
-写出 data/iot/latest-hk.csv (168 行)
-US 关键词: ['viola davis', 'anya taylor-joy', 'loki', 'green card social media requirement']
-explore[viola davis] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK viola davis: 146 点, 峰值 100
-explore[anya taylor-joy] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK anya taylor-joy: 169 点, 峰值 100
-explore[loki] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK loki: 169 点, 峰值 100
-explore[green card social media requirement] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK green card social media requirement: 2 点, 峰值 100
-写出 data/iot/US-2026-12-18.csv (486 行)
-写出 data/iot/latest-us.csv (486 行)
-完成，共 654 行
+HK 关键词: ['鄭秀文', '黄仁勋', '梁傑財', '廖伟雄']
+explore[鄭秀文] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 鄭秀文: 14 点, 峰值 100
+explore[黄仁勋] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 黄仁勋: 99 点, 峰值 100
+explore[梁傑財] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 梁傑財: 112 点, 峰值 100
+explore[廖伟雄] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 廖伟雄: 4 点, 峰值 100
+写出 data/iot/HK-2026-12-19.csv (229 行)
+写出 data/iot/latest-hk.csv (229 行)
+US 关键词: ['who won?', 'simu liu', '내일 날씨', 'marvel secret wars release date']
+explore[who won?] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK who won?: 33 点, 峰值 100
+explore[simu liu] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK simu liu: 168 点, 峰值 100
+explore[내일 날씨] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 내일 날씨: 53 点, 峰值 100
+explore[marvel secret wars release date] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK marvel secret wars release date: 43 点, 峰值 100
+写出 data/iot/US-2026-12-19.csv (297 行)
+写出 data/iot/latest-us.csv (297 行)
+完成，共 526 行
