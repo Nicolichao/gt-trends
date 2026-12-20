@@ -1,24 +1,24 @@
 预热首页 HTTP 200，cookies=['NID']
-HK 关键词: ['鄭秀文', '黄仁勋', '梁傑財', '廖伟雄']
-explore[鄭秀文] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 鄭秀文: 14 点, 峰值 100
-explore[黄仁勋] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 黄仁勋: 99 点, 峰值 100
-explore[梁傑財] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 梁傑財: 112 点, 峰值 100
-explore[廖伟雄] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 廖伟雄: 4 点, 峰值 100
-写出 data/iot/HK-2026-12-19.csv (229 行)
-写出 data/iot/latest-hk.csv (229 行)
-US 关键词: ['who won?', 'simu liu', '내일 날씨', 'marvel secret wars release date']
-explore[who won?] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK who won?: 33 点, 峰值 100
-explore[simu liu] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK simu liu: 168 点, 峰值 100
-explore[내일 날씨] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 내일 날씨: 53 点, 峰值 100
-explore[marvel secret wars release date] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK marvel secret wars release date: 43 点, 峰值 100
-写出 data/iot/US-2026-12-19.csv (297 行)
-写出 data/iot/latest-us.csv (297 行)
-完成，共 526 行
+HK 关键词: ['張慕童', '金塊對湖人', '投資', 'nuggets vs lakers']
+explore[張慕童] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 張慕童: 4 点, 峰值 100
+explore[金塊對湖人] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 金塊對湖人: 5 点, 峰值 100
+explore[投資] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 投資: 139 点, 峰值 100
+explore[nuggets vs lakers] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK nuggets vs lakers: 5 点, 峰值 100
+写出 data/iot/HK-2026-12-20.csv (153 行)
+写出 data/iot/latest-hk.csv (153 行)
+US 关键词: ['howard lutnick', 'tom hiddleston', 'tucker carlson', 'dinghy']
+explore[howard lutnick] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK howard lutnick: 158 点, 峰值 100
+explore[tom hiddleston] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK tom hiddleston: 169 点, 峰值 100
+explore[tucker carlson] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK tucker carlson: 168 点, 峰值 100
+explore[dinghy] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK dinghy: 102 点, 峰值 100
+写出 data/iot/US-2026-12-20.csv (597 行)
+写出 data/iot/latest-us.csv (597 行)
+完成，共 750 行
