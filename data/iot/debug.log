@@ -1,24 +1,24 @@
 预热首页 HTTP 200，cookies=['NID']
-HK 关键词: ['張慕童', '金塊對湖人', '投資', 'nuggets vs lakers']
-explore[張慕童] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 張慕童: 4 点, 峰值 100
-explore[金塊對湖人] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 金塊對湖人: 5 点, 峰值 100
-explore[投資] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 投資: 139 点, 峰值 100
-explore[nuggets vs lakers] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK nuggets vs lakers: 5 点, 峰值 100
-写出 data/iot/HK-2026-12-20.csv (153 行)
-写出 data/iot/latest-hk.csv (153 行)
-US 关键词: ['howard lutnick', 'tom hiddleston', 'tucker carlson', 'dinghy']
-explore[howard lutnick] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK howard lutnick: 158 点, 峰值 100
-explore[tom hiddleston] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK tom hiddleston: 169 点, 峰值 100
-explore[tucker carlson] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK tucker carlson: 168 点, 峰值 100
-explore[dinghy] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK dinghy: 102 点, 峰值 100
-写出 data/iot/US-2026-12-20.csv (597 行)
-写出 data/iot/latest-us.csv (597 行)
-完成，共 750 行
+HK 关键词: ['駭客入侵', '冬至', '一粥麵', 'flight']
+explore[駭客入侵] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 駭客入侵: 7 点, 峰值 100
+explore[冬至] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 冬至: 155 点, 峰值 100
+explore[一粥麵] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 一粥麵: 101 点, 峰值 100
+explore[flight] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK flight: 169 点, 峰值 100
+写出 data/iot/HK-2026-12-21.csv (432 行)
+写出 data/iot/latest-hk.csv (432 行)
+US 关键词: ['brad bird', 'paul atreides', 'open ai', 'pike']
+explore[brad bird] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK brad bird: 120 点, 峰值 100
+explore[paul atreides] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK paul atreides: 168 点, 峰值 100
+explore[open ai] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK open ai: 169 点, 峰值 100
+explore[pike] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK pike: 169 点, 峰值 100
+写出 data/iot/US-2026-12-21.csv (626 行)
+写出 data/iot/latest-us.csv (626 行)
+完成，共 1058 行
