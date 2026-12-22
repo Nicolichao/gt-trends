@@ -1,24 +1,24 @@
 预热首页 HTTP 200，cookies=['NID']
-HK 关键词: ['駭客入侵', '冬至', '一粥麵', 'flight']
-explore[駭客入侵] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 駭客入侵: 7 点, 峰值 100
-explore[冬至] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 冬至: 155 点, 峰值 100
-explore[一粥麵] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 一粥麵: 101 点, 峰值 100
-explore[flight] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK flight: 169 点, 峰值 100
-写出 data/iot/HK-2026-12-21.csv (432 行)
-写出 data/iot/latest-hk.csv (432 行)
-US 关键词: ['brad bird', 'paul atreides', 'open ai', 'pike']
+HK 关键词: ['陳狄克 佘詩曼', '張景淳', '施宇琪', '林鈺洧']
+explore[陳狄克 佘詩曼] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 陳狄克 佘詩曼: 11 点, 峰值 100
+explore[張景淳] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 張景淳: 27 点, 峰值 100
+explore[施宇琪] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 施宇琪: 3 点, 峰值 100
+explore[林鈺洧] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 林鈺洧: 3 点, 峰值 100
+写出 data/iot/HK-2026-12-22.csv (44 行)
+写出 data/iot/latest-hk.csv (44 行)
+US 关键词: ['brad bird', 'emmy rossum', 'elijah wood', 'brisbane bullets']
 explore[brad bird] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK brad bird: 120 点, 峰值 100
-explore[paul atreides] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK paul atreides: 168 点, 峰值 100
-explore[open ai] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK open ai: 169 点, 峰值 100
-explore[pike] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK pike: 169 点, 峰值 100
-写出 data/iot/US-2026-12-21.csv (626 行)
-写出 data/iot/latest-us.csv (626 行)
-完成，共 1058 行
+OK brad bird: 136 点, 峰值 100
+explore[emmy rossum] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK emmy rossum: 156 点, 峰值 100
+explore[elijah wood] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK elijah wood: 156 点, 峰值 100
+explore[brisbane bullets] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK brisbane bullets: 8 点, 峰值 100
+写出 data/iot/US-2026-12-22.csv (456 行)
+写出 data/iot/latest-us.csv (456 行)
+完成，共 500 行
