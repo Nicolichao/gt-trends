@@ -1,457 +1,383 @@
 keyword,geo,timeframe,point_time,formatted_time,value
-brad bird,US,now 7-d,2026-12-15T14:00:00+00:00,"Dec 15, 2026 at 10:00 PM",5
-brad bird,US,now 7-d,2026-12-15T16:00:00+00:00,"Dec 16, 2026 at 12:00 AM",4
-brad bird,US,now 7-d,2026-12-15T18:00:00+00:00,"Dec 16, 2026 at 2:00 AM",5
-brad bird,US,now 7-d,2026-12-15T19:00:00+00:00,"Dec 16, 2026 at 3:00 AM",4
-brad bird,US,now 7-d,2026-12-15T20:00:00+00:00,"Dec 16, 2026 at 4:00 AM",6
-brad bird,US,now 7-d,2026-12-15T21:00:00+00:00,"Dec 16, 2026 at 5:00 AM",5
-brad bird,US,now 7-d,2026-12-15T22:00:00+00:00,"Dec 16, 2026 at 6:00 AM",6
-brad bird,US,now 7-d,2026-12-15T23:00:00+00:00,"Dec 16, 2026 at 7:00 AM",7
-brad bird,US,now 7-d,2026-12-16T00:00:00+00:00,"Dec 16, 2026 at 8:00 AM",4
-brad bird,US,now 7-d,2026-12-16T01:00:00+00:00,"Dec 16, 2026 at 9:00 AM",5
-brad bird,US,now 7-d,2026-12-16T02:00:00+00:00,"Dec 16, 2026 at 10:00 AM",8
-brad bird,US,now 7-d,2026-12-16T03:00:00+00:00,"Dec 16, 2026 at 11:00 AM",7
-brad bird,US,now 7-d,2026-12-16T05:00:00+00:00,"Dec 16, 2026 at 1:00 PM",9
-brad bird,US,now 7-d,2026-12-16T06:00:00+00:00,"Dec 16, 2026 at 2:00 PM",12
-brad bird,US,now 7-d,2026-12-16T07:00:00+00:00,"Dec 16, 2026 at 3:00 PM",17
-brad bird,US,now 7-d,2026-12-16T17:00:00+00:00,"Dec 17, 2026 at 1:00 AM",5
-brad bird,US,now 7-d,2026-12-16T18:00:00+00:00,"Dec 17, 2026 at 2:00 AM",4
-brad bird,US,now 7-d,2026-12-16T19:00:00+00:00,"Dec 17, 2026 at 3:00 AM",5
-brad bird,US,now 7-d,2026-12-16T20:00:00+00:00,"Dec 17, 2026 at 4:00 AM",6
-brad bird,US,now 7-d,2026-12-16T21:00:00+00:00,"Dec 17, 2026 at 5:00 AM",5
-brad bird,US,now 7-d,2026-12-16T22:00:00+00:00,"Dec 17, 2026 at 6:00 AM",4
-brad bird,US,now 7-d,2026-12-17T00:00:00+00:00,"Dec 17, 2026 at 8:00 AM",5
-brad bird,US,now 7-d,2026-12-17T02:00:00+00:00,"Dec 17, 2026 at 10:00 AM",4
-brad bird,US,now 7-d,2026-12-17T03:00:00+00:00,"Dec 17, 2026 at 11:00 AM",6
-brad bird,US,now 7-d,2026-12-17T04:00:00+00:00,"Dec 17, 2026 at 12:00 PM",9
-brad bird,US,now 7-d,2026-12-17T05:00:00+00:00,"Dec 17, 2026 at 1:00 PM",9
-brad bird,US,now 7-d,2026-12-17T09:00:00+00:00,"Dec 17, 2026 at 5:00 PM",29
-brad bird,US,now 7-d,2026-12-17T14:00:00+00:00,"Dec 17, 2026 at 10:00 PM",5
-brad bird,US,now 7-d,2026-12-17T17:00:00+00:00,"Dec 18, 2026 at 1:00 AM",4
-brad bird,US,now 7-d,2026-12-17T19:00:00+00:00,"Dec 18, 2026 at 3:00 AM",5
-brad bird,US,now 7-d,2026-12-17T20:00:00+00:00,"Dec 18, 2026 at 4:00 AM",4
-brad bird,US,now 7-d,2026-12-17T21:00:00+00:00,"Dec 18, 2026 at 5:00 AM",5
-brad bird,US,now 7-d,2026-12-17T22:00:00+00:00,"Dec 18, 2026 at 6:00 AM",5
-brad bird,US,now 7-d,2026-12-17T23:00:00+00:00,"Dec 18, 2026 at 7:00 AM",9
-brad bird,US,now 7-d,2026-12-18T00:00:00+00:00,"Dec 18, 2026 at 8:00 AM",13
-brad bird,US,now 7-d,2026-12-18T01:00:00+00:00,"Dec 18, 2026 at 9:00 AM",12
-brad bird,US,now 7-d,2026-12-18T02:00:00+00:00,"Dec 18, 2026 at 10:00 AM",9
-brad bird,US,now 7-d,2026-12-18T03:00:00+00:00,"Dec 18, 2026 at 11:00 AM",12
-brad bird,US,now 7-d,2026-12-18T04:00:00+00:00,"Dec 18, 2026 at 12:00 PM",22
-brad bird,US,now 7-d,2026-12-18T05:00:00+00:00,"Dec 18, 2026 at 1:00 PM",26
-brad bird,US,now 7-d,2026-12-18T06:00:00+00:00,"Dec 18, 2026 at 2:00 PM",28
-brad bird,US,now 7-d,2026-12-18T07:00:00+00:00,"Dec 18, 2026 at 3:00 PM",30
-brad bird,US,now 7-d,2026-12-18T08:00:00+00:00,"Dec 18, 2026 at 4:00 PM",43
-brad bird,US,now 7-d,2026-12-18T09:00:00+00:00,"Dec 18, 2026 at 5:00 PM",33
-brad bird,US,now 7-d,2026-12-18T10:00:00+00:00,"Dec 18, 2026 at 6:00 PM",35
-brad bird,US,now 7-d,2026-12-18T12:00:00+00:00,"Dec 18, 2026 at 8:00 PM",13
-brad bird,US,now 7-d,2026-12-18T13:00:00+00:00,"Dec 18, 2026 at 9:00 PM",13
-brad bird,US,now 7-d,2026-12-18T14:00:00+00:00,"Dec 18, 2026 at 10:00 PM",17
-brad bird,US,now 7-d,2026-12-18T15:00:00+00:00,"Dec 18, 2026 at 11:00 PM",17
-brad bird,US,now 7-d,2026-12-18T16:00:00+00:00,"Dec 19, 2026 at 12:00 AM",14
-brad bird,US,now 7-d,2026-12-18T17:00:00+00:00,"Dec 19, 2026 at 1:00 AM",19
-brad bird,US,now 7-d,2026-12-18T18:00:00+00:00,"Dec 19, 2026 at 2:00 AM",19
-brad bird,US,now 7-d,2026-12-18T19:00:00+00:00,"Dec 19, 2026 at 3:00 AM",20
-brad bird,US,now 7-d,2026-12-18T20:00:00+00:00,"Dec 19, 2026 at 4:00 AM",23
-brad bird,US,now 7-d,2026-12-18T21:00:00+00:00,"Dec 19, 2026 at 5:00 AM",19
-brad bird,US,now 7-d,2026-12-18T22:00:00+00:00,"Dec 19, 2026 at 6:00 AM",29
-brad bird,US,now 7-d,2026-12-18T23:00:00+00:00,"Dec 19, 2026 at 7:00 AM",27
-brad bird,US,now 7-d,2026-12-19T00:00:00+00:00,"Dec 19, 2026 at 8:00 AM",31
-brad bird,US,now 7-d,2026-12-19T01:00:00+00:00,"Dec 19, 2026 at 9:00 AM",39
-brad bird,US,now 7-d,2026-12-19T02:00:00+00:00,"Dec 19, 2026 at 10:00 AM",48
-brad bird,US,now 7-d,2026-12-19T03:00:00+00:00,"Dec 19, 2026 at 11:00 AM",53
-brad bird,US,now 7-d,2026-12-19T04:00:00+00:00,"Dec 19, 2026 at 12:00 PM",57
-brad bird,US,now 7-d,2026-12-19T05:00:00+00:00,"Dec 19, 2026 at 1:00 PM",68
-brad bird,US,now 7-d,2026-12-19T06:00:00+00:00,"Dec 19, 2026 at 2:00 PM",76
-brad bird,US,now 7-d,2026-12-19T07:00:00+00:00,"Dec 19, 2026 at 3:00 PM",73
-brad bird,US,now 7-d,2026-12-19T08:00:00+00:00,"Dec 19, 2026 at 4:00 PM",52
-brad bird,US,now 7-d,2026-12-19T09:00:00+00:00,"Dec 19, 2026 at 5:00 PM",45
-brad bird,US,now 7-d,2026-12-19T10:00:00+00:00,"Dec 19, 2026 at 6:00 PM",34
-brad bird,US,now 7-d,2026-12-19T11:00:00+00:00,"Dec 19, 2026 at 7:00 PM",31
-brad bird,US,now 7-d,2026-12-19T12:00:00+00:00,"Dec 19, 2026 at 8:00 PM",28
-brad bird,US,now 7-d,2026-12-19T13:00:00+00:00,"Dec 19, 2026 at 9:00 PM",25
-brad bird,US,now 7-d,2026-12-19T14:00:00+00:00,"Dec 19, 2026 at 10:00 PM",23
-brad bird,US,now 7-d,2026-12-19T15:00:00+00:00,"Dec 19, 2026 at 11:00 PM",24
-brad bird,US,now 7-d,2026-12-19T16:00:00+00:00,"Dec 20, 2026 at 12:00 AM",29
-brad bird,US,now 7-d,2026-12-19T17:00:00+00:00,"Dec 20, 2026 at 1:00 AM",24
-brad bird,US,now 7-d,2026-12-19T18:00:00+00:00,"Dec 20, 2026 at 2:00 AM",23
-brad bird,US,now 7-d,2026-12-19T19:00:00+00:00,"Dec 20, 2026 at 3:00 AM",27
-brad bird,US,now 7-d,2026-12-19T20:00:00+00:00,"Dec 20, 2026 at 4:00 AM",25
-brad bird,US,now 7-d,2026-12-19T21:00:00+00:00,"Dec 20, 2026 at 5:00 AM",25
-brad bird,US,now 7-d,2026-12-19T22:00:00+00:00,"Dec 20, 2026 at 6:00 AM",30
-brad bird,US,now 7-d,2026-12-19T23:00:00+00:00,"Dec 20, 2026 at 7:00 AM",33
-brad bird,US,now 7-d,2026-12-20T00:00:00+00:00,"Dec 20, 2026 at 8:00 AM",39
-brad bird,US,now 7-d,2026-12-20T01:00:00+00:00,"Dec 20, 2026 at 9:00 AM",42
-brad bird,US,now 7-d,2026-12-20T02:00:00+00:00,"Dec 20, 2026 at 10:00 AM",52
-brad bird,US,now 7-d,2026-12-20T03:00:00+00:00,"Dec 20, 2026 at 11:00 AM",68
-brad bird,US,now 7-d,2026-12-20T04:00:00+00:00,"Dec 20, 2026 at 12:00 PM",58
-brad bird,US,now 7-d,2026-12-20T05:00:00+00:00,"Dec 20, 2026 at 1:00 PM",84
-brad bird,US,now 7-d,2026-12-20T06:00:00+00:00,"Dec 20, 2026 at 2:00 PM",77
-brad bird,US,now 7-d,2026-12-20T07:00:00+00:00,"Dec 20, 2026 at 3:00 PM",83
-brad bird,US,now 7-d,2026-12-20T08:00:00+00:00,"Dec 20, 2026 at 4:00 PM",75
-brad bird,US,now 7-d,2026-12-20T09:00:00+00:00,"Dec 20, 2026 at 5:00 PM",72
-brad bird,US,now 7-d,2026-12-20T10:00:00+00:00,"Dec 20, 2026 at 6:00 PM",48
-brad bird,US,now 7-d,2026-12-20T11:00:00+00:00,"Dec 20, 2026 at 7:00 PM",39
-brad bird,US,now 7-d,2026-12-20T12:00:00+00:00,"Dec 20, 2026 at 8:00 PM",23
-brad bird,US,now 7-d,2026-12-20T13:00:00+00:00,"Dec 20, 2026 at 9:00 PM",29
-brad bird,US,now 7-d,2026-12-20T14:00:00+00:00,"Dec 20, 2026 at 10:00 PM",37
-brad bird,US,now 7-d,2026-12-20T15:00:00+00:00,"Dec 20, 2026 at 11:00 PM",32
-brad bird,US,now 7-d,2026-12-20T16:00:00+00:00,"Dec 21, 2026 at 12:00 AM",26
-brad bird,US,now 7-d,2026-12-20T17:00:00+00:00,"Dec 21, 2026 at 1:00 AM",32
-brad bird,US,now 7-d,2026-12-20T18:00:00+00:00,"Dec 21, 2026 at 2:00 AM",37
-brad bird,US,now 7-d,2026-12-20T19:00:00+00:00,"Dec 21, 2026 at 3:00 AM",30
-brad bird,US,now 7-d,2026-12-20T20:00:00+00:00,"Dec 21, 2026 at 4:00 AM",35
-brad bird,US,now 7-d,2026-12-20T21:00:00+00:00,"Dec 21, 2026 at 5:00 AM",28
-brad bird,US,now 7-d,2026-12-20T22:00:00+00:00,"Dec 21, 2026 at 6:00 AM",37
-brad bird,US,now 7-d,2026-12-20T23:00:00+00:00,"Dec 21, 2026 at 7:00 AM",52
-brad bird,US,now 7-d,2026-12-21T00:00:00+00:00,"Dec 21, 2026 at 8:00 AM",49
-brad bird,US,now 7-d,2026-12-21T01:00:00+00:00,"Dec 21, 2026 at 9:00 AM",52
-brad bird,US,now 7-d,2026-12-21T02:00:00+00:00,"Dec 21, 2026 at 10:00 AM",62
-brad bird,US,now 7-d,2026-12-21T03:00:00+00:00,"Dec 21, 2026 at 11:00 AM",65
-brad bird,US,now 7-d,2026-12-21T04:00:00+00:00,"Dec 21, 2026 at 12:00 PM",77
-brad bird,US,now 7-d,2026-12-21T05:00:00+00:00,"Dec 21, 2026 at 1:00 PM",84
-brad bird,US,now 7-d,2026-12-21T06:00:00+00:00,"Dec 21, 2026 at 2:00 PM",100
-brad bird,US,now 7-d,2026-12-21T07:00:00+00:00,"Dec 21, 2026 at 3:00 PM",98
-brad bird,US,now 7-d,2026-12-21T08:00:00+00:00,"Dec 21, 2026 at 4:00 PM",88
-brad bird,US,now 7-d,2026-12-21T09:00:00+00:00,"Dec 21, 2026 at 5:00 PM",67
-brad bird,US,now 7-d,2026-12-21T10:00:00+00:00,"Dec 21, 2026 at 6:00 PM",56
-brad bird,US,now 7-d,2026-12-21T11:00:00+00:00,"Dec 21, 2026 at 7:00 PM",62
-brad bird,US,now 7-d,2026-12-21T12:00:00+00:00,"Dec 21, 2026 at 8:00 PM",32
-brad bird,US,now 7-d,2026-12-21T13:00:00+00:00,"Dec 21, 2026 at 9:00 PM",31
-brad bird,US,now 7-d,2026-12-21T14:00:00+00:00,"Dec 21, 2026 at 10:00 PM",24
-brad bird,US,now 7-d,2026-12-21T15:00:00+00:00,"Dec 21, 2026 at 11:00 PM",22
-brad bird,US,now 7-d,2026-12-21T16:00:00+00:00,"Dec 22, 2026 at 12:00 AM",23
-brad bird,US,now 7-d,2026-12-21T17:00:00+00:00,"Dec 22, 2026 at 1:00 AM",24
-brad bird,US,now 7-d,2026-12-21T18:00:00+00:00,"Dec 22, 2026 at 2:00 AM",34
-brad bird,US,now 7-d,2026-12-21T19:00:00+00:00,"Dec 22, 2026 at 3:00 AM",26
-brad bird,US,now 7-d,2026-12-21T20:00:00+00:00,"Dec 22, 2026 at 4:00 AM",37
-brad bird,US,now 7-d,2026-12-21T21:00:00+00:00,"Dec 22, 2026 at 5:00 AM",40
-brad bird,US,now 7-d,2026-12-21T22:00:00+00:00,"Dec 22, 2026 at 6:00 AM",37
-brad bird,US,now 7-d,2026-12-21T23:00:00+00:00,"Dec 22, 2026 at 7:00 AM",45
-brad bird,US,now 7-d,2026-12-22T00:00:00+00:00,"Dec 22, 2026 at 8:00 AM",46
-brad bird,US,now 7-d,2026-12-22T01:00:00+00:00,"Dec 22, 2026 at 9:00 AM",39
-brad bird,US,now 7-d,2026-12-22T02:00:00+00:00,"Dec 22, 2026 at 10:00 AM",51
-brad bird,US,now 7-d,2026-12-22T03:00:00+00:00,"Dec 22, 2026 at 11:00 AM",64
-brad bird,US,now 7-d,2026-12-22T04:00:00+00:00,"Dec 22, 2026 at 12:00 PM",56
-brad bird,US,now 7-d,2026-12-22T05:00:00+00:00,"Dec 22, 2026 at 1:00 PM",85
-brad bird,US,now 7-d,2026-12-22T06:00:00+00:00,"Dec 22, 2026 at 2:00 PM",77
-emmy rossum,US,now 7-d,2026-12-15T07:00:00+00:00,"Dec 15, 2026 at 3:00 PM",25
-emmy rossum,US,now 7-d,2026-12-15T08:00:00+00:00,"Dec 15, 2026 at 4:00 PM",22
-emmy rossum,US,now 7-d,2026-12-15T09:00:00+00:00,"Dec 15, 2026 at 5:00 PM",24
-emmy rossum,US,now 7-d,2026-12-15T11:00:00+00:00,"Dec 15, 2026 at 7:00 PM",21
-emmy rossum,US,now 7-d,2026-12-15T12:00:00+00:00,"Dec 15, 2026 at 8:00 PM",11
-emmy rossum,US,now 7-d,2026-12-15T13:00:00+00:00,"Dec 15, 2026 at 9:00 PM",15
-emmy rossum,US,now 7-d,2026-12-15T14:00:00+00:00,"Dec 15, 2026 at 10:00 PM",8
-emmy rossum,US,now 7-d,2026-12-15T15:00:00+00:00,"Dec 15, 2026 at 11:00 PM",14
-emmy rossum,US,now 7-d,2026-12-15T16:00:00+00:00,"Dec 16, 2026 at 12:00 AM",10
-emmy rossum,US,now 7-d,2026-12-15T17:00:00+00:00,"Dec 16, 2026 at 1:00 AM",10
-emmy rossum,US,now 7-d,2026-12-15T18:00:00+00:00,"Dec 16, 2026 at 2:00 AM",10
-emmy rossum,US,now 7-d,2026-12-15T19:00:00+00:00,"Dec 16, 2026 at 3:00 AM",12
-emmy rossum,US,now 7-d,2026-12-15T20:00:00+00:00,"Dec 16, 2026 at 4:00 AM",14
-emmy rossum,US,now 7-d,2026-12-15T21:00:00+00:00,"Dec 16, 2026 at 5:00 AM",12
-emmy rossum,US,now 7-d,2026-12-15T22:00:00+00:00,"Dec 16, 2026 at 6:00 AM",13
-emmy rossum,US,now 7-d,2026-12-15T23:00:00+00:00,"Dec 16, 2026 at 7:00 AM",15
-emmy rossum,US,now 7-d,2026-12-16T00:00:00+00:00,"Dec 16, 2026 at 8:00 AM",17
-emmy rossum,US,now 7-d,2026-12-16T01:00:00+00:00,"Dec 16, 2026 at 9:00 AM",21
-emmy rossum,US,now 7-d,2026-12-16T02:00:00+00:00,"Dec 16, 2026 at 10:00 AM",25
-emmy rossum,US,now 7-d,2026-12-16T03:00:00+00:00,"Dec 16, 2026 at 11:00 AM",24
-emmy rossum,US,now 7-d,2026-12-16T04:00:00+00:00,"Dec 16, 2026 at 12:00 PM",30
-emmy rossum,US,now 7-d,2026-12-16T05:00:00+00:00,"Dec 16, 2026 at 1:00 PM",28
-emmy rossum,US,now 7-d,2026-12-16T06:00:00+00:00,"Dec 16, 2026 at 2:00 PM",24
-emmy rossum,US,now 7-d,2026-12-16T07:00:00+00:00,"Dec 16, 2026 at 3:00 PM",21
-emmy rossum,US,now 7-d,2026-12-16T08:00:00+00:00,"Dec 16, 2026 at 4:00 PM",28
-emmy rossum,US,now 7-d,2026-12-16T10:00:00+00:00,"Dec 16, 2026 at 6:00 PM",26
-emmy rossum,US,now 7-d,2026-12-16T11:00:00+00:00,"Dec 16, 2026 at 7:00 PM",13
-emmy rossum,US,now 7-d,2026-12-16T12:00:00+00:00,"Dec 16, 2026 at 8:00 PM",14
-emmy rossum,US,now 7-d,2026-12-16T13:00:00+00:00,"Dec 16, 2026 at 9:00 PM",11
-emmy rossum,US,now 7-d,2026-12-16T14:00:00+00:00,"Dec 16, 2026 at 10:00 PM",10
-emmy rossum,US,now 7-d,2026-12-16T15:00:00+00:00,"Dec 16, 2026 at 11:00 PM",9
-emmy rossum,US,now 7-d,2026-12-16T16:00:00+00:00,"Dec 17, 2026 at 12:00 AM",8
-emmy rossum,US,now 7-d,2026-12-16T17:00:00+00:00,"Dec 17, 2026 at 1:00 AM",9
-emmy rossum,US,now 7-d,2026-12-16T18:00:00+00:00,"Dec 17, 2026 at 2:00 AM",13
-emmy rossum,US,now 7-d,2026-12-16T19:00:00+00:00,"Dec 17, 2026 at 3:00 AM",15
-emmy rossum,US,now 7-d,2026-12-16T20:00:00+00:00,"Dec 17, 2026 at 4:00 AM",16
-emmy rossum,US,now 7-d,2026-12-16T21:00:00+00:00,"Dec 17, 2026 at 5:00 AM",14
-emmy rossum,US,now 7-d,2026-12-16T22:00:00+00:00,"Dec 17, 2026 at 6:00 AM",11
-emmy rossum,US,now 7-d,2026-12-16T23:00:00+00:00,"Dec 17, 2026 at 7:00 AM",12
-emmy rossum,US,now 7-d,2026-12-17T00:00:00+00:00,"Dec 17, 2026 at 8:00 AM",21
-emmy rossum,US,now 7-d,2026-12-17T01:00:00+00:00,"Dec 17, 2026 at 9:00 AM",19
-emmy rossum,US,now 7-d,2026-12-17T02:00:00+00:00,"Dec 17, 2026 at 10:00 AM",20
-emmy rossum,US,now 7-d,2026-12-17T03:00:00+00:00,"Dec 17, 2026 at 11:00 AM",23
-emmy rossum,US,now 7-d,2026-12-17T04:00:00+00:00,"Dec 17, 2026 at 12:00 PM",24
-emmy rossum,US,now 7-d,2026-12-17T05:00:00+00:00,"Dec 17, 2026 at 1:00 PM",36
-emmy rossum,US,now 7-d,2026-12-17T06:00:00+00:00,"Dec 17, 2026 at 2:00 PM",23
-emmy rossum,US,now 7-d,2026-12-17T07:00:00+00:00,"Dec 17, 2026 at 3:00 PM",24
-emmy rossum,US,now 7-d,2026-12-17T08:00:00+00:00,"Dec 17, 2026 at 4:00 PM",32
-emmy rossum,US,now 7-d,2026-12-17T11:00:00+00:00,"Dec 17, 2026 at 7:00 PM",15
-emmy rossum,US,now 7-d,2026-12-17T13:00:00+00:00,"Dec 17, 2026 at 9:00 PM",8
-emmy rossum,US,now 7-d,2026-12-17T14:00:00+00:00,"Dec 17, 2026 at 10:00 PM",9
-emmy rossum,US,now 7-d,2026-12-17T15:00:00+00:00,"Dec 17, 2026 at 11:00 PM",8
-emmy rossum,US,now 7-d,2026-12-17T16:00:00+00:00,"Dec 18, 2026 at 12:00 AM",6
-emmy rossum,US,now 7-d,2026-12-17T17:00:00+00:00,"Dec 18, 2026 at 1:00 AM",12
-emmy rossum,US,now 7-d,2026-12-17T18:00:00+00:00,"Dec 18, 2026 at 2:00 AM",10
-emmy rossum,US,now 7-d,2026-12-17T19:00:00+00:00,"Dec 18, 2026 at 3:00 AM",8
-emmy rossum,US,now 7-d,2026-12-17T20:00:00+00:00,"Dec 18, 2026 at 4:00 AM",12
-emmy rossum,US,now 7-d,2026-12-17T21:00:00+00:00,"Dec 18, 2026 at 5:00 AM",10
-emmy rossum,US,now 7-d,2026-12-17T22:00:00+00:00,"Dec 18, 2026 at 6:00 AM",10
-emmy rossum,US,now 7-d,2026-12-17T23:00:00+00:00,"Dec 18, 2026 at 7:00 AM",18
-emmy rossum,US,now 7-d,2026-12-18T00:00:00+00:00,"Dec 18, 2026 at 8:00 AM",20
-emmy rossum,US,now 7-d,2026-12-18T01:00:00+00:00,"Dec 18, 2026 at 9:00 AM",23
-emmy rossum,US,now 7-d,2026-12-18T02:00:00+00:00,"Dec 18, 2026 at 10:00 AM",21
-emmy rossum,US,now 7-d,2026-12-18T03:00:00+00:00,"Dec 18, 2026 at 11:00 AM",24
-emmy rossum,US,now 7-d,2026-12-18T04:00:00+00:00,"Dec 18, 2026 at 12:00 PM",28
-emmy rossum,US,now 7-d,2026-12-18T05:00:00+00:00,"Dec 18, 2026 at 1:00 PM",23
-emmy rossum,US,now 7-d,2026-12-18T06:00:00+00:00,"Dec 18, 2026 at 2:00 PM",34
-emmy rossum,US,now 7-d,2026-12-18T07:00:00+00:00,"Dec 18, 2026 at 3:00 PM",33
-emmy rossum,US,now 7-d,2026-12-18T08:00:00+00:00,"Dec 18, 2026 at 4:00 PM",34
-emmy rossum,US,now 7-d,2026-12-18T09:00:00+00:00,"Dec 18, 2026 at 5:00 PM",29
-emmy rossum,US,now 7-d,2026-12-18T12:00:00+00:00,"Dec 18, 2026 at 8:00 PM",11
-emmy rossum,US,now 7-d,2026-12-18T13:00:00+00:00,"Dec 18, 2026 at 9:00 PM",11
-emmy rossum,US,now 7-d,2026-12-18T14:00:00+00:00,"Dec 18, 2026 at 10:00 PM",9
-emmy rossum,US,now 7-d,2026-12-18T15:00:00+00:00,"Dec 18, 2026 at 11:00 PM",9
-emmy rossum,US,now 7-d,2026-12-18T16:00:00+00:00,"Dec 19, 2026 at 12:00 AM",9
-emmy rossum,US,now 7-d,2026-12-18T17:00:00+00:00,"Dec 19, 2026 at 1:00 AM",8
-emmy rossum,US,now 7-d,2026-12-18T18:00:00+00:00,"Dec 19, 2026 at 2:00 AM",12
-emmy rossum,US,now 7-d,2026-12-18T19:00:00+00:00,"Dec 19, 2026 at 3:00 AM",11
-emmy rossum,US,now 7-d,2026-12-18T20:00:00+00:00,"Dec 19, 2026 at 4:00 AM",11
-emmy rossum,US,now 7-d,2026-12-18T21:00:00+00:00,"Dec 19, 2026 at 5:00 AM",8
-emmy rossum,US,now 7-d,2026-12-18T22:00:00+00:00,"Dec 19, 2026 at 6:00 AM",9
-emmy rossum,US,now 7-d,2026-12-18T23:00:00+00:00,"Dec 19, 2026 at 7:00 AM",13
-emmy rossum,US,now 7-d,2026-12-19T00:00:00+00:00,"Dec 19, 2026 at 8:00 AM",17
-emmy rossum,US,now 7-d,2026-12-19T01:00:00+00:00,"Dec 19, 2026 at 9:00 AM",21
-emmy rossum,US,now 7-d,2026-12-19T02:00:00+00:00,"Dec 19, 2026 at 10:00 AM",18
-emmy rossum,US,now 7-d,2026-12-19T03:00:00+00:00,"Dec 19, 2026 at 11:00 AM",21
-emmy rossum,US,now 7-d,2026-12-19T04:00:00+00:00,"Dec 19, 2026 at 12:00 PM",27
-emmy rossum,US,now 7-d,2026-12-19T05:00:00+00:00,"Dec 19, 2026 at 1:00 PM",29
-emmy rossum,US,now 7-d,2026-12-19T06:00:00+00:00,"Dec 19, 2026 at 2:00 PM",31
-emmy rossum,US,now 7-d,2026-12-19T07:00:00+00:00,"Dec 19, 2026 at 3:00 PM",37
-emmy rossum,US,now 7-d,2026-12-19T08:00:00+00:00,"Dec 19, 2026 at 4:00 PM",41
-emmy rossum,US,now 7-d,2026-12-19T09:00:00+00:00,"Dec 19, 2026 at 5:00 PM",24
-emmy rossum,US,now 7-d,2026-12-19T11:00:00+00:00,"Dec 19, 2026 at 7:00 PM",20
-emmy rossum,US,now 7-d,2026-12-19T12:00:00+00:00,"Dec 19, 2026 at 8:00 PM",14
-emmy rossum,US,now 7-d,2026-12-19T13:00:00+00:00,"Dec 19, 2026 at 9:00 PM",12
-emmy rossum,US,now 7-d,2026-12-19T14:00:00+00:00,"Dec 19, 2026 at 10:00 PM",13
-emmy rossum,US,now 7-d,2026-12-19T15:00:00+00:00,"Dec 19, 2026 at 11:00 PM",14
-emmy rossum,US,now 7-d,2026-12-19T16:00:00+00:00,"Dec 20, 2026 at 12:00 AM",14
-emmy rossum,US,now 7-d,2026-12-19T17:00:00+00:00,"Dec 20, 2026 at 1:00 AM",14
-emmy rossum,US,now 7-d,2026-12-19T18:00:00+00:00,"Dec 20, 2026 at 2:00 AM",15
-emmy rossum,US,now 7-d,2026-12-19T19:00:00+00:00,"Dec 20, 2026 at 3:00 AM",15
-emmy rossum,US,now 7-d,2026-12-19T20:00:00+00:00,"Dec 20, 2026 at 4:00 AM",13
-emmy rossum,US,now 7-d,2026-12-19T21:00:00+00:00,"Dec 20, 2026 at 5:00 AM",12
-emmy rossum,US,now 7-d,2026-12-19T22:00:00+00:00,"Dec 20, 2026 at 6:00 AM",15
-emmy rossum,US,now 7-d,2026-12-19T23:00:00+00:00,"Dec 20, 2026 at 7:00 AM",13
-emmy rossum,US,now 7-d,2026-12-20T00:00:00+00:00,"Dec 20, 2026 at 8:00 AM",17
-emmy rossum,US,now 7-d,2026-12-20T01:00:00+00:00,"Dec 20, 2026 at 9:00 AM",16
-emmy rossum,US,now 7-d,2026-12-20T02:00:00+00:00,"Dec 20, 2026 at 10:00 AM",21
-emmy rossum,US,now 7-d,2026-12-20T03:00:00+00:00,"Dec 20, 2026 at 11:00 AM",21
-emmy rossum,US,now 7-d,2026-12-20T04:00:00+00:00,"Dec 20, 2026 at 12:00 PM",24
-emmy rossum,US,now 7-d,2026-12-20T05:00:00+00:00,"Dec 20, 2026 at 1:00 PM",27
-emmy rossum,US,now 7-d,2026-12-20T06:00:00+00:00,"Dec 20, 2026 at 2:00 PM",26
-emmy rossum,US,now 7-d,2026-12-20T07:00:00+00:00,"Dec 20, 2026 at 3:00 PM",26
-emmy rossum,US,now 7-d,2026-12-20T08:00:00+00:00,"Dec 20, 2026 at 4:00 PM",27
-emmy rossum,US,now 7-d,2026-12-20T12:00:00+00:00,"Dec 20, 2026 at 8:00 PM",13
-emmy rossum,US,now 7-d,2026-12-20T13:00:00+00:00,"Dec 20, 2026 at 9:00 PM",18
-emmy rossum,US,now 7-d,2026-12-20T14:00:00+00:00,"Dec 20, 2026 at 10:00 PM",16
-emmy rossum,US,now 7-d,2026-12-20T15:00:00+00:00,"Dec 20, 2026 at 11:00 PM",7
-emmy rossum,US,now 7-d,2026-12-20T16:00:00+00:00,"Dec 21, 2026 at 12:00 AM",13
-emmy rossum,US,now 7-d,2026-12-20T17:00:00+00:00,"Dec 21, 2026 at 1:00 AM",15
-emmy rossum,US,now 7-d,2026-12-20T18:00:00+00:00,"Dec 21, 2026 at 2:00 AM",11
-emmy rossum,US,now 7-d,2026-12-20T19:00:00+00:00,"Dec 21, 2026 at 3:00 AM",11
-emmy rossum,US,now 7-d,2026-12-20T20:00:00+00:00,"Dec 21, 2026 at 4:00 AM",16
-emmy rossum,US,now 7-d,2026-12-20T21:00:00+00:00,"Dec 21, 2026 at 5:00 AM",10
-emmy rossum,US,now 7-d,2026-12-20T22:00:00+00:00,"Dec 21, 2026 at 6:00 AM",17
-emmy rossum,US,now 7-d,2026-12-20T23:00:00+00:00,"Dec 21, 2026 at 7:00 AM",11
-emmy rossum,US,now 7-d,2026-12-21T00:00:00+00:00,"Dec 21, 2026 at 8:00 AM",16
-emmy rossum,US,now 7-d,2026-12-21T01:00:00+00:00,"Dec 21, 2026 at 9:00 AM",18
-emmy rossum,US,now 7-d,2026-12-21T02:00:00+00:00,"Dec 21, 2026 at 10:00 AM",27
-emmy rossum,US,now 7-d,2026-12-21T03:00:00+00:00,"Dec 21, 2026 at 11:00 AM",20
-emmy rossum,US,now 7-d,2026-12-21T04:00:00+00:00,"Dec 21, 2026 at 12:00 PM",24
-emmy rossum,US,now 7-d,2026-12-21T05:00:00+00:00,"Dec 21, 2026 at 1:00 PM",31
-emmy rossum,US,now 7-d,2026-12-21T06:00:00+00:00,"Dec 21, 2026 at 2:00 PM",28
-emmy rossum,US,now 7-d,2026-12-21T07:00:00+00:00,"Dec 21, 2026 at 3:00 PM",29
-emmy rossum,US,now 7-d,2026-12-21T08:00:00+00:00,"Dec 21, 2026 at 4:00 PM",24
-emmy rossum,US,now 7-d,2026-12-21T09:00:00+00:00,"Dec 21, 2026 at 5:00 PM",35
-emmy rossum,US,now 7-d,2026-12-21T11:00:00+00:00,"Dec 21, 2026 at 7:00 PM",16
-emmy rossum,US,now 7-d,2026-12-21T12:00:00+00:00,"Dec 21, 2026 at 8:00 PM",16
-emmy rossum,US,now 7-d,2026-12-21T13:00:00+00:00,"Dec 21, 2026 at 9:00 PM",10
-emmy rossum,US,now 7-d,2026-12-21T14:00:00+00:00,"Dec 21, 2026 at 10:00 PM",100
-emmy rossum,US,now 7-d,2026-12-21T15:00:00+00:00,"Dec 21, 2026 at 11:00 PM",53
-emmy rossum,US,now 7-d,2026-12-21T16:00:00+00:00,"Dec 22, 2026 at 12:00 AM",36
-emmy rossum,US,now 7-d,2026-12-21T17:00:00+00:00,"Dec 22, 2026 at 1:00 AM",33
-emmy rossum,US,now 7-d,2026-12-21T18:00:00+00:00,"Dec 22, 2026 at 2:00 AM",35
-emmy rossum,US,now 7-d,2026-12-21T19:00:00+00:00,"Dec 22, 2026 at 3:00 AM",40
-emmy rossum,US,now 7-d,2026-12-21T20:00:00+00:00,"Dec 22, 2026 at 4:00 AM",35
-emmy rossum,US,now 7-d,2026-12-21T21:00:00+00:00,"Dec 22, 2026 at 5:00 AM",27
-emmy rossum,US,now 7-d,2026-12-21T22:00:00+00:00,"Dec 22, 2026 at 6:00 AM",32
-emmy rossum,US,now 7-d,2026-12-21T23:00:00+00:00,"Dec 22, 2026 at 7:00 AM",35
-emmy rossum,US,now 7-d,2026-12-22T00:00:00+00:00,"Dec 22, 2026 at 8:00 AM",37
-emmy rossum,US,now 7-d,2026-12-22T01:00:00+00:00,"Dec 22, 2026 at 9:00 AM",34
-emmy rossum,US,now 7-d,2026-12-22T02:00:00+00:00,"Dec 22, 2026 at 10:00 AM",40
-emmy rossum,US,now 7-d,2026-12-22T03:00:00+00:00,"Dec 22, 2026 at 11:00 AM",40
-emmy rossum,US,now 7-d,2026-12-22T04:00:00+00:00,"Dec 22, 2026 at 12:00 PM",37
-emmy rossum,US,now 7-d,2026-12-22T05:00:00+00:00,"Dec 22, 2026 at 1:00 PM",44
-emmy rossum,US,now 7-d,2026-12-22T06:00:00+00:00,"Dec 22, 2026 at 2:00 PM",51
-elijah wood,US,now 7-d,2026-12-15T07:00:00+00:00,"Dec 15, 2026 at 3:00 PM",68
-elijah wood,US,now 7-d,2026-12-15T08:00:00+00:00,"Dec 15, 2026 at 4:00 PM",56
-elijah wood,US,now 7-d,2026-12-15T10:00:00+00:00,"Dec 15, 2026 at 6:00 PM",44
-elijah wood,US,now 7-d,2026-12-15T12:00:00+00:00,"Dec 15, 2026 at 8:00 PM",29
-elijah wood,US,now 7-d,2026-12-15T13:00:00+00:00,"Dec 15, 2026 at 9:00 PM",18
-elijah wood,US,now 7-d,2026-12-15T14:00:00+00:00,"Dec 15, 2026 at 10:00 PM",26
-elijah wood,US,now 7-d,2026-12-15T15:00:00+00:00,"Dec 15, 2026 at 11:00 PM",22
-elijah wood,US,now 7-d,2026-12-15T16:00:00+00:00,"Dec 16, 2026 at 12:00 AM",25
-elijah wood,US,now 7-d,2026-12-15T17:00:00+00:00,"Dec 16, 2026 at 1:00 AM",26
-elijah wood,US,now 7-d,2026-12-15T18:00:00+00:00,"Dec 16, 2026 at 2:00 AM",24
-elijah wood,US,now 7-d,2026-12-15T19:00:00+00:00,"Dec 16, 2026 at 3:00 AM",23
-elijah wood,US,now 7-d,2026-12-15T20:00:00+00:00,"Dec 16, 2026 at 4:00 AM",22
-elijah wood,US,now 7-d,2026-12-15T21:00:00+00:00,"Dec 16, 2026 at 5:00 AM",24
-elijah wood,US,now 7-d,2026-12-15T22:00:00+00:00,"Dec 16, 2026 at 6:00 AM",26
-elijah wood,US,now 7-d,2026-12-15T23:00:00+00:00,"Dec 16, 2026 at 7:00 AM",30
-elijah wood,US,now 7-d,2026-12-16T00:00:00+00:00,"Dec 16, 2026 at 8:00 AM",31
-elijah wood,US,now 7-d,2026-12-16T01:00:00+00:00,"Dec 16, 2026 at 9:00 AM",48
-elijah wood,US,now 7-d,2026-12-16T02:00:00+00:00,"Dec 16, 2026 at 10:00 AM",51
-elijah wood,US,now 7-d,2026-12-16T03:00:00+00:00,"Dec 16, 2026 at 11:00 AM",56
-elijah wood,US,now 7-d,2026-12-16T04:00:00+00:00,"Dec 16, 2026 at 12:00 PM",42
-elijah wood,US,now 7-d,2026-12-16T05:00:00+00:00,"Dec 16, 2026 at 1:00 PM",45
-elijah wood,US,now 7-d,2026-12-16T06:00:00+00:00,"Dec 16, 2026 at 2:00 PM",36
-elijah wood,US,now 7-d,2026-12-16T07:00:00+00:00,"Dec 16, 2026 at 3:00 PM",60
-elijah wood,US,now 7-d,2026-12-16T08:00:00+00:00,"Dec 16, 2026 at 4:00 PM",48
-elijah wood,US,now 7-d,2026-12-16T12:00:00+00:00,"Dec 16, 2026 at 8:00 PM",19
-elijah wood,US,now 7-d,2026-12-16T13:00:00+00:00,"Dec 16, 2026 at 9:00 PM",15
-elijah wood,US,now 7-d,2026-12-16T14:00:00+00:00,"Dec 16, 2026 at 10:00 PM",17
-elijah wood,US,now 7-d,2026-12-16T15:00:00+00:00,"Dec 16, 2026 at 11:00 PM",16
-elijah wood,US,now 7-d,2026-12-16T16:00:00+00:00,"Dec 17, 2026 at 12:00 AM",21
-elijah wood,US,now 7-d,2026-12-16T17:00:00+00:00,"Dec 17, 2026 at 1:00 AM",23
-elijah wood,US,now 7-d,2026-12-16T18:00:00+00:00,"Dec 17, 2026 at 2:00 AM",22
-elijah wood,US,now 7-d,2026-12-16T19:00:00+00:00,"Dec 17, 2026 at 3:00 AM",22
-elijah wood,US,now 7-d,2026-12-16T20:00:00+00:00,"Dec 17, 2026 at 4:00 AM",16
-elijah wood,US,now 7-d,2026-12-16T21:00:00+00:00,"Dec 17, 2026 at 5:00 AM",19
-elijah wood,US,now 7-d,2026-12-16T22:00:00+00:00,"Dec 17, 2026 at 6:00 AM",17
-elijah wood,US,now 7-d,2026-12-16T23:00:00+00:00,"Dec 17, 2026 at 7:00 AM",34
-elijah wood,US,now 7-d,2026-12-17T00:00:00+00:00,"Dec 17, 2026 at 8:00 AM",30
-elijah wood,US,now 7-d,2026-12-17T01:00:00+00:00,"Dec 17, 2026 at 9:00 AM",39
-elijah wood,US,now 7-d,2026-12-17T02:00:00+00:00,"Dec 17, 2026 at 10:00 AM",41
-elijah wood,US,now 7-d,2026-12-17T03:00:00+00:00,"Dec 17, 2026 at 11:00 AM",50
-elijah wood,US,now 7-d,2026-12-17T04:00:00+00:00,"Dec 17, 2026 at 12:00 PM",52
-elijah wood,US,now 7-d,2026-12-17T05:00:00+00:00,"Dec 17, 2026 at 1:00 PM",62
-elijah wood,US,now 7-d,2026-12-17T06:00:00+00:00,"Dec 17, 2026 at 2:00 PM",47
-elijah wood,US,now 7-d,2026-12-17T07:00:00+00:00,"Dec 17, 2026 at 3:00 PM",59
-elijah wood,US,now 7-d,2026-12-17T08:00:00+00:00,"Dec 17, 2026 at 4:00 PM",52
-elijah wood,US,now 7-d,2026-12-17T10:00:00+00:00,"Dec 17, 2026 at 6:00 PM",56
-elijah wood,US,now 7-d,2026-12-17T12:00:00+00:00,"Dec 17, 2026 at 8:00 PM",24
-elijah wood,US,now 7-d,2026-12-17T13:00:00+00:00,"Dec 17, 2026 at 9:00 PM",19
-elijah wood,US,now 7-d,2026-12-17T14:00:00+00:00,"Dec 17, 2026 at 10:00 PM",18
-elijah wood,US,now 7-d,2026-12-17T15:00:00+00:00,"Dec 17, 2026 at 11:00 PM",22
-elijah wood,US,now 7-d,2026-12-17T16:00:00+00:00,"Dec 18, 2026 at 12:00 AM",22
-elijah wood,US,now 7-d,2026-12-17T17:00:00+00:00,"Dec 18, 2026 at 1:00 AM",16
-elijah wood,US,now 7-d,2026-12-17T18:00:00+00:00,"Dec 18, 2026 at 2:00 AM",21
-elijah wood,US,now 7-d,2026-12-17T19:00:00+00:00,"Dec 18, 2026 at 3:00 AM",23
-elijah wood,US,now 7-d,2026-12-17T20:00:00+00:00,"Dec 18, 2026 at 4:00 AM",18
-elijah wood,US,now 7-d,2026-12-17T21:00:00+00:00,"Dec 18, 2026 at 5:00 AM",26
-elijah wood,US,now 7-d,2026-12-17T22:00:00+00:00,"Dec 18, 2026 at 6:00 AM",32
-elijah wood,US,now 7-d,2026-12-17T23:00:00+00:00,"Dec 18, 2026 at 7:00 AM",26
-elijah wood,US,now 7-d,2026-12-18T00:00:00+00:00,"Dec 18, 2026 at 8:00 AM",40
-elijah wood,US,now 7-d,2026-12-18T01:00:00+00:00,"Dec 18, 2026 at 9:00 AM",39
-elijah wood,US,now 7-d,2026-12-18T02:00:00+00:00,"Dec 18, 2026 at 10:00 AM",42
-elijah wood,US,now 7-d,2026-12-18T03:00:00+00:00,"Dec 18, 2026 at 11:00 AM",46
-elijah wood,US,now 7-d,2026-12-18T04:00:00+00:00,"Dec 18, 2026 at 12:00 PM",38
-elijah wood,US,now 7-d,2026-12-18T05:00:00+00:00,"Dec 18, 2026 at 1:00 PM",57
-elijah wood,US,now 7-d,2026-12-18T06:00:00+00:00,"Dec 18, 2026 at 2:00 PM",59
-elijah wood,US,now 7-d,2026-12-18T07:00:00+00:00,"Dec 18, 2026 at 3:00 PM",55
-elijah wood,US,now 7-d,2026-12-18T08:00:00+00:00,"Dec 18, 2026 at 4:00 PM",49
-elijah wood,US,now 7-d,2026-12-18T09:00:00+00:00,"Dec 18, 2026 at 5:00 PM",49
-elijah wood,US,now 7-d,2026-12-18T11:00:00+00:00,"Dec 18, 2026 at 7:00 PM",41
-elijah wood,US,now 7-d,2026-12-18T12:00:00+00:00,"Dec 18, 2026 at 8:00 PM",26
-elijah wood,US,now 7-d,2026-12-18T13:00:00+00:00,"Dec 18, 2026 at 9:00 PM",13
-elijah wood,US,now 7-d,2026-12-18T14:00:00+00:00,"Dec 18, 2026 at 10:00 PM",19
-elijah wood,US,now 7-d,2026-12-18T15:00:00+00:00,"Dec 18, 2026 at 11:00 PM",21
-elijah wood,US,now 7-d,2026-12-18T16:00:00+00:00,"Dec 19, 2026 at 12:00 AM",31
-elijah wood,US,now 7-d,2026-12-18T17:00:00+00:00,"Dec 19, 2026 at 1:00 AM",37
-elijah wood,US,now 7-d,2026-12-18T18:00:00+00:00,"Dec 19, 2026 at 2:00 AM",40
-elijah wood,US,now 7-d,2026-12-18T19:00:00+00:00,"Dec 19, 2026 at 3:00 AM",36
-elijah wood,US,now 7-d,2026-12-18T20:00:00+00:00,"Dec 19, 2026 at 4:00 AM",42
-elijah wood,US,now 7-d,2026-12-18T21:00:00+00:00,"Dec 19, 2026 at 5:00 AM",47
-elijah wood,US,now 7-d,2026-12-18T22:00:00+00:00,"Dec 19, 2026 at 6:00 AM",43
-elijah wood,US,now 7-d,2026-12-18T23:00:00+00:00,"Dec 19, 2026 at 7:00 AM",49
-elijah wood,US,now 7-d,2026-12-19T00:00:00+00:00,"Dec 19, 2026 at 8:00 AM",45
-elijah wood,US,now 7-d,2026-12-19T01:00:00+00:00,"Dec 19, 2026 at 9:00 AM",55
-elijah wood,US,now 7-d,2026-12-19T02:00:00+00:00,"Dec 19, 2026 at 10:00 AM",69
-elijah wood,US,now 7-d,2026-12-19T03:00:00+00:00,"Dec 19, 2026 at 11:00 AM",64
-elijah wood,US,now 7-d,2026-12-19T04:00:00+00:00,"Dec 19, 2026 at 12:00 PM",58
-elijah wood,US,now 7-d,2026-12-19T05:00:00+00:00,"Dec 19, 2026 at 1:00 PM",67
-elijah wood,US,now 7-d,2026-12-19T06:00:00+00:00,"Dec 19, 2026 at 2:00 PM",79
-elijah wood,US,now 7-d,2026-12-19T07:00:00+00:00,"Dec 19, 2026 at 3:00 PM",63
-elijah wood,US,now 7-d,2026-12-19T08:00:00+00:00,"Dec 19, 2026 at 4:00 PM",62
-elijah wood,US,now 7-d,2026-12-19T09:00:00+00:00,"Dec 19, 2026 at 5:00 PM",50
-elijah wood,US,now 7-d,2026-12-19T11:00:00+00:00,"Dec 19, 2026 at 7:00 PM",37
-elijah wood,US,now 7-d,2026-12-19T12:00:00+00:00,"Dec 19, 2026 at 8:00 PM",33
-elijah wood,US,now 7-d,2026-12-19T13:00:00+00:00,"Dec 19, 2026 at 9:00 PM",28
-elijah wood,US,now 7-d,2026-12-19T14:00:00+00:00,"Dec 19, 2026 at 10:00 PM",29
-elijah wood,US,now 7-d,2026-12-19T15:00:00+00:00,"Dec 19, 2026 at 11:00 PM",27
-elijah wood,US,now 7-d,2026-12-19T16:00:00+00:00,"Dec 20, 2026 at 12:00 AM",34
-elijah wood,US,now 7-d,2026-12-19T17:00:00+00:00,"Dec 20, 2026 at 1:00 AM",35
-elijah wood,US,now 7-d,2026-12-19T18:00:00+00:00,"Dec 20, 2026 at 2:00 AM",40
-elijah wood,US,now 7-d,2026-12-19T19:00:00+00:00,"Dec 20, 2026 at 3:00 AM",37
-elijah wood,US,now 7-d,2026-12-19T20:00:00+00:00,"Dec 20, 2026 at 4:00 AM",40
-elijah wood,US,now 7-d,2026-12-19T21:00:00+00:00,"Dec 20, 2026 at 5:00 AM",42
-elijah wood,US,now 7-d,2026-12-19T22:00:00+00:00,"Dec 20, 2026 at 6:00 AM",35
-elijah wood,US,now 7-d,2026-12-19T23:00:00+00:00,"Dec 20, 2026 at 7:00 AM",37
-elijah wood,US,now 7-d,2026-12-20T00:00:00+00:00,"Dec 20, 2026 at 8:00 AM",58
-elijah wood,US,now 7-d,2026-12-20T01:00:00+00:00,"Dec 20, 2026 at 9:00 AM",66
-elijah wood,US,now 7-d,2026-12-20T02:00:00+00:00,"Dec 20, 2026 at 10:00 AM",59
-elijah wood,US,now 7-d,2026-12-20T03:00:00+00:00,"Dec 20, 2026 at 11:00 AM",63
-elijah wood,US,now 7-d,2026-12-20T04:00:00+00:00,"Dec 20, 2026 at 12:00 PM",58
-elijah wood,US,now 7-d,2026-12-20T05:00:00+00:00,"Dec 20, 2026 at 1:00 PM",79
-elijah wood,US,now 7-d,2026-12-20T06:00:00+00:00,"Dec 20, 2026 at 2:00 PM",70
-elijah wood,US,now 7-d,2026-12-20T07:00:00+00:00,"Dec 20, 2026 at 3:00 PM",87
-elijah wood,US,now 7-d,2026-12-20T08:00:00+00:00,"Dec 20, 2026 at 4:00 PM",52
-elijah wood,US,now 7-d,2026-12-20T09:00:00+00:00,"Dec 20, 2026 at 5:00 PM",52
-elijah wood,US,now 7-d,2026-12-20T12:00:00+00:00,"Dec 20, 2026 at 8:00 PM",26
-elijah wood,US,now 7-d,2026-12-20T13:00:00+00:00,"Dec 20, 2026 at 9:00 PM",26
-elijah wood,US,now 7-d,2026-12-20T14:00:00+00:00,"Dec 20, 2026 at 10:00 PM",25
-elijah wood,US,now 7-d,2026-12-20T15:00:00+00:00,"Dec 20, 2026 at 11:00 PM",25
-elijah wood,US,now 7-d,2026-12-20T16:00:00+00:00,"Dec 21, 2026 at 12:00 AM",32
-elijah wood,US,now 7-d,2026-12-20T17:00:00+00:00,"Dec 21, 2026 at 1:00 AM",40
-elijah wood,US,now 7-d,2026-12-20T18:00:00+00:00,"Dec 21, 2026 at 2:00 AM",35
-elijah wood,US,now 7-d,2026-12-20T19:00:00+00:00,"Dec 21, 2026 at 3:00 AM",34
-elijah wood,US,now 7-d,2026-12-20T20:00:00+00:00,"Dec 21, 2026 at 4:00 AM",43
-elijah wood,US,now 7-d,2026-12-20T21:00:00+00:00,"Dec 21, 2026 at 5:00 AM",34
-elijah wood,US,now 7-d,2026-12-20T22:00:00+00:00,"Dec 21, 2026 at 6:00 AM",37
-elijah wood,US,now 7-d,2026-12-20T23:00:00+00:00,"Dec 21, 2026 at 7:00 AM",41
-elijah wood,US,now 7-d,2026-12-21T00:00:00+00:00,"Dec 21, 2026 at 8:00 AM",55
-elijah wood,US,now 7-d,2026-12-21T01:00:00+00:00,"Dec 21, 2026 at 9:00 AM",50
-elijah wood,US,now 7-d,2026-12-21T02:00:00+00:00,"Dec 21, 2026 at 10:00 AM",51
-elijah wood,US,now 7-d,2026-12-21T03:00:00+00:00,"Dec 21, 2026 at 11:00 AM",69
-elijah wood,US,now 7-d,2026-12-21T04:00:00+00:00,"Dec 21, 2026 at 12:00 PM",53
-elijah wood,US,now 7-d,2026-12-21T05:00:00+00:00,"Dec 21, 2026 at 1:00 PM",58
-elijah wood,US,now 7-d,2026-12-21T06:00:00+00:00,"Dec 21, 2026 at 2:00 PM",57
-elijah wood,US,now 7-d,2026-12-21T07:00:00+00:00,"Dec 21, 2026 at 3:00 PM",60
-elijah wood,US,now 7-d,2026-12-21T08:00:00+00:00,"Dec 21, 2026 at 4:00 PM",54
-elijah wood,US,now 7-d,2026-12-21T09:00:00+00:00,"Dec 21, 2026 at 5:00 PM",46
-elijah wood,US,now 7-d,2026-12-21T10:00:00+00:00,"Dec 21, 2026 at 6:00 PM",46
-elijah wood,US,now 7-d,2026-12-21T12:00:00+00:00,"Dec 21, 2026 at 8:00 PM",35
-elijah wood,US,now 7-d,2026-12-21T13:00:00+00:00,"Dec 21, 2026 at 9:00 PM",30
-elijah wood,US,now 7-d,2026-12-21T14:00:00+00:00,"Dec 21, 2026 at 10:00 PM",25
-elijah wood,US,now 7-d,2026-12-21T15:00:00+00:00,"Dec 21, 2026 at 11:00 PM",20
-elijah wood,US,now 7-d,2026-12-21T16:00:00+00:00,"Dec 22, 2026 at 12:00 AM",23
-elijah wood,US,now 7-d,2026-12-21T17:00:00+00:00,"Dec 22, 2026 at 1:00 AM",22
-elijah wood,US,now 7-d,2026-12-21T18:00:00+00:00,"Dec 22, 2026 at 2:00 AM",32
-elijah wood,US,now 7-d,2026-12-21T19:00:00+00:00,"Dec 22, 2026 at 3:00 AM",24
-elijah wood,US,now 7-d,2026-12-21T20:00:00+00:00,"Dec 22, 2026 at 4:00 AM",31
-elijah wood,US,now 7-d,2026-12-21T21:00:00+00:00,"Dec 22, 2026 at 5:00 AM",28
-elijah wood,US,now 7-d,2026-12-21T22:00:00+00:00,"Dec 22, 2026 at 6:00 AM",25
-elijah wood,US,now 7-d,2026-12-21T23:00:00+00:00,"Dec 22, 2026 at 7:00 AM",39
-elijah wood,US,now 7-d,2026-12-22T00:00:00+00:00,"Dec 22, 2026 at 8:00 AM",39
-elijah wood,US,now 7-d,2026-12-22T01:00:00+00:00,"Dec 22, 2026 at 9:00 AM",57
-elijah wood,US,now 7-d,2026-12-22T02:00:00+00:00,"Dec 22, 2026 at 10:00 AM",63
-elijah wood,US,now 7-d,2026-12-22T03:00:00+00:00,"Dec 22, 2026 at 11:00 AM",65
-elijah wood,US,now 7-d,2026-12-22T04:00:00+00:00,"Dec 22, 2026 at 12:00 PM",84
-elijah wood,US,now 7-d,2026-12-22T05:00:00+00:00,"Dec 22, 2026 at 1:00 PM",76
-elijah wood,US,now 7-d,2026-12-22T06:00:00+00:00,"Dec 22, 2026 at 2:00 PM",100
-brisbane bullets,US,now 7-d,2026-12-19T05:00:00+00:00,"Dec 19, 2026 at 1:00 PM",3
-brisbane bullets,US,now 7-d,2026-12-19T06:00:00+00:00,"Dec 19, 2026 at 2:00 PM",17
-brisbane bullets,US,now 7-d,2026-12-19T07:00:00+00:00,"Dec 19, 2026 at 3:00 PM",27
-brisbane bullets,US,now 7-d,2026-12-19T08:00:00+00:00,"Dec 19, 2026 at 4:00 PM",22
-brisbane bullets,US,now 7-d,2026-12-22T04:00:00+00:00,"Dec 22, 2026 at 12:00 PM",3
-brisbane bullets,US,now 7-d,2026-12-22T05:00:00+00:00,"Dec 22, 2026 at 1:00 PM",15
-brisbane bullets,US,now 7-d,2026-12-22T06:00:00+00:00,"Dec 22, 2026 at 2:00 PM",62
-brisbane bullets,US,now 7-d,2026-12-22T07:00:00+00:00,"Dec 22, 2026 at 3:00 PM",100
+ky3 weather,US,now 7-d,2026-12-16T15:00:00+00:00,"Dec 16, 2026 at 11:00 PM",1
+ky3 weather,US,now 7-d,2026-12-16T19:00:00+00:00,"Dec 17, 2026 at 3:00 AM",1
+ky3 weather,US,now 7-d,2026-12-16T23:00:00+00:00,"Dec 17, 2026 at 7:00 AM",1
+ky3 weather,US,now 7-d,2026-12-17T12:00:00+00:00,"Dec 17, 2026 at 8:00 PM",2
+ky3 weather,US,now 7-d,2026-12-17T13:00:00+00:00,"Dec 17, 2026 at 9:00 PM",1
+ky3 weather,US,now 7-d,2026-12-18T00:00:00+00:00,"Dec 18, 2026 at 8:00 AM",1
+ky3 weather,US,now 7-d,2026-12-18T17:00:00+00:00,"Dec 19, 2026 at 1:00 AM",1
+ky3 weather,US,now 7-d,2026-12-19T01:00:00+00:00,"Dec 19, 2026 at 9:00 AM",1
+ky3 weather,US,now 7-d,2026-12-19T14:00:00+00:00,"Dec 19, 2026 at 10:00 PM",1
+ky3 weather,US,now 7-d,2026-12-20T14:00:00+00:00,"Dec 20, 2026 at 10:00 PM",1
+ky3 weather,US,now 7-d,2026-12-20T17:00:00+00:00,"Dec 21, 2026 at 1:00 AM",1
+ky3 weather,US,now 7-d,2026-12-20T22:00:00+00:00,"Dec 21, 2026 at 6:00 AM",1
+ky3 weather,US,now 7-d,2026-12-21T00:00:00+00:00,"Dec 21, 2026 at 8:00 AM",1
+ky3 weather,US,now 7-d,2026-12-21T02:00:00+00:00,"Dec 21, 2026 at 10:00 AM",1
+ky3 weather,US,now 7-d,2026-12-21T14:00:00+00:00,"Dec 21, 2026 at 10:00 PM",1
+ky3 weather,US,now 7-d,2026-12-21T15:00:00+00:00,"Dec 21, 2026 at 11:00 PM",1
+ky3 weather,US,now 7-d,2026-12-21T20:00:00+00:00,"Dec 22, 2026 at 4:00 AM",1
+ky3 weather,US,now 7-d,2026-12-21T21:00:00+00:00,"Dec 22, 2026 at 5:00 AM",1
+ky3 weather,US,now 7-d,2026-12-22T00:00:00+00:00,"Dec 22, 2026 at 8:00 AM",1
+ky3 weather,US,now 7-d,2026-12-22T02:00:00+00:00,"Dec 22, 2026 at 10:00 AM",1
+ky3 weather,US,now 7-d,2026-12-22T03:00:00+00:00,"Dec 22, 2026 at 11:00 AM",1
+ky3 weather,US,now 7-d,2026-12-22T04:00:00+00:00,"Dec 22, 2026 at 12:00 PM",1
+ky3 weather,US,now 7-d,2026-12-22T13:00:00+00:00,"Dec 22, 2026 at 9:00 PM",1
+ky3 weather,US,now 7-d,2026-12-22T14:00:00+00:00,"Dec 22, 2026 at 10:00 PM",1
+ky3 weather,US,now 7-d,2026-12-22T15:00:00+00:00,"Dec 22, 2026 at 11:00 PM",1
+ky3 weather,US,now 7-d,2026-12-22T16:00:00+00:00,"Dec 23, 2026 at 12:00 AM",1
+ky3 weather,US,now 7-d,2026-12-22T17:00:00+00:00,"Dec 23, 2026 at 1:00 AM",1
+ky3 weather,US,now 7-d,2026-12-22T18:00:00+00:00,"Dec 23, 2026 at 2:00 AM",1
+ky3 weather,US,now 7-d,2026-12-22T19:00:00+00:00,"Dec 23, 2026 at 3:00 AM",1
+ky3 weather,US,now 7-d,2026-12-22T20:00:00+00:00,"Dec 23, 2026 at 4:00 AM",1
+ky3 weather,US,now 7-d,2026-12-22T21:00:00+00:00,"Dec 23, 2026 at 5:00 AM",1
+ky3 weather,US,now 7-d,2026-12-22T22:00:00+00:00,"Dec 23, 2026 at 6:00 AM",1
+ky3 weather,US,now 7-d,2026-12-22T23:00:00+00:00,"Dec 23, 2026 at 7:00 AM",2
+ky3 weather,US,now 7-d,2026-12-23T00:00:00+00:00,"Dec 23, 2026 at 8:00 AM",2
+ky3 weather,US,now 7-d,2026-12-23T01:00:00+00:00,"Dec 23, 2026 at 9:00 AM",3
+ky3 weather,US,now 7-d,2026-12-23T02:00:00+00:00,"Dec 23, 2026 at 10:00 AM",3
+ky3 weather,US,now 7-d,2026-12-23T03:00:00+00:00,"Dec 23, 2026 at 11:00 AM",3
+ky3 weather,US,now 7-d,2026-12-23T04:00:00+00:00,"Dec 23, 2026 at 12:00 PM",5
+ky3 weather,US,now 7-d,2026-12-23T05:00:00+00:00,"Dec 23, 2026 at 1:00 PM",13
+ky3 weather,US,now 7-d,2026-12-23T06:00:00+00:00,"Dec 23, 2026 at 2:00 PM",100
+apple security flaw,US,now 7-d,2026-12-23T01:00:00+00:00,"Dec 23, 2026 at 9:00 AM",5
+apple security flaw,US,now 7-d,2026-12-23T03:00:00+00:00,"Dec 23, 2026 at 11:00 AM",4
+apple security flaw,US,now 7-d,2026-12-23T05:00:00+00:00,"Dec 23, 2026 at 1:00 PM",14
+apple security flaw,US,now 7-d,2026-12-23T06:00:00+00:00,"Dec 23, 2026 at 2:00 PM",100
+rick,US,now 7-d,2026-12-16T06:00:00+00:00,"Dec 16, 2026 at 2:00 PM",81
+rick,US,now 7-d,2026-12-16T07:00:00+00:00,"Dec 16, 2026 at 3:00 PM",77
+rick,US,now 7-d,2026-12-16T08:00:00+00:00,"Dec 16, 2026 at 4:00 PM",69
+rick,US,now 7-d,2026-12-16T09:00:00+00:00,"Dec 16, 2026 at 5:00 PM",68
+rick,US,now 7-d,2026-12-16T10:00:00+00:00,"Dec 16, 2026 at 6:00 PM",62
+rick,US,now 7-d,2026-12-16T11:00:00+00:00,"Dec 16, 2026 at 7:00 PM",61
+rick,US,now 7-d,2026-12-16T12:00:00+00:00,"Dec 16, 2026 at 8:00 PM",60
+rick,US,now 7-d,2026-12-16T13:00:00+00:00,"Dec 16, 2026 at 9:00 PM",50
+rick,US,now 7-d,2026-12-16T14:00:00+00:00,"Dec 16, 2026 at 10:00 PM",50
+rick,US,now 7-d,2026-12-16T15:00:00+00:00,"Dec 16, 2026 at 11:00 PM",49
+rick,US,now 7-d,2026-12-16T16:00:00+00:00,"Dec 17, 2026 at 12:00 AM",51
+rick,US,now 7-d,2026-12-16T17:00:00+00:00,"Dec 17, 2026 at 1:00 AM",50
+rick,US,now 7-d,2026-12-16T18:00:00+00:00,"Dec 17, 2026 at 2:00 AM",52
+rick,US,now 7-d,2026-12-16T19:00:00+00:00,"Dec 17, 2026 at 3:00 AM",53
+rick,US,now 7-d,2026-12-16T20:00:00+00:00,"Dec 17, 2026 at 4:00 AM",54
+rick,US,now 7-d,2026-12-16T21:00:00+00:00,"Dec 17, 2026 at 5:00 AM",54
+rick,US,now 7-d,2026-12-16T22:00:00+00:00,"Dec 17, 2026 at 6:00 AM",56
+rick,US,now 7-d,2026-12-16T23:00:00+00:00,"Dec 17, 2026 at 7:00 AM",56
+rick,US,now 7-d,2026-12-17T00:00:00+00:00,"Dec 17, 2026 at 8:00 AM",62
+rick,US,now 7-d,2026-12-17T01:00:00+00:00,"Dec 17, 2026 at 9:00 AM",74
+rick,US,now 7-d,2026-12-17T02:00:00+00:00,"Dec 17, 2026 at 10:00 AM",72
+rick,US,now 7-d,2026-12-17T03:00:00+00:00,"Dec 17, 2026 at 11:00 AM",73
+rick,US,now 7-d,2026-12-17T04:00:00+00:00,"Dec 17, 2026 at 12:00 PM",78
+rick,US,now 7-d,2026-12-17T05:00:00+00:00,"Dec 17, 2026 at 1:00 PM",73
+rick,US,now 7-d,2026-12-17T06:00:00+00:00,"Dec 17, 2026 at 2:00 PM",73
+rick,US,now 7-d,2026-12-17T07:00:00+00:00,"Dec 17, 2026 at 3:00 PM",69
+rick,US,now 7-d,2026-12-17T08:00:00+00:00,"Dec 17, 2026 at 4:00 PM",73
+rick,US,now 7-d,2026-12-17T09:00:00+00:00,"Dec 17, 2026 at 5:00 PM",68
+rick,US,now 7-d,2026-12-17T10:00:00+00:00,"Dec 17, 2026 at 6:00 PM",65
+rick,US,now 7-d,2026-12-17T11:00:00+00:00,"Dec 17, 2026 at 7:00 PM",53
+rick,US,now 7-d,2026-12-17T12:00:00+00:00,"Dec 17, 2026 at 8:00 PM",51
+rick,US,now 7-d,2026-12-17T13:00:00+00:00,"Dec 17, 2026 at 9:00 PM",50
+rick,US,now 7-d,2026-12-17T14:00:00+00:00,"Dec 17, 2026 at 10:00 PM",46
+rick,US,now 7-d,2026-12-17T15:00:00+00:00,"Dec 17, 2026 at 11:00 PM",47
+rick,US,now 7-d,2026-12-17T16:00:00+00:00,"Dec 18, 2026 at 12:00 AM",49
+rick,US,now 7-d,2026-12-17T17:00:00+00:00,"Dec 18, 2026 at 1:00 AM",50
+rick,US,now 7-d,2026-12-17T18:00:00+00:00,"Dec 18, 2026 at 2:00 AM",48
+rick,US,now 7-d,2026-12-17T19:00:00+00:00,"Dec 18, 2026 at 3:00 AM",54
+rick,US,now 7-d,2026-12-17T20:00:00+00:00,"Dec 18, 2026 at 4:00 AM",52
+rick,US,now 7-d,2026-12-17T21:00:00+00:00,"Dec 18, 2026 at 5:00 AM",53
+rick,US,now 7-d,2026-12-17T22:00:00+00:00,"Dec 18, 2026 at 6:00 AM",57
+rick,US,now 7-d,2026-12-17T23:00:00+00:00,"Dec 18, 2026 at 7:00 AM",59
+rick,US,now 7-d,2026-12-18T00:00:00+00:00,"Dec 18, 2026 at 8:00 AM",59
+rick,US,now 7-d,2026-12-18T01:00:00+00:00,"Dec 18, 2026 at 9:00 AM",62
+rick,US,now 7-d,2026-12-18T02:00:00+00:00,"Dec 18, 2026 at 10:00 AM",63
+rick,US,now 7-d,2026-12-18T03:00:00+00:00,"Dec 18, 2026 at 11:00 AM",68
+rick,US,now 7-d,2026-12-18T04:00:00+00:00,"Dec 18, 2026 at 12:00 PM",73
+rick,US,now 7-d,2026-12-18T05:00:00+00:00,"Dec 18, 2026 at 1:00 PM",71
+rick,US,now 7-d,2026-12-18T06:00:00+00:00,"Dec 18, 2026 at 2:00 PM",74
+rick,US,now 7-d,2026-12-18T07:00:00+00:00,"Dec 18, 2026 at 3:00 PM",78
+rick,US,now 7-d,2026-12-18T08:00:00+00:00,"Dec 18, 2026 at 4:00 PM",72
+rick,US,now 7-d,2026-12-18T09:00:00+00:00,"Dec 18, 2026 at 5:00 PM",66
+rick,US,now 7-d,2026-12-18T10:00:00+00:00,"Dec 18, 2026 at 6:00 PM",62
+rick,US,now 7-d,2026-12-18T11:00:00+00:00,"Dec 18, 2026 at 7:00 PM",55
+rick,US,now 7-d,2026-12-18T12:00:00+00:00,"Dec 18, 2026 at 8:00 PM",53
+rick,US,now 7-d,2026-12-18T13:00:00+00:00,"Dec 18, 2026 at 9:00 PM",48
+rick,US,now 7-d,2026-12-18T14:00:00+00:00,"Dec 18, 2026 at 10:00 PM",48
+rick,US,now 7-d,2026-12-18T15:00:00+00:00,"Dec 18, 2026 at 11:00 PM",51
+rick,US,now 7-d,2026-12-18T16:00:00+00:00,"Dec 19, 2026 at 12:00 AM",49
+rick,US,now 7-d,2026-12-18T17:00:00+00:00,"Dec 19, 2026 at 1:00 AM",53
+rick,US,now 7-d,2026-12-18T18:00:00+00:00,"Dec 19, 2026 at 2:00 AM",52
+rick,US,now 7-d,2026-12-18T19:00:00+00:00,"Dec 19, 2026 at 3:00 AM",51
+rick,US,now 7-d,2026-12-18T20:00:00+00:00,"Dec 19, 2026 at 4:00 AM",55
+rick,US,now 7-d,2026-12-18T21:00:00+00:00,"Dec 19, 2026 at 5:00 AM",56
+rick,US,now 7-d,2026-12-18T22:00:00+00:00,"Dec 19, 2026 at 6:00 AM",55
+rick,US,now 7-d,2026-12-18T23:00:00+00:00,"Dec 19, 2026 at 7:00 AM",61
+rick,US,now 7-d,2026-12-19T00:00:00+00:00,"Dec 19, 2026 at 8:00 AM",62
+rick,US,now 7-d,2026-12-19T01:00:00+00:00,"Dec 19, 2026 at 9:00 AM",64
+rick,US,now 7-d,2026-12-19T02:00:00+00:00,"Dec 19, 2026 at 10:00 AM",67
+rick,US,now 7-d,2026-12-19T03:00:00+00:00,"Dec 19, 2026 at 11:00 AM",67
+rick,US,now 7-d,2026-12-19T04:00:00+00:00,"Dec 19, 2026 at 12:00 PM",77
+rick,US,now 7-d,2026-12-19T05:00:00+00:00,"Dec 19, 2026 at 1:00 PM",76
+rick,US,now 7-d,2026-12-19T06:00:00+00:00,"Dec 19, 2026 at 2:00 PM",78
+rick,US,now 7-d,2026-12-19T07:00:00+00:00,"Dec 19, 2026 at 3:00 PM",77
+rick,US,now 7-d,2026-12-19T08:00:00+00:00,"Dec 19, 2026 at 4:00 PM",80
+rick,US,now 7-d,2026-12-19T09:00:00+00:00,"Dec 19, 2026 at 5:00 PM",74
+rick,US,now 7-d,2026-12-19T10:00:00+00:00,"Dec 19, 2026 at 6:00 PM",61
+rick,US,now 7-d,2026-12-19T11:00:00+00:00,"Dec 19, 2026 at 7:00 PM",59
+rick,US,now 7-d,2026-12-19T12:00:00+00:00,"Dec 19, 2026 at 8:00 PM",54
+rick,US,now 7-d,2026-12-19T13:00:00+00:00,"Dec 19, 2026 at 9:00 PM",50
+rick,US,now 7-d,2026-12-19T14:00:00+00:00,"Dec 19, 2026 at 10:00 PM",51
+rick,US,now 7-d,2026-12-19T15:00:00+00:00,"Dec 19, 2026 at 11:00 PM",54
+rick,US,now 7-d,2026-12-19T16:00:00+00:00,"Dec 20, 2026 at 12:00 AM",52
+rick,US,now 7-d,2026-12-19T17:00:00+00:00,"Dec 20, 2026 at 1:00 AM",54
+rick,US,now 7-d,2026-12-19T18:00:00+00:00,"Dec 20, 2026 at 2:00 AM",52
+rick,US,now 7-d,2026-12-19T19:00:00+00:00,"Dec 20, 2026 at 3:00 AM",55
+rick,US,now 7-d,2026-12-19T20:00:00+00:00,"Dec 20, 2026 at 4:00 AM",53
+rick,US,now 7-d,2026-12-19T21:00:00+00:00,"Dec 20, 2026 at 5:00 AM",58
+rick,US,now 7-d,2026-12-19T22:00:00+00:00,"Dec 20, 2026 at 6:00 AM",59
+rick,US,now 7-d,2026-12-19T23:00:00+00:00,"Dec 20, 2026 at 7:00 AM",59
+rick,US,now 7-d,2026-12-20T00:00:00+00:00,"Dec 20, 2026 at 8:00 AM",62
+rick,US,now 7-d,2026-12-20T01:00:00+00:00,"Dec 20, 2026 at 9:00 AM",69
+rick,US,now 7-d,2026-12-20T02:00:00+00:00,"Dec 20, 2026 at 10:00 AM",71
+rick,US,now 7-d,2026-12-20T03:00:00+00:00,"Dec 20, 2026 at 11:00 AM",77
+rick,US,now 7-d,2026-12-20T04:00:00+00:00,"Dec 20, 2026 at 12:00 PM",67
+rick,US,now 7-d,2026-12-20T05:00:00+00:00,"Dec 20, 2026 at 1:00 PM",76
+rick,US,now 7-d,2026-12-20T06:00:00+00:00,"Dec 20, 2026 at 2:00 PM",77
+rick,US,now 7-d,2026-12-20T07:00:00+00:00,"Dec 20, 2026 at 3:00 PM",79
+rick,US,now 7-d,2026-12-20T08:00:00+00:00,"Dec 20, 2026 at 4:00 PM",77
+rick,US,now 7-d,2026-12-20T09:00:00+00:00,"Dec 20, 2026 at 5:00 PM",73
+rick,US,now 7-d,2026-12-20T10:00:00+00:00,"Dec 20, 2026 at 6:00 PM",64
+rick,US,now 7-d,2026-12-20T11:00:00+00:00,"Dec 20, 2026 at 7:00 PM",60
+rick,US,now 7-d,2026-12-20T12:00:00+00:00,"Dec 20, 2026 at 8:00 PM",59
+rick,US,now 7-d,2026-12-20T13:00:00+00:00,"Dec 20, 2026 at 9:00 PM",55
+rick,US,now 7-d,2026-12-20T14:00:00+00:00,"Dec 20, 2026 at 10:00 PM",51
+rick,US,now 7-d,2026-12-20T15:00:00+00:00,"Dec 20, 2026 at 11:00 PM",51
+rick,US,now 7-d,2026-12-20T16:00:00+00:00,"Dec 21, 2026 at 12:00 AM",54
+rick,US,now 7-d,2026-12-20T17:00:00+00:00,"Dec 21, 2026 at 1:00 AM",58
+rick,US,now 7-d,2026-12-20T18:00:00+00:00,"Dec 21, 2026 at 2:00 AM",53
+rick,US,now 7-d,2026-12-20T19:00:00+00:00,"Dec 21, 2026 at 3:00 AM",56
+rick,US,now 7-d,2026-12-20T20:00:00+00:00,"Dec 21, 2026 at 4:00 AM",53
+rick,US,now 7-d,2026-12-20T21:00:00+00:00,"Dec 21, 2026 at 5:00 AM",52
+rick,US,now 7-d,2026-12-20T22:00:00+00:00,"Dec 21, 2026 at 6:00 AM",55
+rick,US,now 7-d,2026-12-20T23:00:00+00:00,"Dec 21, 2026 at 7:00 AM",57
+rick,US,now 7-d,2026-12-21T00:00:00+00:00,"Dec 21, 2026 at 8:00 AM",60
+rick,US,now 7-d,2026-12-21T01:00:00+00:00,"Dec 21, 2026 at 9:00 AM",65
+rick,US,now 7-d,2026-12-21T02:00:00+00:00,"Dec 21, 2026 at 10:00 AM",64
+rick,US,now 7-d,2026-12-21T03:00:00+00:00,"Dec 21, 2026 at 11:00 AM",65
+rick,US,now 7-d,2026-12-21T04:00:00+00:00,"Dec 21, 2026 at 12:00 PM",69
+rick,US,now 7-d,2026-12-21T05:00:00+00:00,"Dec 21, 2026 at 1:00 PM",75
+rick,US,now 7-d,2026-12-21T06:00:00+00:00,"Dec 21, 2026 at 2:00 PM",78
+rick,US,now 7-d,2026-12-21T07:00:00+00:00,"Dec 21, 2026 at 3:00 PM",76
+rick,US,now 7-d,2026-12-21T08:00:00+00:00,"Dec 21, 2026 at 4:00 PM",72
+rick,US,now 7-d,2026-12-21T09:00:00+00:00,"Dec 21, 2026 at 5:00 PM",66
+rick,US,now 7-d,2026-12-21T10:00:00+00:00,"Dec 21, 2026 at 6:00 PM",55
+rick,US,now 7-d,2026-12-21T11:00:00+00:00,"Dec 21, 2026 at 7:00 PM",55
+rick,US,now 7-d,2026-12-21T12:00:00+00:00,"Dec 21, 2026 at 8:00 PM",47
+rick,US,now 7-d,2026-12-21T13:00:00+00:00,"Dec 21, 2026 at 9:00 PM",47
+rick,US,now 7-d,2026-12-21T14:00:00+00:00,"Dec 21, 2026 at 10:00 PM",46
+rick,US,now 7-d,2026-12-21T15:00:00+00:00,"Dec 21, 2026 at 11:00 PM",47
+rick,US,now 7-d,2026-12-21T16:00:00+00:00,"Dec 22, 2026 at 12:00 AM",48
+rick,US,now 7-d,2026-12-21T17:00:00+00:00,"Dec 22, 2026 at 1:00 AM",50
+rick,US,now 7-d,2026-12-21T18:00:00+00:00,"Dec 22, 2026 at 2:00 AM",52
+rick,US,now 7-d,2026-12-21T19:00:00+00:00,"Dec 22, 2026 at 3:00 AM",54
+rick,US,now 7-d,2026-12-21T20:00:00+00:00,"Dec 22, 2026 at 4:00 AM",57
+rick,US,now 7-d,2026-12-21T21:00:00+00:00,"Dec 22, 2026 at 5:00 AM",56
+rick,US,now 7-d,2026-12-21T22:00:00+00:00,"Dec 22, 2026 at 6:00 AM",53
+rick,US,now 7-d,2026-12-21T23:00:00+00:00,"Dec 22, 2026 at 7:00 AM",56
+rick,US,now 7-d,2026-12-22T00:00:00+00:00,"Dec 22, 2026 at 8:00 AM",55
+rick,US,now 7-d,2026-12-22T01:00:00+00:00,"Dec 22, 2026 at 9:00 AM",58
+rick,US,now 7-d,2026-12-22T02:00:00+00:00,"Dec 22, 2026 at 10:00 AM",64
+rick,US,now 7-d,2026-12-22T03:00:00+00:00,"Dec 22, 2026 at 11:00 AM",66
+rick,US,now 7-d,2026-12-22T04:00:00+00:00,"Dec 22, 2026 at 12:00 PM",68
+rick,US,now 7-d,2026-12-22T05:00:00+00:00,"Dec 22, 2026 at 1:00 PM",75
+rick,US,now 7-d,2026-12-22T06:00:00+00:00,"Dec 22, 2026 at 2:00 PM",72
+rick,US,now 7-d,2026-12-22T07:00:00+00:00,"Dec 22, 2026 at 3:00 PM",77
+rick,US,now 7-d,2026-12-22T08:00:00+00:00,"Dec 22, 2026 at 4:00 PM",78
+rick,US,now 7-d,2026-12-22T09:00:00+00:00,"Dec 22, 2026 at 5:00 PM",71
+rick,US,now 7-d,2026-12-22T10:00:00+00:00,"Dec 22, 2026 at 6:00 PM",63
+rick,US,now 7-d,2026-12-22T11:00:00+00:00,"Dec 22, 2026 at 7:00 PM",54
+rick,US,now 7-d,2026-12-22T12:00:00+00:00,"Dec 22, 2026 at 8:00 PM",51
+rick,US,now 7-d,2026-12-22T13:00:00+00:00,"Dec 22, 2026 at 9:00 PM",51
+rick,US,now 7-d,2026-12-22T14:00:00+00:00,"Dec 22, 2026 at 10:00 PM",50
+rick,US,now 7-d,2026-12-22T15:00:00+00:00,"Dec 22, 2026 at 11:00 PM",53
+rick,US,now 7-d,2026-12-22T16:00:00+00:00,"Dec 23, 2026 at 12:00 AM",49
+rick,US,now 7-d,2026-12-22T17:00:00+00:00,"Dec 23, 2026 at 1:00 AM",51
+rick,US,now 7-d,2026-12-22T18:00:00+00:00,"Dec 23, 2026 at 2:00 AM",52
+rick,US,now 7-d,2026-12-22T19:00:00+00:00,"Dec 23, 2026 at 3:00 AM",53
+rick,US,now 7-d,2026-12-22T20:00:00+00:00,"Dec 23, 2026 at 4:00 AM",56
+rick,US,now 7-d,2026-12-22T21:00:00+00:00,"Dec 23, 2026 at 5:00 AM",53
+rick,US,now 7-d,2026-12-22T22:00:00+00:00,"Dec 23, 2026 at 6:00 AM",56
+rick,US,now 7-d,2026-12-22T23:00:00+00:00,"Dec 23, 2026 at 7:00 AM",58
+rick,US,now 7-d,2026-12-23T00:00:00+00:00,"Dec 23, 2026 at 8:00 AM",60
+rick,US,now 7-d,2026-12-23T01:00:00+00:00,"Dec 23, 2026 at 9:00 AM",64
+rick,US,now 7-d,2026-12-23T02:00:00+00:00,"Dec 23, 2026 at 10:00 AM",66
+rick,US,now 7-d,2026-12-23T03:00:00+00:00,"Dec 23, 2026 at 11:00 AM",67
+rick,US,now 7-d,2026-12-23T04:00:00+00:00,"Dec 23, 2026 at 12:00 PM",74
+rick,US,now 7-d,2026-12-23T05:00:00+00:00,"Dec 23, 2026 at 1:00 PM",100
+rick,US,now 7-d,2026-12-23T06:00:00+00:00,"Dec 23, 2026 at 2:00 PM",96
+jack,US,now 7-d,2026-12-16T06:00:00+00:00,"Dec 16, 2026 at 2:00 PM",27
+jack,US,now 7-d,2026-12-16T07:00:00+00:00,"Dec 16, 2026 at 3:00 PM",29
+jack,US,now 7-d,2026-12-16T08:00:00+00:00,"Dec 16, 2026 at 4:00 PM",27
+jack,US,now 7-d,2026-12-16T09:00:00+00:00,"Dec 16, 2026 at 5:00 PM",24
+jack,US,now 7-d,2026-12-16T10:00:00+00:00,"Dec 16, 2026 at 6:00 PM",22
+jack,US,now 7-d,2026-12-16T11:00:00+00:00,"Dec 16, 2026 at 7:00 PM",20
+jack,US,now 7-d,2026-12-16T12:00:00+00:00,"Dec 16, 2026 at 8:00 PM",20
+jack,US,now 7-d,2026-12-16T13:00:00+00:00,"Dec 16, 2026 at 9:00 PM",18
+jack,US,now 7-d,2026-12-16T14:00:00+00:00,"Dec 16, 2026 at 10:00 PM",19
+jack,US,now 7-d,2026-12-16T15:00:00+00:00,"Dec 16, 2026 at 11:00 PM",20
+jack,US,now 7-d,2026-12-16T16:00:00+00:00,"Dec 17, 2026 at 12:00 AM",20
+jack,US,now 7-d,2026-12-16T17:00:00+00:00,"Dec 17, 2026 at 1:00 AM",21
+jack,US,now 7-d,2026-12-16T18:00:00+00:00,"Dec 17, 2026 at 2:00 AM",21
+jack,US,now 7-d,2026-12-16T19:00:00+00:00,"Dec 17, 2026 at 3:00 AM",22
+jack,US,now 7-d,2026-12-16T20:00:00+00:00,"Dec 17, 2026 at 4:00 AM",22
+jack,US,now 7-d,2026-12-16T21:00:00+00:00,"Dec 17, 2026 at 5:00 AM",22
+jack,US,now 7-d,2026-12-16T22:00:00+00:00,"Dec 17, 2026 at 6:00 AM",23
+jack,US,now 7-d,2026-12-16T23:00:00+00:00,"Dec 17, 2026 at 7:00 AM",24
+jack,US,now 7-d,2026-12-17T00:00:00+00:00,"Dec 17, 2026 at 8:00 AM",25
+jack,US,now 7-d,2026-12-17T01:00:00+00:00,"Dec 17, 2026 at 9:00 AM",27
+jack,US,now 7-d,2026-12-17T02:00:00+00:00,"Dec 17, 2026 at 10:00 AM",28
+jack,US,now 7-d,2026-12-17T03:00:00+00:00,"Dec 17, 2026 at 11:00 AM",26
+jack,US,now 7-d,2026-12-17T04:00:00+00:00,"Dec 17, 2026 at 12:00 PM",29
+jack,US,now 7-d,2026-12-17T05:00:00+00:00,"Dec 17, 2026 at 1:00 PM",33
+jack,US,now 7-d,2026-12-17T06:00:00+00:00,"Dec 17, 2026 at 2:00 PM",29
+jack,US,now 7-d,2026-12-17T07:00:00+00:00,"Dec 17, 2026 at 3:00 PM",28
+jack,US,now 7-d,2026-12-17T08:00:00+00:00,"Dec 17, 2026 at 4:00 PM",29
+jack,US,now 7-d,2026-12-17T09:00:00+00:00,"Dec 17, 2026 at 5:00 PM",26
+jack,US,now 7-d,2026-12-17T10:00:00+00:00,"Dec 17, 2026 at 6:00 PM",24
+jack,US,now 7-d,2026-12-17T11:00:00+00:00,"Dec 17, 2026 at 7:00 PM",21
+jack,US,now 7-d,2026-12-17T12:00:00+00:00,"Dec 17, 2026 at 8:00 PM",21
+jack,US,now 7-d,2026-12-17T13:00:00+00:00,"Dec 17, 2026 at 9:00 PM",20
+jack,US,now 7-d,2026-12-17T14:00:00+00:00,"Dec 17, 2026 at 10:00 PM",19
+jack,US,now 7-d,2026-12-17T15:00:00+00:00,"Dec 17, 2026 at 11:00 PM",20
+jack,US,now 7-d,2026-12-17T16:00:00+00:00,"Dec 18, 2026 at 12:00 AM",22
+jack,US,now 7-d,2026-12-17T17:00:00+00:00,"Dec 18, 2026 at 1:00 AM",22
+jack,US,now 7-d,2026-12-17T18:00:00+00:00,"Dec 18, 2026 at 2:00 AM",23
+jack,US,now 7-d,2026-12-17T19:00:00+00:00,"Dec 18, 2026 at 3:00 AM",23
+jack,US,now 7-d,2026-12-17T20:00:00+00:00,"Dec 18, 2026 at 4:00 AM",22
+jack,US,now 7-d,2026-12-17T21:00:00+00:00,"Dec 18, 2026 at 5:00 AM",22
+jack,US,now 7-d,2026-12-17T22:00:00+00:00,"Dec 18, 2026 at 6:00 AM",24
+jack,US,now 7-d,2026-12-17T23:00:00+00:00,"Dec 18, 2026 at 7:00 AM",24
+jack,US,now 7-d,2026-12-18T00:00:00+00:00,"Dec 18, 2026 at 8:00 AM",26
+jack,US,now 7-d,2026-12-18T01:00:00+00:00,"Dec 18, 2026 at 9:00 AM",27
+jack,US,now 7-d,2026-12-18T02:00:00+00:00,"Dec 18, 2026 at 10:00 AM",28
+jack,US,now 7-d,2026-12-18T03:00:00+00:00,"Dec 18, 2026 at 11:00 AM",28
+jack,US,now 7-d,2026-12-18T04:00:00+00:00,"Dec 18, 2026 at 12:00 PM",28
+jack,US,now 7-d,2026-12-18T05:00:00+00:00,"Dec 18, 2026 at 1:00 PM",29
+jack,US,now 7-d,2026-12-18T06:00:00+00:00,"Dec 18, 2026 at 2:00 PM",27
+jack,US,now 7-d,2026-12-18T07:00:00+00:00,"Dec 18, 2026 at 3:00 PM",28
+jack,US,now 7-d,2026-12-18T08:00:00+00:00,"Dec 18, 2026 at 4:00 PM",28
+jack,US,now 7-d,2026-12-18T09:00:00+00:00,"Dec 18, 2026 at 5:00 PM",26
+jack,US,now 7-d,2026-12-18T10:00:00+00:00,"Dec 18, 2026 at 6:00 PM",23
+jack,US,now 7-d,2026-12-18T11:00:00+00:00,"Dec 18, 2026 at 7:00 PM",21
+jack,US,now 7-d,2026-12-18T12:00:00+00:00,"Dec 18, 2026 at 8:00 PM",20
+jack,US,now 7-d,2026-12-18T13:00:00+00:00,"Dec 18, 2026 at 9:00 PM",21
+jack,US,now 7-d,2026-12-18T14:00:00+00:00,"Dec 18, 2026 at 10:00 PM",22
+jack,US,now 7-d,2026-12-18T15:00:00+00:00,"Dec 18, 2026 at 11:00 PM",21
+jack,US,now 7-d,2026-12-18T16:00:00+00:00,"Dec 19, 2026 at 12:00 AM",20
+jack,US,now 7-d,2026-12-18T17:00:00+00:00,"Dec 19, 2026 at 1:00 AM",22
+jack,US,now 7-d,2026-12-18T18:00:00+00:00,"Dec 19, 2026 at 2:00 AM",23
+jack,US,now 7-d,2026-12-18T19:00:00+00:00,"Dec 19, 2026 at 3:00 AM",23
+jack,US,now 7-d,2026-12-18T20:00:00+00:00,"Dec 19, 2026 at 4:00 AM",23
+jack,US,now 7-d,2026-12-18T21:00:00+00:00,"Dec 19, 2026 at 5:00 AM",24
+jack,US,now 7-d,2026-12-18T22:00:00+00:00,"Dec 19, 2026 at 6:00 AM",24
+jack,US,now 7-d,2026-12-18T23:00:00+00:00,"Dec 19, 2026 at 7:00 AM",26
+jack,US,now 7-d,2026-12-19T00:00:00+00:00,"Dec 19, 2026 at 8:00 AM",28
+jack,US,now 7-d,2026-12-19T01:00:00+00:00,"Dec 19, 2026 at 9:00 AM",29
+jack,US,now 7-d,2026-12-19T02:00:00+00:00,"Dec 19, 2026 at 10:00 AM",32
+jack,US,now 7-d,2026-12-19T03:00:00+00:00,"Dec 19, 2026 at 11:00 AM",31
+jack,US,now 7-d,2026-12-19T04:00:00+00:00,"Dec 19, 2026 at 12:00 PM",33
+jack,US,now 7-d,2026-12-19T05:00:00+00:00,"Dec 19, 2026 at 1:00 PM",31
+jack,US,now 7-d,2026-12-19T06:00:00+00:00,"Dec 19, 2026 at 2:00 PM",31
+jack,US,now 7-d,2026-12-19T07:00:00+00:00,"Dec 19, 2026 at 3:00 PM",29
+jack,US,now 7-d,2026-12-19T08:00:00+00:00,"Dec 19, 2026 at 4:00 PM",31
+jack,US,now 7-d,2026-12-19T09:00:00+00:00,"Dec 19, 2026 at 5:00 PM",27
+jack,US,now 7-d,2026-12-19T10:00:00+00:00,"Dec 19, 2026 at 6:00 PM",26
+jack,US,now 7-d,2026-12-19T11:00:00+00:00,"Dec 19, 2026 at 7:00 PM",23
+jack,US,now 7-d,2026-12-19T12:00:00+00:00,"Dec 19, 2026 at 8:00 PM",22
+jack,US,now 7-d,2026-12-19T13:00:00+00:00,"Dec 19, 2026 at 9:00 PM",21
+jack,US,now 7-d,2026-12-19T14:00:00+00:00,"Dec 19, 2026 at 10:00 PM",23
+jack,US,now 7-d,2026-12-19T15:00:00+00:00,"Dec 19, 2026 at 11:00 PM",24
+jack,US,now 7-d,2026-12-19T16:00:00+00:00,"Dec 20, 2026 at 12:00 AM",23
+jack,US,now 7-d,2026-12-19T17:00:00+00:00,"Dec 20, 2026 at 1:00 AM",25
+jack,US,now 7-d,2026-12-19T18:00:00+00:00,"Dec 20, 2026 at 2:00 AM",24
+jack,US,now 7-d,2026-12-19T19:00:00+00:00,"Dec 20, 2026 at 3:00 AM",26
+jack,US,now 7-d,2026-12-19T20:00:00+00:00,"Dec 20, 2026 at 4:00 AM",25
+jack,US,now 7-d,2026-12-19T21:00:00+00:00,"Dec 20, 2026 at 5:00 AM",31
+jack,US,now 7-d,2026-12-19T22:00:00+00:00,"Dec 20, 2026 at 6:00 AM",25
+jack,US,now 7-d,2026-12-19T23:00:00+00:00,"Dec 20, 2026 at 7:00 AM",27
+jack,US,now 7-d,2026-12-20T00:00:00+00:00,"Dec 20, 2026 at 8:00 AM",27
+jack,US,now 7-d,2026-12-20T01:00:00+00:00,"Dec 20, 2026 at 9:00 AM",29
+jack,US,now 7-d,2026-12-20T02:00:00+00:00,"Dec 20, 2026 at 10:00 AM",30
+jack,US,now 7-d,2026-12-20T03:00:00+00:00,"Dec 20, 2026 at 11:00 AM",36
+jack,US,now 7-d,2026-12-20T04:00:00+00:00,"Dec 20, 2026 at 12:00 PM",28
+jack,US,now 7-d,2026-12-20T05:00:00+00:00,"Dec 20, 2026 at 1:00 PM",29
+jack,US,now 7-d,2026-12-20T06:00:00+00:00,"Dec 20, 2026 at 2:00 PM",32
+jack,US,now 7-d,2026-12-20T07:00:00+00:00,"Dec 20, 2026 at 3:00 PM",31
+jack,US,now 7-d,2026-12-20T08:00:00+00:00,"Dec 20, 2026 at 4:00 PM",32
+jack,US,now 7-d,2026-12-20T09:00:00+00:00,"Dec 20, 2026 at 5:00 PM",28
+jack,US,now 7-d,2026-12-20T10:00:00+00:00,"Dec 20, 2026 at 6:00 PM",26
+jack,US,now 7-d,2026-12-20T11:00:00+00:00,"Dec 20, 2026 at 7:00 PM",24
+jack,US,now 7-d,2026-12-20T12:00:00+00:00,"Dec 20, 2026 at 8:00 PM",22
+jack,US,now 7-d,2026-12-20T13:00:00+00:00,"Dec 20, 2026 at 9:00 PM",20
+jack,US,now 7-d,2026-12-20T14:00:00+00:00,"Dec 20, 2026 at 10:00 PM",23
+jack,US,now 7-d,2026-12-20T15:00:00+00:00,"Dec 20, 2026 at 11:00 PM",24
+jack,US,now 7-d,2026-12-20T16:00:00+00:00,"Dec 21, 2026 at 12:00 AM",24
+jack,US,now 7-d,2026-12-20T17:00:00+00:00,"Dec 21, 2026 at 1:00 AM",24
+jack,US,now 7-d,2026-12-20T18:00:00+00:00,"Dec 21, 2026 at 2:00 AM",24
+jack,US,now 7-d,2026-12-20T19:00:00+00:00,"Dec 21, 2026 at 3:00 AM",26
+jack,US,now 7-d,2026-12-20T20:00:00+00:00,"Dec 21, 2026 at 4:00 AM",24
+jack,US,now 7-d,2026-12-20T21:00:00+00:00,"Dec 21, 2026 at 5:00 AM",26
+jack,US,now 7-d,2026-12-20T22:00:00+00:00,"Dec 21, 2026 at 6:00 AM",27
+jack,US,now 7-d,2026-12-20T23:00:00+00:00,"Dec 21, 2026 at 7:00 AM",29
+jack,US,now 7-d,2026-12-21T00:00:00+00:00,"Dec 21, 2026 at 8:00 AM",32
+jack,US,now 7-d,2026-12-21T01:00:00+00:00,"Dec 21, 2026 at 9:00 AM",34
+jack,US,now 7-d,2026-12-21T02:00:00+00:00,"Dec 21, 2026 at 10:00 AM",100
+jack,US,now 7-d,2026-12-21T03:00:00+00:00,"Dec 21, 2026 at 11:00 AM",40
+jack,US,now 7-d,2026-12-21T04:00:00+00:00,"Dec 21, 2026 at 12:00 PM",35
+jack,US,now 7-d,2026-12-21T05:00:00+00:00,"Dec 21, 2026 at 1:00 PM",34
+jack,US,now 7-d,2026-12-21T06:00:00+00:00,"Dec 21, 2026 at 2:00 PM",31
+jack,US,now 7-d,2026-12-21T07:00:00+00:00,"Dec 21, 2026 at 3:00 PM",32
+jack,US,now 7-d,2026-12-21T08:00:00+00:00,"Dec 21, 2026 at 4:00 PM",34
+jack,US,now 7-d,2026-12-21T09:00:00+00:00,"Dec 21, 2026 at 5:00 PM",28
+jack,US,now 7-d,2026-12-21T10:00:00+00:00,"Dec 21, 2026 at 6:00 PM",28
+jack,US,now 7-d,2026-12-21T11:00:00+00:00,"Dec 21, 2026 at 7:00 PM",27
+jack,US,now 7-d,2026-12-21T12:00:00+00:00,"Dec 21, 2026 at 8:00 PM",22
+jack,US,now 7-d,2026-12-21T13:00:00+00:00,"Dec 21, 2026 at 9:00 PM",22
+jack,US,now 7-d,2026-12-21T14:00:00+00:00,"Dec 21, 2026 at 10:00 PM",22
+jack,US,now 7-d,2026-12-21T15:00:00+00:00,"Dec 21, 2026 at 11:00 PM",23
+jack,US,now 7-d,2026-12-21T16:00:00+00:00,"Dec 22, 2026 at 12:00 AM",23
+jack,US,now 7-d,2026-12-21T17:00:00+00:00,"Dec 22, 2026 at 1:00 AM",23
+jack,US,now 7-d,2026-12-21T18:00:00+00:00,"Dec 22, 2026 at 2:00 AM",23
+jack,US,now 7-d,2026-12-21T19:00:00+00:00,"Dec 22, 2026 at 3:00 AM",23
+jack,US,now 7-d,2026-12-21T20:00:00+00:00,"Dec 22, 2026 at 4:00 AM",25
+jack,US,now 7-d,2026-12-21T21:00:00+00:00,"Dec 22, 2026 at 5:00 AM",24
+jack,US,now 7-d,2026-12-21T22:00:00+00:00,"Dec 22, 2026 at 6:00 AM",25
+jack,US,now 7-d,2026-12-21T23:00:00+00:00,"Dec 22, 2026 at 7:00 AM",25
+jack,US,now 7-d,2026-12-22T00:00:00+00:00,"Dec 22, 2026 at 8:00 AM",27
+jack,US,now 7-d,2026-12-22T01:00:00+00:00,"Dec 22, 2026 at 9:00 AM",26
+jack,US,now 7-d,2026-12-22T02:00:00+00:00,"Dec 22, 2026 at 10:00 AM",30
+jack,US,now 7-d,2026-12-22T03:00:00+00:00,"Dec 22, 2026 at 11:00 AM",29
+jack,US,now 7-d,2026-12-22T04:00:00+00:00,"Dec 22, 2026 at 12:00 PM",29
+jack,US,now 7-d,2026-12-22T05:00:00+00:00,"Dec 22, 2026 at 1:00 PM",29
+jack,US,now 7-d,2026-12-22T06:00:00+00:00,"Dec 22, 2026 at 2:00 PM",27
+jack,US,now 7-d,2026-12-22T07:00:00+00:00,"Dec 22, 2026 at 3:00 PM",28
+jack,US,now 7-d,2026-12-22T08:00:00+00:00,"Dec 22, 2026 at 4:00 PM",28
+jack,US,now 7-d,2026-12-22T09:00:00+00:00,"Dec 22, 2026 at 5:00 PM",24
+jack,US,now 7-d,2026-12-22T10:00:00+00:00,"Dec 22, 2026 at 6:00 PM",23
+jack,US,now 7-d,2026-12-22T11:00:00+00:00,"Dec 22, 2026 at 7:00 PM",21
+jack,US,now 7-d,2026-12-22T12:00:00+00:00,"Dec 22, 2026 at 8:00 PM",19
+jack,US,now 7-d,2026-12-22T13:00:00+00:00,"Dec 22, 2026 at 9:00 PM",20
+jack,US,now 7-d,2026-12-22T14:00:00+00:00,"Dec 22, 2026 at 10:00 PM",20
+jack,US,now 7-d,2026-12-22T15:00:00+00:00,"Dec 22, 2026 at 11:00 PM",20
+jack,US,now 7-d,2026-12-22T16:00:00+00:00,"Dec 23, 2026 at 12:00 AM",21
+jack,US,now 7-d,2026-12-22T17:00:00+00:00,"Dec 23, 2026 at 1:00 AM",23
+jack,US,now 7-d,2026-12-22T18:00:00+00:00,"Dec 23, 2026 at 2:00 AM",24
+jack,US,now 7-d,2026-12-22T19:00:00+00:00,"Dec 23, 2026 at 3:00 AM",23
+jack,US,now 7-d,2026-12-22T20:00:00+00:00,"Dec 23, 2026 at 4:00 AM",23
+jack,US,now 7-d,2026-12-22T21:00:00+00:00,"Dec 23, 2026 at 5:00 AM",24
+jack,US,now 7-d,2026-12-22T22:00:00+00:00,"Dec 23, 2026 at 6:00 AM",24
+jack,US,now 7-d,2026-12-22T23:00:00+00:00,"Dec 23, 2026 at 7:00 AM",27
+jack,US,now 7-d,2026-12-23T00:00:00+00:00,"Dec 23, 2026 at 8:00 AM",28
+jack,US,now 7-d,2026-12-23T01:00:00+00:00,"Dec 23, 2026 at 9:00 AM",29
+jack,US,now 7-d,2026-12-23T02:00:00+00:00,"Dec 23, 2026 at 10:00 AM",29
+jack,US,now 7-d,2026-12-23T03:00:00+00:00,"Dec 23, 2026 at 11:00 AM",30
+jack,US,now 7-d,2026-12-23T04:00:00+00:00,"Dec 23, 2026 at 12:00 PM",30
+jack,US,now 7-d,2026-12-23T05:00:00+00:00,"Dec 23, 2026 at 1:00 PM",31
+jack,US,now 7-d,2026-12-23T06:00:00+00:00,"Dec 23, 2026 at 2:00 PM",30

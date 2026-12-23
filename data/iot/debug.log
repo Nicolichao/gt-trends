@@ -1,24 +1,24 @@
 预热首页 HTTP 200，cookies=['NID']
-HK 关键词: ['陳狄克 佘詩曼', '張景淳', '施宇琪', '林鈺洧']
-explore[陳狄克 佘詩曼] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 陳狄克 佘詩曼: 11 点, 峰值 100
-explore[張景淳] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 張景淳: 27 点, 峰值 100
-explore[施宇琪] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 施宇琪: 3 点, 峰值 100
-explore[林鈺洧] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 林鈺洧: 3 点, 峰值 100
-写出 data/iot/HK-2026-12-22.csv (44 行)
-写出 data/iot/latest-hk.csv (44 行)
-US 关键词: ['brad bird', 'emmy rossum', 'elijah wood', 'brisbane bullets']
-explore[brad bird] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK brad bird: 136 点, 峰值 100
-explore[emmy rossum] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK emmy rossum: 156 点, 峰值 100
-explore[elijah wood] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK elijah wood: 156 点, 峰值 100
-explore[brisbane bullets] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK brisbane bullets: 8 点, 峰值 100
-写出 data/iot/US-2026-12-22.csv (456 行)
-写出 data/iot/latest-us.csv (456 行)
-完成，共 500 行
+HK 关键词: ['駭客', '李嘉欣', '勇士對獨行俠', 'warriors vs mavericks']
+explore[駭客] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 駭客: 22 点, 峰值 100
+explore[李嘉欣] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 李嘉欣: 33 点, 峰值 100
+explore[勇士對獨行俠] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 勇士對獨行俠: 4 点, 峰值 100
+explore[warriors vs mavericks] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK warriors vs mavericks: 5 点, 峰值 100
+写出 data/iot/HK-2026-12-23.csv (64 行)
+写出 data/iot/latest-hk.csv (64 行)
+US 关键词: ['ky3 weather', 'apple security flaw', 'rick', 'jack']
+explore[ky3 weather] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK ky3 weather: 40 点, 峰值 100
+explore[apple security flaw] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK apple security flaw: 4 点, 峰值 100
+explore[rick] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK rick: 169 点, 峰值 100
+explore[jack] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK jack: 169 点, 峰值 100
+写出 data/iot/US-2026-12-23.csv (382 行)
+写出 data/iot/latest-us.csv (382 行)
+完成，共 446 行
