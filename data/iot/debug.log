@@ -1,24 +1,24 @@
 预热首页 HTTP 200，cookies=['NID']
-HK 关键词: ['駭客', '李嘉欣', '勇士對獨行俠', 'warriors vs mavericks']
-explore[駭客] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 駭客: 22 点, 峰值 100
-explore[李嘉欣] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 李嘉欣: 33 点, 峰值 100
-explore[勇士對獨行俠] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 勇士對獨行俠: 4 点, 峰值 100
-explore[warriors vs mavericks] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK warriors vs mavericks: 5 点, 峰值 100
-写出 data/iot/HK-2026-12-23.csv (64 行)
-写出 data/iot/latest-hk.csv (64 行)
-US 关键词: ['ky3 weather', 'apple security flaw', 'rick', 'jack']
-explore[ky3 weather] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK ky3 weather: 40 点, 峰值 100
-explore[apple security flaw] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK apple security flaw: 4 点, 峰值 100
-explore[rick] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK rick: 169 点, 峰值 100
-explore[jack] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK jack: 169 点, 峰值 100
-写出 data/iot/US-2026-12-23.csv (382 行)
-写出 data/iot/latest-us.csv (382 行)
-完成，共 446 行
+HK 关键词: ['大快活', '汇丰', '快艇對勇士', '城大專業進修學院']
+explore[大快活] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 大快活: 136 点, 峰值 100
+explore[汇丰] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 汇丰: 78 点, 峰值 100
+explore[快艇對勇士] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 快艇對勇士: 4 点, 峰值 100
+explore[城大專業進修學院] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 城大專業進修學院: 3 点, 峰值 100
+写出 data/iot/HK-2026-12-24.csv (221 行)
+写出 data/iot/latest-hk.csv (221 行)
+US 关键词: ['anthropic claude opus 5.6', 'caleb martin', 'brook lopez', 'costco price reductions tariff refunds']
+explore[anthropic claude opus 5.6] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK anthropic claude opus 5.6: 16 点, 峰值 100
+explore[caleb martin] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK caleb martin: 87 点, 峰值 100
+explore[brook lopez] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK brook lopez: 124 点, 峰值 100
+explore[costco price reductions tariff refunds] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK costco price reductions tariff refunds: 2 点, 峰值 100
+写出 data/iot/US-2026-12-24.csv (229 行)
+写出 data/iot/latest-us.csv (229 行)
+完成，共 450 行
