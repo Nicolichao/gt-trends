@@ -1,24 +1,24 @@
 预热首页 HTTP 200，cookies=['NID']
-HK 关键词: ['大快活', '汇丰', '快艇對勇士', '城大專業進修學院']
+HK 关键词: ['口岸', '大快活', '加拿大永久居民', '蔡少芬']
+explore[口岸] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 口岸: 167 点, 峰值 100
 explore[大快活] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 大快活: 136 点, 峰值 100
-explore[汇丰] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 汇丰: 78 点, 峰值 100
-explore[快艇對勇士] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 快艇對勇士: 4 点, 峰值 100
-explore[城大專業進修學院] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 城大專業進修學院: 3 点, 峰值 100
-写出 data/iot/HK-2026-12-24.csv (221 行)
-写出 data/iot/latest-hk.csv (221 行)
-US 关键词: ['anthropic claude opus 5.6', 'caleb martin', 'brook lopez', 'costco price reductions tariff refunds']
-explore[anthropic claude opus 5.6] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK anthropic claude opus 5.6: 16 点, 峰值 100
-explore[caleb martin] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK caleb martin: 87 点, 峰值 100
-explore[brook lopez] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK brook lopez: 124 点, 峰值 100
-explore[costco price reductions tariff refunds] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK costco price reductions tariff refunds: 2 点, 峰值 100
-写出 data/iot/US-2026-12-24.csv (229 行)
-写出 data/iot/latest-us.csv (229 行)
-完成，共 450 行
+OK 大快活: 134 点, 峰值 100
+explore[加拿大永久居民] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 加拿大永久居民: 3 点, 峰值 100
+explore[蔡少芬] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 蔡少芬: 7 点, 峰值 100
+写出 data/iot/HK-2026-12-25.csv (311 行)
+写出 data/iot/latest-hk.csv (311 行)
+US 关键词: ['florence pugh', 'bowl game', 'nintendo', 'miami heat dancer collapse']
+explore[florence pugh] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK florence pugh: 169 点, 峰值 100
+explore[bowl game] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK bowl game: 169 点, 峰值 100
+explore[nintendo] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK nintendo: 169 点, 峰值 100
+explore[miami heat dancer collapse] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK miami heat dancer collapse: 17 点, 峰值 100
+写出 data/iot/US-2026-12-25.csv (524 行)
+写出 data/iot/latest-us.csv (524 行)
+完成，共 835 行
