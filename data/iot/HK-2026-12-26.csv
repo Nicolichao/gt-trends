@@ -1,0 +1,14 @@
+keyword,geo,timeframe,point_time,formatted_time,value
+戰鬥機,HK,now 7-d,2026-12-26T03:00:00+00:00,"Dec 26, 2026 at 11:00 AM",75
+戰鬥機,HK,now 7-d,2026-12-26T04:00:00+00:00,"Dec 26, 2026 at 12:00 PM",100
+戰鬥機,HK,now 7-d,2026-12-26T05:00:00+00:00,"Dec 26, 2026 at 1:00 PM",71
+戰鬥機,HK,now 7-d,2026-12-26T06:00:00+00:00,"Dec 26, 2026 at 2:00 PM",35
+勇士對金塊,HK,now 7-d,2026-12-26T03:00:00+00:00,"Dec 26, 2026 at 11:00 AM",56
+勇士對金塊,HK,now 7-d,2026-12-26T04:00:00+00:00,"Dec 26, 2026 at 12:00 PM",100
+勇士對金塊,HK,now 7-d,2026-12-26T05:00:00+00:00,"Dec 26, 2026 at 1:00 PM",79
+勇士對金塊,HK,now 7-d,2026-12-26T06:00:00+00:00,"Dec 26, 2026 at 2:00 PM",74
+warriors vs nuggets,HK,now 7-d,2026-12-26T02:00:00+00:00,"Dec 26, 2026 at 10:00 AM",17
+warriors vs nuggets,HK,now 7-d,2026-12-26T03:00:00+00:00,"Dec 26, 2026 at 11:00 AM",70
+warriors vs nuggets,HK,now 7-d,2026-12-26T04:00:00+00:00,"Dec 26, 2026 at 12:00 PM",75
+warriors vs nuggets,HK,now 7-d,2026-12-26T05:00:00+00:00,"Dec 26, 2026 at 1:00 PM",100
+warriors vs nuggets,HK,now 7-d,2026-12-26T06:00:00+00:00,"Dec 26, 2026 at 2:00 PM",64

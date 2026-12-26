@@ -1,24 +1,26 @@
 预热首页 HTTP 200，cookies=['NID']
-HK 关键词: ['口岸', '大快活', '加拿大永久居民', '蔡少芬']
-explore[口岸] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 口岸: 167 点, 峰值 100
-explore[大快活] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 大快活: 134 点, 峰值 100
-explore[加拿大永久居民] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 加拿大永久居民: 3 点, 峰值 100
-explore[蔡少芬] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 蔡少芬: 7 点, 峰值 100
-写出 data/iot/HK-2026-12-25.csv (311 行)
-写出 data/iot/latest-hk.csv (311 行)
-US 关键词: ['florence pugh', 'bowl game', 'nintendo', 'miami heat dancer collapse']
-explore[florence pugh] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK florence pugh: 169 点, 峰值 100
-explore[bowl game] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK bowl game: 169 点, 峰值 100
-explore[nintendo] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK nintendo: 169 点, 峰值 100
-explore[miami heat dancer collapse] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK miami heat dancer collapse: 17 点, 峰值 100
-写出 data/iot/US-2026-12-25.csv (524 行)
-写出 data/iot/latest-us.csv (524 行)
-完成，共 835 行
+HK 关键词: ['hkjc', '戰鬥機', '勇士對金塊', 'warriors vs nuggets']
+explore[hkjc] HTTP 429 限流，等 45s 重试
+explore[hkjc] HTTP 429 限流，等 45s 重试
+explore[hkjc] 重试次数用尽
+FAIL hkjc: 无数据点
+explore[戰鬥機] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 戰鬥機: 4 点, 峰值 100
+explore[勇士對金塊] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 勇士對金塊: 4 点, 峰值 100
+explore[warriors vs nuggets] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK warriors vs nuggets: 5 点, 峰值 100
+写出 data/iot/HK-2026-12-26.csv (13 行)
+写出 data/iot/latest-hk.csv (13 行)
+US 关键词: ['anya taylor-joy', 'masked singer', 'julian strawther', 'warriors game today']
+explore[anya taylor-joy] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK anya taylor-joy: 169 点, 峰值 100
+explore[masked singer] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK masked singer: 160 点, 峰值 100
+explore[julian strawther] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK julian strawther: 15 点, 峰值 100
+explore[warriors game today] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK warriors game today: 88 点, 峰值 100
+写出 data/iot/US-2026-12-26.csv (432 行)
+写出 data/iot/latest-us.csv (432 行)
+完成，共 445 行

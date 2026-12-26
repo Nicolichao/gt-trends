@@ -1,525 +1,433 @@
 keyword,geo,timeframe,point_time,formatted_time,value
-florence pugh,US,now 7-d,2026-12-18T07:00:00+00:00,"Dec 18, 2026 at 3:00 PM",66
-florence pugh,US,now 7-d,2026-12-18T08:00:00+00:00,"Dec 18, 2026 at 4:00 PM",65
-florence pugh,US,now 7-d,2026-12-18T09:00:00+00:00,"Dec 18, 2026 at 5:00 PM",59
-florence pugh,US,now 7-d,2026-12-18T10:00:00+00:00,"Dec 18, 2026 at 6:00 PM",51
-florence pugh,US,now 7-d,2026-12-18T11:00:00+00:00,"Dec 18, 2026 at 7:00 PM",45
-florence pugh,US,now 7-d,2026-12-18T12:00:00+00:00,"Dec 18, 2026 at 8:00 PM",41
-florence pugh,US,now 7-d,2026-12-18T13:00:00+00:00,"Dec 18, 2026 at 9:00 PM",37
-florence pugh,US,now 7-d,2026-12-18T14:00:00+00:00,"Dec 18, 2026 at 10:00 PM",34
-florence pugh,US,now 7-d,2026-12-18T15:00:00+00:00,"Dec 18, 2026 at 11:00 PM",34
-florence pugh,US,now 7-d,2026-12-18T16:00:00+00:00,"Dec 19, 2026 at 12:00 AM",33
-florence pugh,US,now 7-d,2026-12-18T17:00:00+00:00,"Dec 19, 2026 at 1:00 AM",33
-florence pugh,US,now 7-d,2026-12-18T18:00:00+00:00,"Dec 19, 2026 at 2:00 AM",32
-florence pugh,US,now 7-d,2026-12-18T19:00:00+00:00,"Dec 19, 2026 at 3:00 AM",33
-florence pugh,US,now 7-d,2026-12-18T20:00:00+00:00,"Dec 19, 2026 at 4:00 AM",33
-florence pugh,US,now 7-d,2026-12-18T21:00:00+00:00,"Dec 19, 2026 at 5:00 AM",35
-florence pugh,US,now 7-d,2026-12-18T22:00:00+00:00,"Dec 19, 2026 at 6:00 AM",38
-florence pugh,US,now 7-d,2026-12-18T23:00:00+00:00,"Dec 19, 2026 at 7:00 AM",42
-florence pugh,US,now 7-d,2026-12-19T00:00:00+00:00,"Dec 19, 2026 at 8:00 AM",43
-florence pugh,US,now 7-d,2026-12-19T01:00:00+00:00,"Dec 19, 2026 at 9:00 AM",47
-florence pugh,US,now 7-d,2026-12-19T02:00:00+00:00,"Dec 19, 2026 at 10:00 AM",55
-florence pugh,US,now 7-d,2026-12-19T03:00:00+00:00,"Dec 19, 2026 at 11:00 AM",59
-florence pugh,US,now 7-d,2026-12-19T04:00:00+00:00,"Dec 19, 2026 at 12:00 PM",65
-florence pugh,US,now 7-d,2026-12-19T05:00:00+00:00,"Dec 19, 2026 at 1:00 PM",72
-florence pugh,US,now 7-d,2026-12-19T06:00:00+00:00,"Dec 19, 2026 at 2:00 PM",72
-florence pugh,US,now 7-d,2026-12-19T07:00:00+00:00,"Dec 19, 2026 at 3:00 PM",91
-florence pugh,US,now 7-d,2026-12-19T08:00:00+00:00,"Dec 19, 2026 at 4:00 PM",89
-florence pugh,US,now 7-d,2026-12-19T09:00:00+00:00,"Dec 19, 2026 at 5:00 PM",73
-florence pugh,US,now 7-d,2026-12-19T10:00:00+00:00,"Dec 19, 2026 at 6:00 PM",57
-florence pugh,US,now 7-d,2026-12-19T11:00:00+00:00,"Dec 19, 2026 at 7:00 PM",49
-florence pugh,US,now 7-d,2026-12-19T12:00:00+00:00,"Dec 19, 2026 at 8:00 PM",43
-florence pugh,US,now 7-d,2026-12-19T13:00:00+00:00,"Dec 19, 2026 at 9:00 PM",40
-florence pugh,US,now 7-d,2026-12-19T14:00:00+00:00,"Dec 19, 2026 at 10:00 PM",39
-florence pugh,US,now 7-d,2026-12-19T15:00:00+00:00,"Dec 19, 2026 at 11:00 PM",35
-florence pugh,US,now 7-d,2026-12-19T16:00:00+00:00,"Dec 20, 2026 at 12:00 AM",35
-florence pugh,US,now 7-d,2026-12-19T17:00:00+00:00,"Dec 20, 2026 at 1:00 AM",34
-florence pugh,US,now 7-d,2026-12-19T18:00:00+00:00,"Dec 20, 2026 at 2:00 AM",38
-florence pugh,US,now 7-d,2026-12-19T19:00:00+00:00,"Dec 20, 2026 at 3:00 AM",37
-florence pugh,US,now 7-d,2026-12-19T20:00:00+00:00,"Dec 20, 2026 at 4:00 AM",35
-florence pugh,US,now 7-d,2026-12-19T21:00:00+00:00,"Dec 20, 2026 at 5:00 AM",35
-florence pugh,US,now 7-d,2026-12-19T22:00:00+00:00,"Dec 20, 2026 at 6:00 AM",36
-florence pugh,US,now 7-d,2026-12-19T23:00:00+00:00,"Dec 20, 2026 at 7:00 AM",39
-florence pugh,US,now 7-d,2026-12-20T00:00:00+00:00,"Dec 20, 2026 at 8:00 AM",42
-florence pugh,US,now 7-d,2026-12-20T01:00:00+00:00,"Dec 20, 2026 at 9:00 AM",44
-florence pugh,US,now 7-d,2026-12-20T02:00:00+00:00,"Dec 20, 2026 at 10:00 AM",54
-florence pugh,US,now 7-d,2026-12-20T03:00:00+00:00,"Dec 20, 2026 at 11:00 AM",59
-florence pugh,US,now 7-d,2026-12-20T04:00:00+00:00,"Dec 20, 2026 at 12:00 PM",55
-florence pugh,US,now 7-d,2026-12-20T05:00:00+00:00,"Dec 20, 2026 at 1:00 PM",72
-florence pugh,US,now 7-d,2026-12-20T06:00:00+00:00,"Dec 20, 2026 at 2:00 PM",76
-florence pugh,US,now 7-d,2026-12-20T07:00:00+00:00,"Dec 20, 2026 at 3:00 PM",75
-florence pugh,US,now 7-d,2026-12-20T08:00:00+00:00,"Dec 20, 2026 at 4:00 PM",83
-florence pugh,US,now 7-d,2026-12-20T09:00:00+00:00,"Dec 20, 2026 at 5:00 PM",66
-florence pugh,US,now 7-d,2026-12-20T10:00:00+00:00,"Dec 20, 2026 at 6:00 PM",60
-florence pugh,US,now 7-d,2026-12-20T11:00:00+00:00,"Dec 20, 2026 at 7:00 PM",52
-florence pugh,US,now 7-d,2026-12-20T12:00:00+00:00,"Dec 20, 2026 at 8:00 PM",41
-florence pugh,US,now 7-d,2026-12-20T13:00:00+00:00,"Dec 20, 2026 at 9:00 PM",38
-florence pugh,US,now 7-d,2026-12-20T14:00:00+00:00,"Dec 20, 2026 at 10:00 PM",37
-florence pugh,US,now 7-d,2026-12-20T15:00:00+00:00,"Dec 20, 2026 at 11:00 PM",38
-florence pugh,US,now 7-d,2026-12-20T16:00:00+00:00,"Dec 21, 2026 at 12:00 AM",39
-florence pugh,US,now 7-d,2026-12-20T17:00:00+00:00,"Dec 21, 2026 at 1:00 AM",37
-florence pugh,US,now 7-d,2026-12-20T18:00:00+00:00,"Dec 21, 2026 at 2:00 AM",36
-florence pugh,US,now 7-d,2026-12-20T19:00:00+00:00,"Dec 21, 2026 at 3:00 AM",40
-florence pugh,US,now 7-d,2026-12-20T20:00:00+00:00,"Dec 21, 2026 at 4:00 AM",43
-florence pugh,US,now 7-d,2026-12-20T21:00:00+00:00,"Dec 21, 2026 at 5:00 AM",43
-florence pugh,US,now 7-d,2026-12-20T22:00:00+00:00,"Dec 21, 2026 at 6:00 AM",45
-florence pugh,US,now 7-d,2026-12-20T23:00:00+00:00,"Dec 21, 2026 at 7:00 AM",49
-florence pugh,US,now 7-d,2026-12-21T00:00:00+00:00,"Dec 21, 2026 at 8:00 AM",51
-florence pugh,US,now 7-d,2026-12-21T01:00:00+00:00,"Dec 21, 2026 at 9:00 AM",55
-florence pugh,US,now 7-d,2026-12-21T02:00:00+00:00,"Dec 21, 2026 at 10:00 AM",59
-florence pugh,US,now 7-d,2026-12-21T03:00:00+00:00,"Dec 21, 2026 at 11:00 AM",65
-florence pugh,US,now 7-d,2026-12-21T04:00:00+00:00,"Dec 21, 2026 at 12:00 PM",71
-florence pugh,US,now 7-d,2026-12-21T05:00:00+00:00,"Dec 21, 2026 at 1:00 PM",76
-florence pugh,US,now 7-d,2026-12-21T06:00:00+00:00,"Dec 21, 2026 at 2:00 PM",83
-florence pugh,US,now 7-d,2026-12-21T07:00:00+00:00,"Dec 21, 2026 at 3:00 PM",83
-florence pugh,US,now 7-d,2026-12-21T08:00:00+00:00,"Dec 21, 2026 at 4:00 PM",70
-florence pugh,US,now 7-d,2026-12-21T09:00:00+00:00,"Dec 21, 2026 at 5:00 PM",60
-florence pugh,US,now 7-d,2026-12-21T10:00:00+00:00,"Dec 21, 2026 at 6:00 PM",59
-florence pugh,US,now 7-d,2026-12-21T11:00:00+00:00,"Dec 21, 2026 at 7:00 PM",51
-florence pugh,US,now 7-d,2026-12-21T12:00:00+00:00,"Dec 21, 2026 at 8:00 PM",53
-florence pugh,US,now 7-d,2026-12-21T13:00:00+00:00,"Dec 21, 2026 at 9:00 PM",45
-florence pugh,US,now 7-d,2026-12-21T14:00:00+00:00,"Dec 21, 2026 at 10:00 PM",42
-florence pugh,US,now 7-d,2026-12-21T15:00:00+00:00,"Dec 21, 2026 at 11:00 PM",41
-florence pugh,US,now 7-d,2026-12-21T16:00:00+00:00,"Dec 22, 2026 at 12:00 AM",41
-florence pugh,US,now 7-d,2026-12-21T17:00:00+00:00,"Dec 22, 2026 at 1:00 AM",43
-florence pugh,US,now 7-d,2026-12-21T18:00:00+00:00,"Dec 22, 2026 at 2:00 AM",44
-florence pugh,US,now 7-d,2026-12-21T19:00:00+00:00,"Dec 22, 2026 at 3:00 AM",43
-florence pugh,US,now 7-d,2026-12-21T20:00:00+00:00,"Dec 22, 2026 at 4:00 AM",43
-florence pugh,US,now 7-d,2026-12-21T21:00:00+00:00,"Dec 22, 2026 at 5:00 AM",46
-florence pugh,US,now 7-d,2026-12-21T22:00:00+00:00,"Dec 22, 2026 at 6:00 AM",50
-florence pugh,US,now 7-d,2026-12-21T23:00:00+00:00,"Dec 22, 2026 at 7:00 AM",51
-florence pugh,US,now 7-d,2026-12-22T00:00:00+00:00,"Dec 22, 2026 at 8:00 AM",56
-florence pugh,US,now 7-d,2026-12-22T01:00:00+00:00,"Dec 22, 2026 at 9:00 AM",57
-florence pugh,US,now 7-d,2026-12-22T02:00:00+00:00,"Dec 22, 2026 at 10:00 AM",68
-florence pugh,US,now 7-d,2026-12-22T03:00:00+00:00,"Dec 22, 2026 at 11:00 AM",75
-florence pugh,US,now 7-d,2026-12-22T04:00:00+00:00,"Dec 22, 2026 at 12:00 PM",79
-florence pugh,US,now 7-d,2026-12-22T05:00:00+00:00,"Dec 22, 2026 at 1:00 PM",91
-florence pugh,US,now 7-d,2026-12-22T06:00:00+00:00,"Dec 22, 2026 at 2:00 PM",95
-florence pugh,US,now 7-d,2026-12-22T07:00:00+00:00,"Dec 22, 2026 at 3:00 PM",96
-florence pugh,US,now 7-d,2026-12-22T08:00:00+00:00,"Dec 22, 2026 at 4:00 PM",87
-florence pugh,US,now 7-d,2026-12-22T09:00:00+00:00,"Dec 22, 2026 at 5:00 PM",81
-florence pugh,US,now 7-d,2026-12-22T10:00:00+00:00,"Dec 22, 2026 at 6:00 PM",67
-florence pugh,US,now 7-d,2026-12-22T11:00:00+00:00,"Dec 22, 2026 at 7:00 PM",51
-florence pugh,US,now 7-d,2026-12-22T12:00:00+00:00,"Dec 22, 2026 at 8:00 PM",48
-florence pugh,US,now 7-d,2026-12-22T13:00:00+00:00,"Dec 22, 2026 at 9:00 PM",46
-florence pugh,US,now 7-d,2026-12-22T14:00:00+00:00,"Dec 22, 2026 at 10:00 PM",37
-florence pugh,US,now 7-d,2026-12-22T15:00:00+00:00,"Dec 22, 2026 at 11:00 PM",36
-florence pugh,US,now 7-d,2026-12-22T16:00:00+00:00,"Dec 23, 2026 at 12:00 AM",33
-florence pugh,US,now 7-d,2026-12-22T17:00:00+00:00,"Dec 23, 2026 at 1:00 AM",37
-florence pugh,US,now 7-d,2026-12-22T18:00:00+00:00,"Dec 23, 2026 at 2:00 AM",37
-florence pugh,US,now 7-d,2026-12-22T19:00:00+00:00,"Dec 23, 2026 at 3:00 AM",35
-florence pugh,US,now 7-d,2026-12-22T20:00:00+00:00,"Dec 23, 2026 at 4:00 AM",35
-florence pugh,US,now 7-d,2026-12-22T21:00:00+00:00,"Dec 23, 2026 at 5:00 AM",38
-florence pugh,US,now 7-d,2026-12-22T22:00:00+00:00,"Dec 23, 2026 at 6:00 AM",40
-florence pugh,US,now 7-d,2026-12-22T23:00:00+00:00,"Dec 23, 2026 at 7:00 AM",40
-florence pugh,US,now 7-d,2026-12-23T00:00:00+00:00,"Dec 23, 2026 at 8:00 AM",43
-florence pugh,US,now 7-d,2026-12-23T01:00:00+00:00,"Dec 23, 2026 at 9:00 AM",47
-florence pugh,US,now 7-d,2026-12-23T02:00:00+00:00,"Dec 23, 2026 at 10:00 AM",48
-florence pugh,US,now 7-d,2026-12-23T03:00:00+00:00,"Dec 23, 2026 at 11:00 AM",60
-florence pugh,US,now 7-d,2026-12-23T04:00:00+00:00,"Dec 23, 2026 at 12:00 PM",66
-florence pugh,US,now 7-d,2026-12-23T05:00:00+00:00,"Dec 23, 2026 at 1:00 PM",80
-florence pugh,US,now 7-d,2026-12-23T06:00:00+00:00,"Dec 23, 2026 at 2:00 PM",75
-florence pugh,US,now 7-d,2026-12-23T07:00:00+00:00,"Dec 23, 2026 at 3:00 PM",79
-florence pugh,US,now 7-d,2026-12-23T08:00:00+00:00,"Dec 23, 2026 at 4:00 PM",82
-florence pugh,US,now 7-d,2026-12-23T09:00:00+00:00,"Dec 23, 2026 at 5:00 PM",61
-florence pugh,US,now 7-d,2026-12-23T10:00:00+00:00,"Dec 23, 2026 at 6:00 PM",50
-florence pugh,US,now 7-d,2026-12-23T11:00:00+00:00,"Dec 23, 2026 at 7:00 PM",35
-florence pugh,US,now 7-d,2026-12-23T12:00:00+00:00,"Dec 23, 2026 at 8:00 PM",35
-florence pugh,US,now 7-d,2026-12-23T13:00:00+00:00,"Dec 23, 2026 at 9:00 PM",34
-florence pugh,US,now 7-d,2026-12-23T14:00:00+00:00,"Dec 23, 2026 at 10:00 PM",36
-florence pugh,US,now 7-d,2026-12-23T15:00:00+00:00,"Dec 23, 2026 at 11:00 PM",34
-florence pugh,US,now 7-d,2026-12-23T16:00:00+00:00,"Dec 24, 2026 at 12:00 AM",28
-florence pugh,US,now 7-d,2026-12-23T17:00:00+00:00,"Dec 24, 2026 at 1:00 AM",35
-florence pugh,US,now 7-d,2026-12-23T18:00:00+00:00,"Dec 24, 2026 at 2:00 AM",32
-florence pugh,US,now 7-d,2026-12-23T19:00:00+00:00,"Dec 24, 2026 at 3:00 AM",33
-florence pugh,US,now 7-d,2026-12-23T20:00:00+00:00,"Dec 24, 2026 at 4:00 AM",36
-florence pugh,US,now 7-d,2026-12-23T21:00:00+00:00,"Dec 24, 2026 at 5:00 AM",36
-florence pugh,US,now 7-d,2026-12-23T22:00:00+00:00,"Dec 24, 2026 at 6:00 AM",36
-florence pugh,US,now 7-d,2026-12-23T23:00:00+00:00,"Dec 24, 2026 at 7:00 AM",37
-florence pugh,US,now 7-d,2026-12-24T00:00:00+00:00,"Dec 24, 2026 at 8:00 AM",40
-florence pugh,US,now 7-d,2026-12-24T01:00:00+00:00,"Dec 24, 2026 at 9:00 AM",40
-florence pugh,US,now 7-d,2026-12-24T02:00:00+00:00,"Dec 24, 2026 at 10:00 AM",46
-florence pugh,US,now 7-d,2026-12-24T03:00:00+00:00,"Dec 24, 2026 at 11:00 AM",58
-florence pugh,US,now 7-d,2026-12-24T04:00:00+00:00,"Dec 24, 2026 at 12:00 PM",59
-florence pugh,US,now 7-d,2026-12-24T05:00:00+00:00,"Dec 24, 2026 at 1:00 PM",69
-florence pugh,US,now 7-d,2026-12-24T06:00:00+00:00,"Dec 24, 2026 at 2:00 PM",75
-florence pugh,US,now 7-d,2026-12-24T07:00:00+00:00,"Dec 24, 2026 at 3:00 PM",69
-florence pugh,US,now 7-d,2026-12-24T08:00:00+00:00,"Dec 24, 2026 at 4:00 PM",67
-florence pugh,US,now 7-d,2026-12-24T09:00:00+00:00,"Dec 24, 2026 at 5:00 PM",61
-florence pugh,US,now 7-d,2026-12-24T10:00:00+00:00,"Dec 24, 2026 at 6:00 PM",45
-florence pugh,US,now 7-d,2026-12-24T11:00:00+00:00,"Dec 24, 2026 at 7:00 PM",37
-florence pugh,US,now 7-d,2026-12-24T12:00:00+00:00,"Dec 24, 2026 at 8:00 PM",30
-florence pugh,US,now 7-d,2026-12-24T13:00:00+00:00,"Dec 24, 2026 at 9:00 PM",27
-florence pugh,US,now 7-d,2026-12-24T14:00:00+00:00,"Dec 24, 2026 at 10:00 PM",26
-florence pugh,US,now 7-d,2026-12-24T15:00:00+00:00,"Dec 24, 2026 at 11:00 PM",26
-florence pugh,US,now 7-d,2026-12-24T16:00:00+00:00,"Dec 25, 2026 at 12:00 AM",30
-florence pugh,US,now 7-d,2026-12-24T17:00:00+00:00,"Dec 25, 2026 at 1:00 AM",27
-florence pugh,US,now 7-d,2026-12-24T18:00:00+00:00,"Dec 25, 2026 at 2:00 AM",28
-florence pugh,US,now 7-d,2026-12-24T19:00:00+00:00,"Dec 25, 2026 at 3:00 AM",31
-florence pugh,US,now 7-d,2026-12-24T20:00:00+00:00,"Dec 25, 2026 at 4:00 AM",30
-florence pugh,US,now 7-d,2026-12-24T21:00:00+00:00,"Dec 25, 2026 at 5:00 AM",32
-florence pugh,US,now 7-d,2026-12-24T22:00:00+00:00,"Dec 25, 2026 at 6:00 AM",28
-florence pugh,US,now 7-d,2026-12-24T23:00:00+00:00,"Dec 25, 2026 at 7:00 AM",34
-florence pugh,US,now 7-d,2026-12-25T00:00:00+00:00,"Dec 25, 2026 at 8:00 AM",33
-florence pugh,US,now 7-d,2026-12-25T01:00:00+00:00,"Dec 25, 2026 at 9:00 AM",36
-florence pugh,US,now 7-d,2026-12-25T02:00:00+00:00,"Dec 25, 2026 at 10:00 AM",39
-florence pugh,US,now 7-d,2026-12-25T03:00:00+00:00,"Dec 25, 2026 at 11:00 AM",43
-florence pugh,US,now 7-d,2026-12-25T04:00:00+00:00,"Dec 25, 2026 at 12:00 PM",59
-florence pugh,US,now 7-d,2026-12-25T05:00:00+00:00,"Dec 25, 2026 at 1:00 PM",100
-florence pugh,US,now 7-d,2026-12-25T06:00:00+00:00,"Dec 25, 2026 at 2:00 PM",56
-florence pugh,US,now 7-d,2026-12-25T07:00:00+00:00,"Dec 25, 2026 at 3:00 PM",86
-bowl game,US,now 7-d,2026-12-18T07:00:00+00:00,"Dec 18, 2026 at 3:00 PM",13
-bowl game,US,now 7-d,2026-12-18T08:00:00+00:00,"Dec 18, 2026 at 4:00 PM",12
-bowl game,US,now 7-d,2026-12-18T09:00:00+00:00,"Dec 18, 2026 at 5:00 PM",14
-bowl game,US,now 7-d,2026-12-18T10:00:00+00:00,"Dec 18, 2026 at 6:00 PM",18
-bowl game,US,now 7-d,2026-12-18T11:00:00+00:00,"Dec 18, 2026 at 7:00 PM",23
-bowl game,US,now 7-d,2026-12-18T12:00:00+00:00,"Dec 18, 2026 at 8:00 PM",29
-bowl game,US,now 7-d,2026-12-18T13:00:00+00:00,"Dec 18, 2026 at 9:00 PM",31
-bowl game,US,now 7-d,2026-12-18T14:00:00+00:00,"Dec 18, 2026 at 10:00 PM",32
-bowl game,US,now 7-d,2026-12-18T15:00:00+00:00,"Dec 18, 2026 at 11:00 PM",32
-bowl game,US,now 7-d,2026-12-18T16:00:00+00:00,"Dec 19, 2026 at 12:00 AM",37
-bowl game,US,now 7-d,2026-12-18T17:00:00+00:00,"Dec 19, 2026 at 1:00 AM",43
-bowl game,US,now 7-d,2026-12-18T18:00:00+00:00,"Dec 19, 2026 at 2:00 AM",48
-bowl game,US,now 7-d,2026-12-18T19:00:00+00:00,"Dec 19, 2026 at 3:00 AM",64
-bowl game,US,now 7-d,2026-12-18T20:00:00+00:00,"Dec 19, 2026 at 4:00 AM",60
-bowl game,US,now 7-d,2026-12-18T21:00:00+00:00,"Dec 19, 2026 at 5:00 AM",54
-bowl game,US,now 7-d,2026-12-18T22:00:00+00:00,"Dec 19, 2026 at 6:00 AM",64
-bowl game,US,now 7-d,2026-12-18T23:00:00+00:00,"Dec 19, 2026 at 7:00 AM",56
-bowl game,US,now 7-d,2026-12-19T00:00:00+00:00,"Dec 19, 2026 at 8:00 AM",51
-bowl game,US,now 7-d,2026-12-19T01:00:00+00:00,"Dec 19, 2026 at 9:00 AM",65
-bowl game,US,now 7-d,2026-12-19T02:00:00+00:00,"Dec 19, 2026 at 10:00 AM",50
-bowl game,US,now 7-d,2026-12-19T03:00:00+00:00,"Dec 19, 2026 at 11:00 AM",40
-bowl game,US,now 7-d,2026-12-19T04:00:00+00:00,"Dec 19, 2026 at 12:00 PM",52
-bowl game,US,now 7-d,2026-12-19T05:00:00+00:00,"Dec 19, 2026 at 1:00 PM",27
-bowl game,US,now 7-d,2026-12-19T06:00:00+00:00,"Dec 19, 2026 at 2:00 PM",20
-bowl game,US,now 7-d,2026-12-19T07:00:00+00:00,"Dec 19, 2026 at 3:00 PM",18
-bowl game,US,now 7-d,2026-12-19T08:00:00+00:00,"Dec 19, 2026 at 4:00 PM",16
-bowl game,US,now 7-d,2026-12-19T09:00:00+00:00,"Dec 19, 2026 at 5:00 PM",19
-bowl game,US,now 7-d,2026-12-19T10:00:00+00:00,"Dec 19, 2026 at 6:00 PM",19
-bowl game,US,now 7-d,2026-12-19T11:00:00+00:00,"Dec 19, 2026 at 7:00 PM",28
-bowl game,US,now 7-d,2026-12-19T12:00:00+00:00,"Dec 19, 2026 at 8:00 PM",36
-bowl game,US,now 7-d,2026-12-19T13:00:00+00:00,"Dec 19, 2026 at 9:00 PM",40
-bowl game,US,now 7-d,2026-12-19T14:00:00+00:00,"Dec 19, 2026 at 10:00 PM",40
-bowl game,US,now 7-d,2026-12-19T15:00:00+00:00,"Dec 19, 2026 at 11:00 PM",56
-bowl game,US,now 7-d,2026-12-19T16:00:00+00:00,"Dec 20, 2026 at 12:00 AM",91
-bowl game,US,now 7-d,2026-12-19T17:00:00+00:00,"Dec 20, 2026 at 1:00 AM",98
-bowl game,US,now 7-d,2026-12-19T18:00:00+00:00,"Dec 20, 2026 at 2:00 AM",84
-bowl game,US,now 7-d,2026-12-19T19:00:00+00:00,"Dec 20, 2026 at 3:00 AM",79
-bowl game,US,now 7-d,2026-12-19T20:00:00+00:00,"Dec 20, 2026 at 4:00 AM",100
-bowl game,US,now 7-d,2026-12-19T21:00:00+00:00,"Dec 20, 2026 at 5:00 AM",87
-bowl game,US,now 7-d,2026-12-19T22:00:00+00:00,"Dec 20, 2026 at 6:00 AM",73
-bowl game,US,now 7-d,2026-12-19T23:00:00+00:00,"Dec 20, 2026 at 7:00 AM",73
-bowl game,US,now 7-d,2026-12-20T00:00:00+00:00,"Dec 20, 2026 at 8:00 AM",71
-bowl game,US,now 7-d,2026-12-20T01:00:00+00:00,"Dec 20, 2026 at 9:00 AM",56
-bowl game,US,now 7-d,2026-12-20T02:00:00+00:00,"Dec 20, 2026 at 10:00 AM",49
-bowl game,US,now 7-d,2026-12-20T03:00:00+00:00,"Dec 20, 2026 at 11:00 AM",45
-bowl game,US,now 7-d,2026-12-20T04:00:00+00:00,"Dec 20, 2026 at 12:00 PM",44
-bowl game,US,now 7-d,2026-12-20T05:00:00+00:00,"Dec 20, 2026 at 1:00 PM",48
-bowl game,US,now 7-d,2026-12-20T06:00:00+00:00,"Dec 20, 2026 at 2:00 PM",25
-bowl game,US,now 7-d,2026-12-20T07:00:00+00:00,"Dec 20, 2026 at 3:00 PM",22
-bowl game,US,now 7-d,2026-12-20T08:00:00+00:00,"Dec 20, 2026 at 4:00 PM",18
-bowl game,US,now 7-d,2026-12-20T09:00:00+00:00,"Dec 20, 2026 at 5:00 PM",18
-bowl game,US,now 7-d,2026-12-20T10:00:00+00:00,"Dec 20, 2026 at 6:00 PM",27
-bowl game,US,now 7-d,2026-12-20T11:00:00+00:00,"Dec 20, 2026 at 7:00 PM",35
-bowl game,US,now 7-d,2026-12-20T12:00:00+00:00,"Dec 20, 2026 at 8:00 PM",44
-bowl game,US,now 7-d,2026-12-20T13:00:00+00:00,"Dec 20, 2026 at 9:00 PM",46
-bowl game,US,now 7-d,2026-12-20T14:00:00+00:00,"Dec 20, 2026 at 10:00 PM",37
-bowl game,US,now 7-d,2026-12-20T15:00:00+00:00,"Dec 20, 2026 at 11:00 PM",34
-bowl game,US,now 7-d,2026-12-20T16:00:00+00:00,"Dec 21, 2026 at 12:00 AM",29
-bowl game,US,now 7-d,2026-12-20T17:00:00+00:00,"Dec 21, 2026 at 1:00 AM",29
-bowl game,US,now 7-d,2026-12-20T18:00:00+00:00,"Dec 21, 2026 at 2:00 AM",29
-bowl game,US,now 7-d,2026-12-20T19:00:00+00:00,"Dec 21, 2026 at 3:00 AM",28
-bowl game,US,now 7-d,2026-12-20T20:00:00+00:00,"Dec 21, 2026 at 4:00 AM",25
-bowl game,US,now 7-d,2026-12-20T21:00:00+00:00,"Dec 21, 2026 at 5:00 AM",25
-bowl game,US,now 7-d,2026-12-20T22:00:00+00:00,"Dec 21, 2026 at 6:00 AM",24
-bowl game,US,now 7-d,2026-12-20T23:00:00+00:00,"Dec 21, 2026 at 7:00 AM",28
-bowl game,US,now 7-d,2026-12-21T00:00:00+00:00,"Dec 21, 2026 at 8:00 AM",25
-bowl game,US,now 7-d,2026-12-21T01:00:00+00:00,"Dec 21, 2026 at 9:00 AM",24
-bowl game,US,now 7-d,2026-12-21T02:00:00+00:00,"Dec 21, 2026 at 10:00 AM",22
-bowl game,US,now 7-d,2026-12-21T03:00:00+00:00,"Dec 21, 2026 at 11:00 AM",22
-bowl game,US,now 7-d,2026-12-21T04:00:00+00:00,"Dec 21, 2026 at 12:00 PM",21
-bowl game,US,now 7-d,2026-12-21T05:00:00+00:00,"Dec 21, 2026 at 1:00 PM",16
-bowl game,US,now 7-d,2026-12-21T06:00:00+00:00,"Dec 21, 2026 at 2:00 PM",12
-bowl game,US,now 7-d,2026-12-21T07:00:00+00:00,"Dec 21, 2026 at 3:00 PM",11
-bowl game,US,now 7-d,2026-12-21T08:00:00+00:00,"Dec 21, 2026 at 4:00 PM",10
-bowl game,US,now 7-d,2026-12-21T09:00:00+00:00,"Dec 21, 2026 at 5:00 PM",11
-bowl game,US,now 7-d,2026-12-21T10:00:00+00:00,"Dec 21, 2026 at 6:00 PM",14
-bowl game,US,now 7-d,2026-12-21T11:00:00+00:00,"Dec 21, 2026 at 7:00 PM",21
-bowl game,US,now 7-d,2026-12-21T12:00:00+00:00,"Dec 21, 2026 at 8:00 PM",23
-bowl game,US,now 7-d,2026-12-21T13:00:00+00:00,"Dec 21, 2026 at 9:00 PM",24
-bowl game,US,now 7-d,2026-12-21T14:00:00+00:00,"Dec 21, 2026 at 10:00 PM",25
-bowl game,US,now 7-d,2026-12-21T15:00:00+00:00,"Dec 21, 2026 at 11:00 PM",25
-bowl game,US,now 7-d,2026-12-21T16:00:00+00:00,"Dec 22, 2026 at 12:00 AM",28
-bowl game,US,now 7-d,2026-12-21T17:00:00+00:00,"Dec 22, 2026 at 1:00 AM",30
-bowl game,US,now 7-d,2026-12-21T18:00:00+00:00,"Dec 22, 2026 at 2:00 AM",30
-bowl game,US,now 7-d,2026-12-21T19:00:00+00:00,"Dec 22, 2026 at 3:00 AM",33
-bowl game,US,now 7-d,2026-12-21T20:00:00+00:00,"Dec 22, 2026 at 4:00 AM",29
-bowl game,US,now 7-d,2026-12-21T21:00:00+00:00,"Dec 22, 2026 at 5:00 AM",28
-bowl game,US,now 7-d,2026-12-21T22:00:00+00:00,"Dec 22, 2026 at 6:00 AM",33
-bowl game,US,now 7-d,2026-12-21T23:00:00+00:00,"Dec 22, 2026 at 7:00 AM",31
-bowl game,US,now 7-d,2026-12-22T00:00:00+00:00,"Dec 22, 2026 at 8:00 AM",28
-bowl game,US,now 7-d,2026-12-22T01:00:00+00:00,"Dec 22, 2026 at 9:00 AM",28
-bowl game,US,now 7-d,2026-12-22T02:00:00+00:00,"Dec 22, 2026 at 10:00 AM",26
-bowl game,US,now 7-d,2026-12-22T03:00:00+00:00,"Dec 22, 2026 at 11:00 AM",26
-bowl game,US,now 7-d,2026-12-22T04:00:00+00:00,"Dec 22, 2026 at 12:00 PM",29
-bowl game,US,now 7-d,2026-12-22T05:00:00+00:00,"Dec 22, 2026 at 1:00 PM",18
-bowl game,US,now 7-d,2026-12-22T06:00:00+00:00,"Dec 22, 2026 at 2:00 PM",14
-bowl game,US,now 7-d,2026-12-22T07:00:00+00:00,"Dec 22, 2026 at 3:00 PM",15
-bowl game,US,now 7-d,2026-12-22T08:00:00+00:00,"Dec 22, 2026 at 4:00 PM",14
-bowl game,US,now 7-d,2026-12-22T09:00:00+00:00,"Dec 22, 2026 at 5:00 PM",12
-bowl game,US,now 7-d,2026-12-22T10:00:00+00:00,"Dec 22, 2026 at 6:00 PM",16
-bowl game,US,now 7-d,2026-12-22T11:00:00+00:00,"Dec 22, 2026 at 7:00 PM",18
-bowl game,US,now 7-d,2026-12-22T12:00:00+00:00,"Dec 22, 2026 at 8:00 PM",22
-bowl game,US,now 7-d,2026-12-22T13:00:00+00:00,"Dec 22, 2026 at 9:00 PM",23
-bowl game,US,now 7-d,2026-12-22T14:00:00+00:00,"Dec 22, 2026 at 10:00 PM",25
-bowl game,US,now 7-d,2026-12-22T15:00:00+00:00,"Dec 22, 2026 at 11:00 PM",24
-bowl game,US,now 7-d,2026-12-22T16:00:00+00:00,"Dec 23, 2026 at 12:00 AM",25
-bowl game,US,now 7-d,2026-12-22T17:00:00+00:00,"Dec 23, 2026 at 1:00 AM",27
-bowl game,US,now 7-d,2026-12-22T18:00:00+00:00,"Dec 23, 2026 at 2:00 AM",30
-bowl game,US,now 7-d,2026-12-22T19:00:00+00:00,"Dec 23, 2026 at 3:00 AM",31
-bowl game,US,now 7-d,2026-12-22T20:00:00+00:00,"Dec 23, 2026 at 4:00 AM",31
-bowl game,US,now 7-d,2026-12-22T21:00:00+00:00,"Dec 23, 2026 at 5:00 AM",37
-bowl game,US,now 7-d,2026-12-22T22:00:00+00:00,"Dec 23, 2026 at 6:00 AM",38
-bowl game,US,now 7-d,2026-12-22T23:00:00+00:00,"Dec 23, 2026 at 7:00 AM",43
-bowl game,US,now 7-d,2026-12-23T00:00:00+00:00,"Dec 23, 2026 at 8:00 AM",46
-bowl game,US,now 7-d,2026-12-23T01:00:00+00:00,"Dec 23, 2026 at 9:00 AM",57
-bowl game,US,now 7-d,2026-12-23T02:00:00+00:00,"Dec 23, 2026 at 10:00 AM",49
-bowl game,US,now 7-d,2026-12-23T03:00:00+00:00,"Dec 23, 2026 at 11:00 AM",49
-bowl game,US,now 7-d,2026-12-23T04:00:00+00:00,"Dec 23, 2026 at 12:00 PM",35
-bowl game,US,now 7-d,2026-12-23T05:00:00+00:00,"Dec 23, 2026 at 1:00 PM",28
-bowl game,US,now 7-d,2026-12-23T06:00:00+00:00,"Dec 23, 2026 at 2:00 PM",20
-bowl game,US,now 7-d,2026-12-23T07:00:00+00:00,"Dec 23, 2026 at 3:00 PM",16
-bowl game,US,now 7-d,2026-12-23T08:00:00+00:00,"Dec 23, 2026 at 4:00 PM",14
-bowl game,US,now 7-d,2026-12-23T09:00:00+00:00,"Dec 23, 2026 at 5:00 PM",16
-bowl game,US,now 7-d,2026-12-23T10:00:00+00:00,"Dec 23, 2026 at 6:00 PM",18
-bowl game,US,now 7-d,2026-12-23T11:00:00+00:00,"Dec 23, 2026 at 7:00 PM",25
-bowl game,US,now 7-d,2026-12-23T12:00:00+00:00,"Dec 23, 2026 at 8:00 PM",24
-bowl game,US,now 7-d,2026-12-23T13:00:00+00:00,"Dec 23, 2026 at 9:00 PM",29
-bowl game,US,now 7-d,2026-12-23T14:00:00+00:00,"Dec 23, 2026 at 10:00 PM",31
-bowl game,US,now 7-d,2026-12-23T15:00:00+00:00,"Dec 23, 2026 at 11:00 PM",33
-bowl game,US,now 7-d,2026-12-23T16:00:00+00:00,"Dec 24, 2026 at 12:00 AM",35
-bowl game,US,now 7-d,2026-12-23T17:00:00+00:00,"Dec 24, 2026 at 1:00 AM",36
-bowl game,US,now 7-d,2026-12-23T18:00:00+00:00,"Dec 24, 2026 at 2:00 AM",36
-bowl game,US,now 7-d,2026-12-23T19:00:00+00:00,"Dec 24, 2026 at 3:00 AM",40
-bowl game,US,now 7-d,2026-12-23T20:00:00+00:00,"Dec 24, 2026 at 4:00 AM",39
-bowl game,US,now 7-d,2026-12-23T21:00:00+00:00,"Dec 24, 2026 at 5:00 AM",39
-bowl game,US,now 7-d,2026-12-23T22:00:00+00:00,"Dec 24, 2026 at 6:00 AM",53
-bowl game,US,now 7-d,2026-12-23T23:00:00+00:00,"Dec 24, 2026 at 7:00 AM",53
-bowl game,US,now 7-d,2026-12-24T00:00:00+00:00,"Dec 24, 2026 at 8:00 AM",66
-bowl game,US,now 7-d,2026-12-24T01:00:00+00:00,"Dec 24, 2026 at 9:00 AM",65
-bowl game,US,now 7-d,2026-12-24T02:00:00+00:00,"Dec 24, 2026 at 10:00 AM",52
-bowl game,US,now 7-d,2026-12-24T03:00:00+00:00,"Dec 24, 2026 at 11:00 AM",46
-bowl game,US,now 7-d,2026-12-24T04:00:00+00:00,"Dec 24, 2026 at 12:00 PM",41
-bowl game,US,now 7-d,2026-12-24T05:00:00+00:00,"Dec 24, 2026 at 1:00 PM",30
-bowl game,US,now 7-d,2026-12-24T06:00:00+00:00,"Dec 24, 2026 at 2:00 PM",20
-bowl game,US,now 7-d,2026-12-24T07:00:00+00:00,"Dec 24, 2026 at 3:00 PM",16
-bowl game,US,now 7-d,2026-12-24T08:00:00+00:00,"Dec 24, 2026 at 4:00 PM",16
-bowl game,US,now 7-d,2026-12-24T09:00:00+00:00,"Dec 24, 2026 at 5:00 PM",17
-bowl game,US,now 7-d,2026-12-24T10:00:00+00:00,"Dec 24, 2026 at 6:00 PM",18
-bowl game,US,now 7-d,2026-12-24T11:00:00+00:00,"Dec 24, 2026 at 7:00 PM",23
-bowl game,US,now 7-d,2026-12-24T12:00:00+00:00,"Dec 24, 2026 at 8:00 PM",28
-bowl game,US,now 7-d,2026-12-24T13:00:00+00:00,"Dec 24, 2026 at 9:00 PM",29
-bowl game,US,now 7-d,2026-12-24T14:00:00+00:00,"Dec 24, 2026 at 10:00 PM",30
-bowl game,US,now 7-d,2026-12-24T15:00:00+00:00,"Dec 24, 2026 at 11:00 PM",30
-bowl game,US,now 7-d,2026-12-24T16:00:00+00:00,"Dec 25, 2026 at 12:00 AM",30
-bowl game,US,now 7-d,2026-12-24T17:00:00+00:00,"Dec 25, 2026 at 1:00 AM",32
-bowl game,US,now 7-d,2026-12-24T18:00:00+00:00,"Dec 25, 2026 at 2:00 AM",32
-bowl game,US,now 7-d,2026-12-24T19:00:00+00:00,"Dec 25, 2026 at 3:00 AM",39
-bowl game,US,now 7-d,2026-12-24T20:00:00+00:00,"Dec 25, 2026 at 4:00 AM",44
-bowl game,US,now 7-d,2026-12-24T21:00:00+00:00,"Dec 25, 2026 at 5:00 AM",46
-bowl game,US,now 7-d,2026-12-24T22:00:00+00:00,"Dec 25, 2026 at 6:00 AM",46
-bowl game,US,now 7-d,2026-12-24T23:00:00+00:00,"Dec 25, 2026 at 7:00 AM",42
-bowl game,US,now 7-d,2026-12-25T00:00:00+00:00,"Dec 25, 2026 at 8:00 AM",43
-bowl game,US,now 7-d,2026-12-25T01:00:00+00:00,"Dec 25, 2026 at 9:00 AM",36
-bowl game,US,now 7-d,2026-12-25T02:00:00+00:00,"Dec 25, 2026 at 10:00 AM",32
-bowl game,US,now 7-d,2026-12-25T03:00:00+00:00,"Dec 25, 2026 at 11:00 AM",29
-bowl game,US,now 7-d,2026-12-25T04:00:00+00:00,"Dec 25, 2026 at 12:00 PM",23
-bowl game,US,now 7-d,2026-12-25T05:00:00+00:00,"Dec 25, 2026 at 1:00 PM",16
-bowl game,US,now 7-d,2026-12-25T06:00:00+00:00,"Dec 25, 2026 at 2:00 PM",21
-bowl game,US,now 7-d,2026-12-25T07:00:00+00:00,"Dec 25, 2026 at 3:00 PM",25
-nintendo,US,now 7-d,2026-12-18T07:00:00+00:00,"Dec 18, 2026 at 3:00 PM",52
-nintendo,US,now 7-d,2026-12-18T08:00:00+00:00,"Dec 18, 2026 at 4:00 PM",50
-nintendo,US,now 7-d,2026-12-18T09:00:00+00:00,"Dec 18, 2026 at 5:00 PM",45
-nintendo,US,now 7-d,2026-12-18T10:00:00+00:00,"Dec 18, 2026 at 6:00 PM",39
-nintendo,US,now 7-d,2026-12-18T11:00:00+00:00,"Dec 18, 2026 at 7:00 PM",43
-nintendo,US,now 7-d,2026-12-18T12:00:00+00:00,"Dec 18, 2026 at 8:00 PM",41
-nintendo,US,now 7-d,2026-12-18T13:00:00+00:00,"Dec 18, 2026 at 9:00 PM",43
-nintendo,US,now 7-d,2026-12-18T14:00:00+00:00,"Dec 18, 2026 at 10:00 PM",44
-nintendo,US,now 7-d,2026-12-18T15:00:00+00:00,"Dec 18, 2026 at 11:00 PM",45
-nintendo,US,now 7-d,2026-12-18T16:00:00+00:00,"Dec 19, 2026 at 12:00 AM",48
-nintendo,US,now 7-d,2026-12-18T17:00:00+00:00,"Dec 19, 2026 at 1:00 AM",48
-nintendo,US,now 7-d,2026-12-18T18:00:00+00:00,"Dec 19, 2026 at 2:00 AM",49
-nintendo,US,now 7-d,2026-12-18T19:00:00+00:00,"Dec 19, 2026 at 3:00 AM",51
-nintendo,US,now 7-d,2026-12-18T20:00:00+00:00,"Dec 19, 2026 at 4:00 AM",52
-nintendo,US,now 7-d,2026-12-18T21:00:00+00:00,"Dec 19, 2026 at 5:00 AM",56
-nintendo,US,now 7-d,2026-12-18T22:00:00+00:00,"Dec 19, 2026 at 6:00 AM",56
-nintendo,US,now 7-d,2026-12-18T23:00:00+00:00,"Dec 19, 2026 at 7:00 AM",57
-nintendo,US,now 7-d,2026-12-19T00:00:00+00:00,"Dec 19, 2026 at 8:00 AM",58
-nintendo,US,now 7-d,2026-12-19T01:00:00+00:00,"Dec 19, 2026 at 9:00 AM",62
-nintendo,US,now 7-d,2026-12-19T02:00:00+00:00,"Dec 19, 2026 at 10:00 AM",58
-nintendo,US,now 7-d,2026-12-19T03:00:00+00:00,"Dec 19, 2026 at 11:00 AM",62
-nintendo,US,now 7-d,2026-12-19T04:00:00+00:00,"Dec 19, 2026 at 12:00 PM",59
-nintendo,US,now 7-d,2026-12-19T05:00:00+00:00,"Dec 19, 2026 at 1:00 PM",59
-nintendo,US,now 7-d,2026-12-19T06:00:00+00:00,"Dec 19, 2026 at 2:00 PM",60
-nintendo,US,now 7-d,2026-12-19T07:00:00+00:00,"Dec 19, 2026 at 3:00 PM",55
-nintendo,US,now 7-d,2026-12-19T08:00:00+00:00,"Dec 19, 2026 at 4:00 PM",53
-nintendo,US,now 7-d,2026-12-19T09:00:00+00:00,"Dec 19, 2026 at 5:00 PM",49
-nintendo,US,now 7-d,2026-12-19T10:00:00+00:00,"Dec 19, 2026 at 6:00 PM",43
-nintendo,US,now 7-d,2026-12-19T11:00:00+00:00,"Dec 19, 2026 at 7:00 PM",40
-nintendo,US,now 7-d,2026-12-19T12:00:00+00:00,"Dec 19, 2026 at 8:00 PM",48
-nintendo,US,now 7-d,2026-12-19T13:00:00+00:00,"Dec 19, 2026 at 9:00 PM",55
-nintendo,US,now 7-d,2026-12-19T14:00:00+00:00,"Dec 19, 2026 at 10:00 PM",56
-nintendo,US,now 7-d,2026-12-19T15:00:00+00:00,"Dec 19, 2026 at 11:00 PM",61
-nintendo,US,now 7-d,2026-12-19T16:00:00+00:00,"Dec 20, 2026 at 12:00 AM",64
-nintendo,US,now 7-d,2026-12-19T17:00:00+00:00,"Dec 20, 2026 at 1:00 AM",67
-nintendo,US,now 7-d,2026-12-19T18:00:00+00:00,"Dec 20, 2026 at 2:00 AM",69
-nintendo,US,now 7-d,2026-12-19T19:00:00+00:00,"Dec 20, 2026 at 3:00 AM",68
-nintendo,US,now 7-d,2026-12-19T20:00:00+00:00,"Dec 20, 2026 at 4:00 AM",70
-nintendo,US,now 7-d,2026-12-19T21:00:00+00:00,"Dec 20, 2026 at 5:00 AM",67
-nintendo,US,now 7-d,2026-12-19T22:00:00+00:00,"Dec 20, 2026 at 6:00 AM",65
-nintendo,US,now 7-d,2026-12-19T23:00:00+00:00,"Dec 20, 2026 at 7:00 AM",64
-nintendo,US,now 7-d,2026-12-20T00:00:00+00:00,"Dec 20, 2026 at 8:00 AM",62
-nintendo,US,now 7-d,2026-12-20T01:00:00+00:00,"Dec 20, 2026 at 9:00 AM",62
-nintendo,US,now 7-d,2026-12-20T02:00:00+00:00,"Dec 20, 2026 at 10:00 AM",64
-nintendo,US,now 7-d,2026-12-20T03:00:00+00:00,"Dec 20, 2026 at 11:00 AM",62
-nintendo,US,now 7-d,2026-12-20T04:00:00+00:00,"Dec 20, 2026 at 12:00 PM",54
-nintendo,US,now 7-d,2026-12-20T05:00:00+00:00,"Dec 20, 2026 at 1:00 PM",60
-nintendo,US,now 7-d,2026-12-20T06:00:00+00:00,"Dec 20, 2026 at 2:00 PM",59
-nintendo,US,now 7-d,2026-12-20T07:00:00+00:00,"Dec 20, 2026 at 3:00 PM",57
-nintendo,US,now 7-d,2026-12-20T08:00:00+00:00,"Dec 20, 2026 at 4:00 PM",52
-nintendo,US,now 7-d,2026-12-20T09:00:00+00:00,"Dec 20, 2026 at 5:00 PM",44
-nintendo,US,now 7-d,2026-12-20T10:00:00+00:00,"Dec 20, 2026 at 6:00 PM",45
-nintendo,US,now 7-d,2026-12-20T11:00:00+00:00,"Dec 20, 2026 at 7:00 PM",41
-nintendo,US,now 7-d,2026-12-20T12:00:00+00:00,"Dec 20, 2026 at 8:00 PM",44
-nintendo,US,now 7-d,2026-12-20T13:00:00+00:00,"Dec 20, 2026 at 9:00 PM",51
-nintendo,US,now 7-d,2026-12-20T14:00:00+00:00,"Dec 20, 2026 at 10:00 PM",61
-nintendo,US,now 7-d,2026-12-20T15:00:00+00:00,"Dec 20, 2026 at 11:00 PM",60
-nintendo,US,now 7-d,2026-12-20T16:00:00+00:00,"Dec 21, 2026 at 12:00 AM",64
-nintendo,US,now 7-d,2026-12-20T17:00:00+00:00,"Dec 21, 2026 at 1:00 AM",65
-nintendo,US,now 7-d,2026-12-20T18:00:00+00:00,"Dec 21, 2026 at 2:00 AM",65
-nintendo,US,now 7-d,2026-12-20T19:00:00+00:00,"Dec 21, 2026 at 3:00 AM",68
-nintendo,US,now 7-d,2026-12-20T20:00:00+00:00,"Dec 21, 2026 at 4:00 AM",64
-nintendo,US,now 7-d,2026-12-20T21:00:00+00:00,"Dec 21, 2026 at 5:00 AM",63
-nintendo,US,now 7-d,2026-12-20T22:00:00+00:00,"Dec 21, 2026 at 6:00 AM",66
-nintendo,US,now 7-d,2026-12-20T23:00:00+00:00,"Dec 21, 2026 at 7:00 AM",65
-nintendo,US,now 7-d,2026-12-21T00:00:00+00:00,"Dec 21, 2026 at 8:00 AM",65
-nintendo,US,now 7-d,2026-12-21T01:00:00+00:00,"Dec 21, 2026 at 9:00 AM",63
-nintendo,US,now 7-d,2026-12-21T02:00:00+00:00,"Dec 21, 2026 at 10:00 AM",64
-nintendo,US,now 7-d,2026-12-21T03:00:00+00:00,"Dec 21, 2026 at 11:00 AM",68
-nintendo,US,now 7-d,2026-12-21T04:00:00+00:00,"Dec 21, 2026 at 12:00 PM",67
-nintendo,US,now 7-d,2026-12-21T05:00:00+00:00,"Dec 21, 2026 at 1:00 PM",63
-nintendo,US,now 7-d,2026-12-21T06:00:00+00:00,"Dec 21, 2026 at 2:00 PM",63
-nintendo,US,now 7-d,2026-12-21T07:00:00+00:00,"Dec 21, 2026 at 3:00 PM",56
-nintendo,US,now 7-d,2026-12-21T08:00:00+00:00,"Dec 21, 2026 at 4:00 PM",52
-nintendo,US,now 7-d,2026-12-21T09:00:00+00:00,"Dec 21, 2026 at 5:00 PM",45
-nintendo,US,now 7-d,2026-12-21T10:00:00+00:00,"Dec 21, 2026 at 6:00 PM",41
-nintendo,US,now 7-d,2026-12-21T11:00:00+00:00,"Dec 21, 2026 at 7:00 PM",41
-nintendo,US,now 7-d,2026-12-21T12:00:00+00:00,"Dec 21, 2026 at 8:00 PM",42
-nintendo,US,now 7-d,2026-12-21T13:00:00+00:00,"Dec 21, 2026 at 9:00 PM",46
-nintendo,US,now 7-d,2026-12-21T14:00:00+00:00,"Dec 21, 2026 at 10:00 PM",47
-nintendo,US,now 7-d,2026-12-21T15:00:00+00:00,"Dec 21, 2026 at 11:00 PM",50
-nintendo,US,now 7-d,2026-12-21T16:00:00+00:00,"Dec 22, 2026 at 12:00 AM",51
-nintendo,US,now 7-d,2026-12-21T17:00:00+00:00,"Dec 22, 2026 at 1:00 AM",54
-nintendo,US,now 7-d,2026-12-21T18:00:00+00:00,"Dec 22, 2026 at 2:00 AM",56
-nintendo,US,now 7-d,2026-12-21T19:00:00+00:00,"Dec 22, 2026 at 3:00 AM",55
-nintendo,US,now 7-d,2026-12-21T20:00:00+00:00,"Dec 22, 2026 at 4:00 AM",57
-nintendo,US,now 7-d,2026-12-21T21:00:00+00:00,"Dec 22, 2026 at 5:00 AM",58
-nintendo,US,now 7-d,2026-12-21T22:00:00+00:00,"Dec 22, 2026 at 6:00 AM",62
-nintendo,US,now 7-d,2026-12-21T23:00:00+00:00,"Dec 22, 2026 at 7:00 AM",64
-nintendo,US,now 7-d,2026-12-22T00:00:00+00:00,"Dec 22, 2026 at 8:00 AM",63
-nintendo,US,now 7-d,2026-12-22T01:00:00+00:00,"Dec 22, 2026 at 9:00 AM",64
-nintendo,US,now 7-d,2026-12-22T02:00:00+00:00,"Dec 22, 2026 at 10:00 AM",64
-nintendo,US,now 7-d,2026-12-22T03:00:00+00:00,"Dec 22, 2026 at 11:00 AM",64
-nintendo,US,now 7-d,2026-12-22T04:00:00+00:00,"Dec 22, 2026 at 12:00 PM",63
-nintendo,US,now 7-d,2026-12-22T05:00:00+00:00,"Dec 22, 2026 at 1:00 PM",62
-nintendo,US,now 7-d,2026-12-22T06:00:00+00:00,"Dec 22, 2026 at 2:00 PM",63
-nintendo,US,now 7-d,2026-12-22T07:00:00+00:00,"Dec 22, 2026 at 3:00 PM",62
-nintendo,US,now 7-d,2026-12-22T08:00:00+00:00,"Dec 22, 2026 at 4:00 PM",52
-nintendo,US,now 7-d,2026-12-22T09:00:00+00:00,"Dec 22, 2026 at 5:00 PM",43
-nintendo,US,now 7-d,2026-12-22T10:00:00+00:00,"Dec 22, 2026 at 6:00 PM",40
-nintendo,US,now 7-d,2026-12-22T11:00:00+00:00,"Dec 22, 2026 at 7:00 PM",39
-nintendo,US,now 7-d,2026-12-22T12:00:00+00:00,"Dec 22, 2026 at 8:00 PM",42
-nintendo,US,now 7-d,2026-12-22T13:00:00+00:00,"Dec 22, 2026 at 9:00 PM",52
-nintendo,US,now 7-d,2026-12-22T14:00:00+00:00,"Dec 22, 2026 at 10:00 PM",51
-nintendo,US,now 7-d,2026-12-22T15:00:00+00:00,"Dec 22, 2026 at 11:00 PM",60
-nintendo,US,now 7-d,2026-12-22T16:00:00+00:00,"Dec 23, 2026 at 12:00 AM",59
-nintendo,US,now 7-d,2026-12-22T17:00:00+00:00,"Dec 23, 2026 at 1:00 AM",60
-nintendo,US,now 7-d,2026-12-22T18:00:00+00:00,"Dec 23, 2026 at 2:00 AM",66
-nintendo,US,now 7-d,2026-12-22T19:00:00+00:00,"Dec 23, 2026 at 3:00 AM",77
-nintendo,US,now 7-d,2026-12-22T20:00:00+00:00,"Dec 23, 2026 at 4:00 AM",77
-nintendo,US,now 7-d,2026-12-22T21:00:00+00:00,"Dec 23, 2026 at 5:00 AM",85
-nintendo,US,now 7-d,2026-12-22T22:00:00+00:00,"Dec 23, 2026 at 6:00 AM",84
-nintendo,US,now 7-d,2026-12-22T23:00:00+00:00,"Dec 23, 2026 at 7:00 AM",88
-nintendo,US,now 7-d,2026-12-23T00:00:00+00:00,"Dec 23, 2026 at 8:00 AM",83
-nintendo,US,now 7-d,2026-12-23T01:00:00+00:00,"Dec 23, 2026 at 9:00 AM",84
-nintendo,US,now 7-d,2026-12-23T02:00:00+00:00,"Dec 23, 2026 at 10:00 AM",76
-nintendo,US,now 7-d,2026-12-23T03:00:00+00:00,"Dec 23, 2026 at 11:00 AM",78
-nintendo,US,now 7-d,2026-12-23T04:00:00+00:00,"Dec 23, 2026 at 12:00 PM",74
-nintendo,US,now 7-d,2026-12-23T05:00:00+00:00,"Dec 23, 2026 at 1:00 PM",74
-nintendo,US,now 7-d,2026-12-23T06:00:00+00:00,"Dec 23, 2026 at 2:00 PM",72
-nintendo,US,now 7-d,2026-12-23T07:00:00+00:00,"Dec 23, 2026 at 3:00 PM",68
-nintendo,US,now 7-d,2026-12-23T08:00:00+00:00,"Dec 23, 2026 at 4:00 PM",64
-nintendo,US,now 7-d,2026-12-23T09:00:00+00:00,"Dec 23, 2026 at 5:00 PM",54
-nintendo,US,now 7-d,2026-12-23T10:00:00+00:00,"Dec 23, 2026 at 6:00 PM",56
-nintendo,US,now 7-d,2026-12-23T11:00:00+00:00,"Dec 23, 2026 at 7:00 PM",56
-nintendo,US,now 7-d,2026-12-23T12:00:00+00:00,"Dec 23, 2026 at 8:00 PM",56
-nintendo,US,now 7-d,2026-12-23T13:00:00+00:00,"Dec 23, 2026 at 9:00 PM",60
-nintendo,US,now 7-d,2026-12-23T14:00:00+00:00,"Dec 23, 2026 at 10:00 PM",56
-nintendo,US,now 7-d,2026-12-23T15:00:00+00:00,"Dec 23, 2026 at 11:00 PM",59
-nintendo,US,now 7-d,2026-12-23T16:00:00+00:00,"Dec 24, 2026 at 12:00 AM",61
-nintendo,US,now 7-d,2026-12-23T17:00:00+00:00,"Dec 24, 2026 at 1:00 AM",64
-nintendo,US,now 7-d,2026-12-23T18:00:00+00:00,"Dec 24, 2026 at 2:00 AM",65
-nintendo,US,now 7-d,2026-12-23T19:00:00+00:00,"Dec 24, 2026 at 3:00 AM",69
-nintendo,US,now 7-d,2026-12-23T20:00:00+00:00,"Dec 24, 2026 at 4:00 AM",66
-nintendo,US,now 7-d,2026-12-23T21:00:00+00:00,"Dec 24, 2026 at 5:00 AM",67
-nintendo,US,now 7-d,2026-12-23T22:00:00+00:00,"Dec 24, 2026 at 6:00 AM",70
-nintendo,US,now 7-d,2026-12-23T23:00:00+00:00,"Dec 24, 2026 at 7:00 AM",69
-nintendo,US,now 7-d,2026-12-24T00:00:00+00:00,"Dec 24, 2026 at 8:00 AM",71
-nintendo,US,now 7-d,2026-12-24T01:00:00+00:00,"Dec 24, 2026 at 9:00 AM",72
-nintendo,US,now 7-d,2026-12-24T02:00:00+00:00,"Dec 24, 2026 at 10:00 AM",70
-nintendo,US,now 7-d,2026-12-24T03:00:00+00:00,"Dec 24, 2026 at 11:00 AM",73
-nintendo,US,now 7-d,2026-12-24T04:00:00+00:00,"Dec 24, 2026 at 12:00 PM",74
-nintendo,US,now 7-d,2026-12-24T05:00:00+00:00,"Dec 24, 2026 at 1:00 PM",68
-nintendo,US,now 7-d,2026-12-24T06:00:00+00:00,"Dec 24, 2026 at 2:00 PM",68
-nintendo,US,now 7-d,2026-12-24T07:00:00+00:00,"Dec 24, 2026 at 3:00 PM",62
-nintendo,US,now 7-d,2026-12-24T08:00:00+00:00,"Dec 24, 2026 at 4:00 PM",59
-nintendo,US,now 7-d,2026-12-24T09:00:00+00:00,"Dec 24, 2026 at 5:00 PM",48
-nintendo,US,now 7-d,2026-12-24T10:00:00+00:00,"Dec 24, 2026 at 6:00 PM",46
-nintendo,US,now 7-d,2026-12-24T11:00:00+00:00,"Dec 24, 2026 at 7:00 PM",43
-nintendo,US,now 7-d,2026-12-24T12:00:00+00:00,"Dec 24, 2026 at 8:00 PM",45
-nintendo,US,now 7-d,2026-12-24T13:00:00+00:00,"Dec 24, 2026 at 9:00 PM",52
-nintendo,US,now 7-d,2026-12-24T14:00:00+00:00,"Dec 24, 2026 at 10:00 PM",57
-nintendo,US,now 7-d,2026-12-24T15:00:00+00:00,"Dec 24, 2026 at 11:00 PM",65
-nintendo,US,now 7-d,2026-12-24T16:00:00+00:00,"Dec 25, 2026 at 12:00 AM",70
-nintendo,US,now 7-d,2026-12-24T17:00:00+00:00,"Dec 25, 2026 at 1:00 AM",77
-nintendo,US,now 7-d,2026-12-24T18:00:00+00:00,"Dec 25, 2026 at 2:00 AM",78
-nintendo,US,now 7-d,2026-12-24T19:00:00+00:00,"Dec 25, 2026 at 3:00 AM",82
-nintendo,US,now 7-d,2026-12-24T20:00:00+00:00,"Dec 25, 2026 at 4:00 AM",80
-nintendo,US,now 7-d,2026-12-24T21:00:00+00:00,"Dec 25, 2026 at 5:00 AM",78
-nintendo,US,now 7-d,2026-12-24T22:00:00+00:00,"Dec 25, 2026 at 6:00 AM",76
-nintendo,US,now 7-d,2026-12-24T23:00:00+00:00,"Dec 25, 2026 at 7:00 AM",78
-nintendo,US,now 7-d,2026-12-25T00:00:00+00:00,"Dec 25, 2026 at 8:00 AM",78
-nintendo,US,now 7-d,2026-12-25T01:00:00+00:00,"Dec 25, 2026 at 9:00 AM",78
-nintendo,US,now 7-d,2026-12-25T02:00:00+00:00,"Dec 25, 2026 at 10:00 AM",83
-nintendo,US,now 7-d,2026-12-25T03:00:00+00:00,"Dec 25, 2026 at 11:00 AM",87
-nintendo,US,now 7-d,2026-12-25T04:00:00+00:00,"Dec 25, 2026 at 12:00 PM",87
-nintendo,US,now 7-d,2026-12-25T05:00:00+00:00,"Dec 25, 2026 at 1:00 PM",94
-nintendo,US,now 7-d,2026-12-25T06:00:00+00:00,"Dec 25, 2026 at 2:00 PM",91
-nintendo,US,now 7-d,2026-12-25T07:00:00+00:00,"Dec 25, 2026 at 3:00 PM",100
-miami heat dancer collapse,US,now 7-d,2026-12-24T13:00:00+00:00,"Dec 24, 2026 at 9:00 PM",27
-miami heat dancer collapse,US,now 7-d,2026-12-24T14:00:00+00:00,"Dec 24, 2026 at 10:00 PM",25
-miami heat dancer collapse,US,now 7-d,2026-12-24T15:00:00+00:00,"Dec 24, 2026 at 11:00 PM",20
-miami heat dancer collapse,US,now 7-d,2026-12-24T16:00:00+00:00,"Dec 25, 2026 at 12:00 AM",23
-miami heat dancer collapse,US,now 7-d,2026-12-24T17:00:00+00:00,"Dec 25, 2026 at 1:00 AM",23
-miami heat dancer collapse,US,now 7-d,2026-12-24T18:00:00+00:00,"Dec 25, 2026 at 2:00 AM",14
-miami heat dancer collapse,US,now 7-d,2026-12-24T19:00:00+00:00,"Dec 25, 2026 at 3:00 AM",15
-miami heat dancer collapse,US,now 7-d,2026-12-24T20:00:00+00:00,"Dec 25, 2026 at 4:00 AM",11
-miami heat dancer collapse,US,now 7-d,2026-12-24T21:00:00+00:00,"Dec 25, 2026 at 5:00 AM",11
-miami heat dancer collapse,US,now 7-d,2026-12-24T23:00:00+00:00,"Dec 25, 2026 at 7:00 AM",9
-miami heat dancer collapse,US,now 7-d,2026-12-25T00:00:00+00:00,"Dec 25, 2026 at 8:00 AM",14
-miami heat dancer collapse,US,now 7-d,2026-12-25T01:00:00+00:00,"Dec 25, 2026 at 9:00 AM",12
-miami heat dancer collapse,US,now 7-d,2026-12-25T02:00:00+00:00,"Dec 25, 2026 at 10:00 AM",10
-miami heat dancer collapse,US,now 7-d,2026-12-25T03:00:00+00:00,"Dec 25, 2026 at 11:00 AM",15
-miami heat dancer collapse,US,now 7-d,2026-12-25T04:00:00+00:00,"Dec 25, 2026 at 12:00 PM",24
-miami heat dancer collapse,US,now 7-d,2026-12-25T05:00:00+00:00,"Dec 25, 2026 at 1:00 PM",100
-miami heat dancer collapse,US,now 7-d,2026-12-25T06:00:00+00:00,"Dec 25, 2026 at 2:00 PM",92
+anya taylor-joy,US,now 7-d,2026-12-19T06:00:00+00:00,"Dec 19, 2026 at 2:00 PM",81
+anya taylor-joy,US,now 7-d,2026-12-19T07:00:00+00:00,"Dec 19, 2026 at 3:00 PM",83
+anya taylor-joy,US,now 7-d,2026-12-19T08:00:00+00:00,"Dec 19, 2026 at 4:00 PM",86
+anya taylor-joy,US,now 7-d,2026-12-19T09:00:00+00:00,"Dec 19, 2026 at 5:00 PM",67
+anya taylor-joy,US,now 7-d,2026-12-19T10:00:00+00:00,"Dec 19, 2026 at 6:00 PM",56
+anya taylor-joy,US,now 7-d,2026-12-19T11:00:00+00:00,"Dec 19, 2026 at 7:00 PM",38
+anya taylor-joy,US,now 7-d,2026-12-19T12:00:00+00:00,"Dec 19, 2026 at 8:00 PM",35
+anya taylor-joy,US,now 7-d,2026-12-19T13:00:00+00:00,"Dec 19, 2026 at 9:00 PM",33
+anya taylor-joy,US,now 7-d,2026-12-19T14:00:00+00:00,"Dec 19, 2026 at 10:00 PM",35
+anya taylor-joy,US,now 7-d,2026-12-19T15:00:00+00:00,"Dec 19, 2026 at 11:00 PM",29
+anya taylor-joy,US,now 7-d,2026-12-19T16:00:00+00:00,"Dec 20, 2026 at 12:00 AM",28
+anya taylor-joy,US,now 7-d,2026-12-19T17:00:00+00:00,"Dec 20, 2026 at 1:00 AM",30
+anya taylor-joy,US,now 7-d,2026-12-19T18:00:00+00:00,"Dec 20, 2026 at 2:00 AM",27
+anya taylor-joy,US,now 7-d,2026-12-19T19:00:00+00:00,"Dec 20, 2026 at 3:00 AM",32
+anya taylor-joy,US,now 7-d,2026-12-19T20:00:00+00:00,"Dec 20, 2026 at 4:00 AM",27
+anya taylor-joy,US,now 7-d,2026-12-19T21:00:00+00:00,"Dec 20, 2026 at 5:00 AM",32
+anya taylor-joy,US,now 7-d,2026-12-19T22:00:00+00:00,"Dec 20, 2026 at 6:00 AM",34
+anya taylor-joy,US,now 7-d,2026-12-19T23:00:00+00:00,"Dec 20, 2026 at 7:00 AM",36
+anya taylor-joy,US,now 7-d,2026-12-20T00:00:00+00:00,"Dec 20, 2026 at 8:00 AM",35
+anya taylor-joy,US,now 7-d,2026-12-20T01:00:00+00:00,"Dec 20, 2026 at 9:00 AM",36
+anya taylor-joy,US,now 7-d,2026-12-20T02:00:00+00:00,"Dec 20, 2026 at 10:00 AM",40
+anya taylor-joy,US,now 7-d,2026-12-20T03:00:00+00:00,"Dec 20, 2026 at 11:00 AM",48
+anya taylor-joy,US,now 7-d,2026-12-20T04:00:00+00:00,"Dec 20, 2026 at 12:00 PM",51
+anya taylor-joy,US,now 7-d,2026-12-20T05:00:00+00:00,"Dec 20, 2026 at 1:00 PM",70
+anya taylor-joy,US,now 7-d,2026-12-20T06:00:00+00:00,"Dec 20, 2026 at 2:00 PM",92
+anya taylor-joy,US,now 7-d,2026-12-20T07:00:00+00:00,"Dec 20, 2026 at 3:00 PM",74
+anya taylor-joy,US,now 7-d,2026-12-20T08:00:00+00:00,"Dec 20, 2026 at 4:00 PM",75
+anya taylor-joy,US,now 7-d,2026-12-20T09:00:00+00:00,"Dec 20, 2026 at 5:00 PM",79
+anya taylor-joy,US,now 7-d,2026-12-20T10:00:00+00:00,"Dec 20, 2026 at 6:00 PM",80
+anya taylor-joy,US,now 7-d,2026-12-20T11:00:00+00:00,"Dec 20, 2026 at 7:00 PM",65
+anya taylor-joy,US,now 7-d,2026-12-20T12:00:00+00:00,"Dec 20, 2026 at 8:00 PM",56
+anya taylor-joy,US,now 7-d,2026-12-20T13:00:00+00:00,"Dec 20, 2026 at 9:00 PM",50
+anya taylor-joy,US,now 7-d,2026-12-20T14:00:00+00:00,"Dec 20, 2026 at 10:00 PM",44
+anya taylor-joy,US,now 7-d,2026-12-20T15:00:00+00:00,"Dec 20, 2026 at 11:00 PM",43
+anya taylor-joy,US,now 7-d,2026-12-20T16:00:00+00:00,"Dec 21, 2026 at 12:00 AM",38
+anya taylor-joy,US,now 7-d,2026-12-20T17:00:00+00:00,"Dec 21, 2026 at 1:00 AM",36
+anya taylor-joy,US,now 7-d,2026-12-20T18:00:00+00:00,"Dec 21, 2026 at 2:00 AM",37
+anya taylor-joy,US,now 7-d,2026-12-20T19:00:00+00:00,"Dec 21, 2026 at 3:00 AM",38
+anya taylor-joy,US,now 7-d,2026-12-20T20:00:00+00:00,"Dec 21, 2026 at 4:00 AM",33
+anya taylor-joy,US,now 7-d,2026-12-20T21:00:00+00:00,"Dec 21, 2026 at 5:00 AM",40
+anya taylor-joy,US,now 7-d,2026-12-20T22:00:00+00:00,"Dec 21, 2026 at 6:00 AM",38
+anya taylor-joy,US,now 7-d,2026-12-20T23:00:00+00:00,"Dec 21, 2026 at 7:00 AM",35
+anya taylor-joy,US,now 7-d,2026-12-21T00:00:00+00:00,"Dec 21, 2026 at 8:00 AM",35
+anya taylor-joy,US,now 7-d,2026-12-21T01:00:00+00:00,"Dec 21, 2026 at 9:00 AM",41
+anya taylor-joy,US,now 7-d,2026-12-21T02:00:00+00:00,"Dec 21, 2026 at 10:00 AM",44
+anya taylor-joy,US,now 7-d,2026-12-21T03:00:00+00:00,"Dec 21, 2026 at 11:00 AM",61
+anya taylor-joy,US,now 7-d,2026-12-21T04:00:00+00:00,"Dec 21, 2026 at 12:00 PM",55
+anya taylor-joy,US,now 7-d,2026-12-21T05:00:00+00:00,"Dec 21, 2026 at 1:00 PM",65
+anya taylor-joy,US,now 7-d,2026-12-21T06:00:00+00:00,"Dec 21, 2026 at 2:00 PM",63
+anya taylor-joy,US,now 7-d,2026-12-21T07:00:00+00:00,"Dec 21, 2026 at 3:00 PM",66
+anya taylor-joy,US,now 7-d,2026-12-21T08:00:00+00:00,"Dec 21, 2026 at 4:00 PM",53
+anya taylor-joy,US,now 7-d,2026-12-21T09:00:00+00:00,"Dec 21, 2026 at 5:00 PM",57
+anya taylor-joy,US,now 7-d,2026-12-21T10:00:00+00:00,"Dec 21, 2026 at 6:00 PM",50
+anya taylor-joy,US,now 7-d,2026-12-21T11:00:00+00:00,"Dec 21, 2026 at 7:00 PM",44
+anya taylor-joy,US,now 7-d,2026-12-21T12:00:00+00:00,"Dec 21, 2026 at 8:00 PM",42
+anya taylor-joy,US,now 7-d,2026-12-21T13:00:00+00:00,"Dec 21, 2026 at 9:00 PM",36
+anya taylor-joy,US,now 7-d,2026-12-21T14:00:00+00:00,"Dec 21, 2026 at 10:00 PM",32
+anya taylor-joy,US,now 7-d,2026-12-21T15:00:00+00:00,"Dec 21, 2026 at 11:00 PM",33
+anya taylor-joy,US,now 7-d,2026-12-21T16:00:00+00:00,"Dec 22, 2026 at 12:00 AM",30
+anya taylor-joy,US,now 7-d,2026-12-21T17:00:00+00:00,"Dec 22, 2026 at 1:00 AM",29
+anya taylor-joy,US,now 7-d,2026-12-21T18:00:00+00:00,"Dec 22, 2026 at 2:00 AM",30
+anya taylor-joy,US,now 7-d,2026-12-21T19:00:00+00:00,"Dec 22, 2026 at 3:00 AM",28
+anya taylor-joy,US,now 7-d,2026-12-21T20:00:00+00:00,"Dec 22, 2026 at 4:00 AM",24
+anya taylor-joy,US,now 7-d,2026-12-21T21:00:00+00:00,"Dec 22, 2026 at 5:00 AM",26
+anya taylor-joy,US,now 7-d,2026-12-21T22:00:00+00:00,"Dec 22, 2026 at 6:00 AM",30
+anya taylor-joy,US,now 7-d,2026-12-21T23:00:00+00:00,"Dec 22, 2026 at 7:00 AM",33
+anya taylor-joy,US,now 7-d,2026-12-22T00:00:00+00:00,"Dec 22, 2026 at 8:00 AM",34
+anya taylor-joy,US,now 7-d,2026-12-22T01:00:00+00:00,"Dec 22, 2026 at 9:00 AM",39
+anya taylor-joy,US,now 7-d,2026-12-22T02:00:00+00:00,"Dec 22, 2026 at 10:00 AM",43
+anya taylor-joy,US,now 7-d,2026-12-22T03:00:00+00:00,"Dec 22, 2026 at 11:00 AM",47
+anya taylor-joy,US,now 7-d,2026-12-22T04:00:00+00:00,"Dec 22, 2026 at 12:00 PM",51
+anya taylor-joy,US,now 7-d,2026-12-22T05:00:00+00:00,"Dec 22, 2026 at 1:00 PM",55
+anya taylor-joy,US,now 7-d,2026-12-22T06:00:00+00:00,"Dec 22, 2026 at 2:00 PM",64
+anya taylor-joy,US,now 7-d,2026-12-22T07:00:00+00:00,"Dec 22, 2026 at 3:00 PM",69
+anya taylor-joy,US,now 7-d,2026-12-22T08:00:00+00:00,"Dec 22, 2026 at 4:00 PM",58
+anya taylor-joy,US,now 7-d,2026-12-22T09:00:00+00:00,"Dec 22, 2026 at 5:00 PM",44
+anya taylor-joy,US,now 7-d,2026-12-22T10:00:00+00:00,"Dec 22, 2026 at 6:00 PM",47
+anya taylor-joy,US,now 7-d,2026-12-22T11:00:00+00:00,"Dec 22, 2026 at 7:00 PM",36
+anya taylor-joy,US,now 7-d,2026-12-22T12:00:00+00:00,"Dec 22, 2026 at 8:00 PM",31
+anya taylor-joy,US,now 7-d,2026-12-22T13:00:00+00:00,"Dec 22, 2026 at 9:00 PM",27
+anya taylor-joy,US,now 7-d,2026-12-22T14:00:00+00:00,"Dec 22, 2026 at 10:00 PM",26
+anya taylor-joy,US,now 7-d,2026-12-22T15:00:00+00:00,"Dec 22, 2026 at 11:00 PM",26
+anya taylor-joy,US,now 7-d,2026-12-22T16:00:00+00:00,"Dec 23, 2026 at 12:00 AM",24
+anya taylor-joy,US,now 7-d,2026-12-22T17:00:00+00:00,"Dec 23, 2026 at 1:00 AM",21
+anya taylor-joy,US,now 7-d,2026-12-22T18:00:00+00:00,"Dec 23, 2026 at 2:00 AM",23
+anya taylor-joy,US,now 7-d,2026-12-22T19:00:00+00:00,"Dec 23, 2026 at 3:00 AM",21
+anya taylor-joy,US,now 7-d,2026-12-22T20:00:00+00:00,"Dec 23, 2026 at 4:00 AM",23
+anya taylor-joy,US,now 7-d,2026-12-22T21:00:00+00:00,"Dec 23, 2026 at 5:00 AM",22
+anya taylor-joy,US,now 7-d,2026-12-22T22:00:00+00:00,"Dec 23, 2026 at 6:00 AM",27
+anya taylor-joy,US,now 7-d,2026-12-22T23:00:00+00:00,"Dec 23, 2026 at 7:00 AM",27
+anya taylor-joy,US,now 7-d,2026-12-23T00:00:00+00:00,"Dec 23, 2026 at 8:00 AM",31
+anya taylor-joy,US,now 7-d,2026-12-23T01:00:00+00:00,"Dec 23, 2026 at 9:00 AM",33
+anya taylor-joy,US,now 7-d,2026-12-23T02:00:00+00:00,"Dec 23, 2026 at 10:00 AM",36
+anya taylor-joy,US,now 7-d,2026-12-23T03:00:00+00:00,"Dec 23, 2026 at 11:00 AM",39
+anya taylor-joy,US,now 7-d,2026-12-23T04:00:00+00:00,"Dec 23, 2026 at 12:00 PM",48
+anya taylor-joy,US,now 7-d,2026-12-23T05:00:00+00:00,"Dec 23, 2026 at 1:00 PM",51
+anya taylor-joy,US,now 7-d,2026-12-23T06:00:00+00:00,"Dec 23, 2026 at 2:00 PM",52
+anya taylor-joy,US,now 7-d,2026-12-23T07:00:00+00:00,"Dec 23, 2026 at 3:00 PM",58
+anya taylor-joy,US,now 7-d,2026-12-23T08:00:00+00:00,"Dec 23, 2026 at 4:00 PM",55
+anya taylor-joy,US,now 7-d,2026-12-23T09:00:00+00:00,"Dec 23, 2026 at 5:00 PM",44
+anya taylor-joy,US,now 7-d,2026-12-23T10:00:00+00:00,"Dec 23, 2026 at 6:00 PM",37
+anya taylor-joy,US,now 7-d,2026-12-23T11:00:00+00:00,"Dec 23, 2026 at 7:00 PM",29
+anya taylor-joy,US,now 7-d,2026-12-23T12:00:00+00:00,"Dec 23, 2026 at 8:00 PM",39
+anya taylor-joy,US,now 7-d,2026-12-23T13:00:00+00:00,"Dec 23, 2026 at 9:00 PM",34
+anya taylor-joy,US,now 7-d,2026-12-23T14:00:00+00:00,"Dec 23, 2026 at 10:00 PM",27
+anya taylor-joy,US,now 7-d,2026-12-23T15:00:00+00:00,"Dec 23, 2026 at 11:00 PM",31
+anya taylor-joy,US,now 7-d,2026-12-23T16:00:00+00:00,"Dec 24, 2026 at 12:00 AM",26
+anya taylor-joy,US,now 7-d,2026-12-23T17:00:00+00:00,"Dec 24, 2026 at 1:00 AM",26
+anya taylor-joy,US,now 7-d,2026-12-23T18:00:00+00:00,"Dec 24, 2026 at 2:00 AM",23
+anya taylor-joy,US,now 7-d,2026-12-23T19:00:00+00:00,"Dec 24, 2026 at 3:00 AM",22
+anya taylor-joy,US,now 7-d,2026-12-23T20:00:00+00:00,"Dec 24, 2026 at 4:00 AM",24
+anya taylor-joy,US,now 7-d,2026-12-23T21:00:00+00:00,"Dec 24, 2026 at 5:00 AM",22
+anya taylor-joy,US,now 7-d,2026-12-23T22:00:00+00:00,"Dec 24, 2026 at 6:00 AM",25
+anya taylor-joy,US,now 7-d,2026-12-23T23:00:00+00:00,"Dec 24, 2026 at 7:00 AM",26
+anya taylor-joy,US,now 7-d,2026-12-24T00:00:00+00:00,"Dec 24, 2026 at 8:00 AM",27
+anya taylor-joy,US,now 7-d,2026-12-24T01:00:00+00:00,"Dec 24, 2026 at 9:00 AM",29
+anya taylor-joy,US,now 7-d,2026-12-24T02:00:00+00:00,"Dec 24, 2026 at 10:00 AM",33
+anya taylor-joy,US,now 7-d,2026-12-24T03:00:00+00:00,"Dec 24, 2026 at 11:00 AM",38
+anya taylor-joy,US,now 7-d,2026-12-24T04:00:00+00:00,"Dec 24, 2026 at 12:00 PM",40
+anya taylor-joy,US,now 7-d,2026-12-24T05:00:00+00:00,"Dec 24, 2026 at 1:00 PM",43
+anya taylor-joy,US,now 7-d,2026-12-24T06:00:00+00:00,"Dec 24, 2026 at 2:00 PM",44
+anya taylor-joy,US,now 7-d,2026-12-24T07:00:00+00:00,"Dec 24, 2026 at 3:00 PM",50
+anya taylor-joy,US,now 7-d,2026-12-24T08:00:00+00:00,"Dec 24, 2026 at 4:00 PM",52
+anya taylor-joy,US,now 7-d,2026-12-24T09:00:00+00:00,"Dec 24, 2026 at 5:00 PM",42
+anya taylor-joy,US,now 7-d,2026-12-24T10:00:00+00:00,"Dec 24, 2026 at 6:00 PM",35
+anya taylor-joy,US,now 7-d,2026-12-24T11:00:00+00:00,"Dec 24, 2026 at 7:00 PM",28
+anya taylor-joy,US,now 7-d,2026-12-24T12:00:00+00:00,"Dec 24, 2026 at 8:00 PM",20
+anya taylor-joy,US,now 7-d,2026-12-24T13:00:00+00:00,"Dec 24, 2026 at 9:00 PM",22
+anya taylor-joy,US,now 7-d,2026-12-24T14:00:00+00:00,"Dec 24, 2026 at 10:00 PM",22
+anya taylor-joy,US,now 7-d,2026-12-24T15:00:00+00:00,"Dec 24, 2026 at 11:00 PM",20
+anya taylor-joy,US,now 7-d,2026-12-24T16:00:00+00:00,"Dec 25, 2026 at 12:00 AM",21
+anya taylor-joy,US,now 7-d,2026-12-24T17:00:00+00:00,"Dec 25, 2026 at 1:00 AM",19
+anya taylor-joy,US,now 7-d,2026-12-24T18:00:00+00:00,"Dec 25, 2026 at 2:00 AM",25
+anya taylor-joy,US,now 7-d,2026-12-24T19:00:00+00:00,"Dec 25, 2026 at 3:00 AM",21
+anya taylor-joy,US,now 7-d,2026-12-24T20:00:00+00:00,"Dec 25, 2026 at 4:00 AM",21
+anya taylor-joy,US,now 7-d,2026-12-24T21:00:00+00:00,"Dec 25, 2026 at 5:00 AM",23
+anya taylor-joy,US,now 7-d,2026-12-24T22:00:00+00:00,"Dec 25, 2026 at 6:00 AM",24
+anya taylor-joy,US,now 7-d,2026-12-24T23:00:00+00:00,"Dec 25, 2026 at 7:00 AM",23
+anya taylor-joy,US,now 7-d,2026-12-25T00:00:00+00:00,"Dec 25, 2026 at 8:00 AM",26
+anya taylor-joy,US,now 7-d,2026-12-25T01:00:00+00:00,"Dec 25, 2026 at 9:00 AM",24
+anya taylor-joy,US,now 7-d,2026-12-25T02:00:00+00:00,"Dec 25, 2026 at 10:00 AM",29
+anya taylor-joy,US,now 7-d,2026-12-25T03:00:00+00:00,"Dec 25, 2026 at 11:00 AM",32
+anya taylor-joy,US,now 7-d,2026-12-25T04:00:00+00:00,"Dec 25, 2026 at 12:00 PM",38
+anya taylor-joy,US,now 7-d,2026-12-25T05:00:00+00:00,"Dec 25, 2026 at 1:00 PM",41
+anya taylor-joy,US,now 7-d,2026-12-25T06:00:00+00:00,"Dec 25, 2026 at 2:00 PM",39
+anya taylor-joy,US,now 7-d,2026-12-25T07:00:00+00:00,"Dec 25, 2026 at 3:00 PM",46
+anya taylor-joy,US,now 7-d,2026-12-25T08:00:00+00:00,"Dec 25, 2026 at 4:00 PM",44
+anya taylor-joy,US,now 7-d,2026-12-25T09:00:00+00:00,"Dec 25, 2026 at 5:00 PM",39
+anya taylor-joy,US,now 7-d,2026-12-25T10:00:00+00:00,"Dec 25, 2026 at 6:00 PM",36
+anya taylor-joy,US,now 7-d,2026-12-25T11:00:00+00:00,"Dec 25, 2026 at 7:00 PM",27
+anya taylor-joy,US,now 7-d,2026-12-25T12:00:00+00:00,"Dec 25, 2026 at 8:00 PM",22
+anya taylor-joy,US,now 7-d,2026-12-25T13:00:00+00:00,"Dec 25, 2026 at 9:00 PM",19
+anya taylor-joy,US,now 7-d,2026-12-25T14:00:00+00:00,"Dec 25, 2026 at 10:00 PM",18
+anya taylor-joy,US,now 7-d,2026-12-25T15:00:00+00:00,"Dec 25, 2026 at 11:00 PM",18
+anya taylor-joy,US,now 7-d,2026-12-25T16:00:00+00:00,"Dec 26, 2026 at 12:00 AM",18
+anya taylor-joy,US,now 7-d,2026-12-25T17:00:00+00:00,"Dec 26, 2026 at 1:00 AM",16
+anya taylor-joy,US,now 7-d,2026-12-25T18:00:00+00:00,"Dec 26, 2026 at 2:00 AM",16
+anya taylor-joy,US,now 7-d,2026-12-25T19:00:00+00:00,"Dec 26, 2026 at 3:00 AM",16
+anya taylor-joy,US,now 7-d,2026-12-25T20:00:00+00:00,"Dec 26, 2026 at 4:00 AM",18
+anya taylor-joy,US,now 7-d,2026-12-25T21:00:00+00:00,"Dec 26, 2026 at 5:00 AM",18
+anya taylor-joy,US,now 7-d,2026-12-25T22:00:00+00:00,"Dec 26, 2026 at 6:00 AM",20
+anya taylor-joy,US,now 7-d,2026-12-25T23:00:00+00:00,"Dec 26, 2026 at 7:00 AM",23
+anya taylor-joy,US,now 7-d,2026-12-26T00:00:00+00:00,"Dec 26, 2026 at 8:00 AM",22
+anya taylor-joy,US,now 7-d,2026-12-26T01:00:00+00:00,"Dec 26, 2026 at 9:00 AM",24
+anya taylor-joy,US,now 7-d,2026-12-26T02:00:00+00:00,"Dec 26, 2026 at 10:00 AM",26
+anya taylor-joy,US,now 7-d,2026-12-26T03:00:00+00:00,"Dec 26, 2026 at 11:00 AM",31
+anya taylor-joy,US,now 7-d,2026-12-26T04:00:00+00:00,"Dec 26, 2026 at 12:00 PM",44
+anya taylor-joy,US,now 7-d,2026-12-26T05:00:00+00:00,"Dec 26, 2026 at 1:00 PM",100
+anya taylor-joy,US,now 7-d,2026-12-26T06:00:00+00:00,"Dec 26, 2026 at 2:00 PM",45
+masked singer,US,now 7-d,2026-12-19T06:00:00+00:00,"Dec 19, 2026 at 2:00 PM",2
+masked singer,US,now 7-d,2026-12-19T07:00:00+00:00,"Dec 19, 2026 at 3:00 PM",2
+masked singer,US,now 7-d,2026-12-19T08:00:00+00:00,"Dec 19, 2026 at 4:00 PM",2
+masked singer,US,now 7-d,2026-12-19T09:00:00+00:00,"Dec 19, 2026 at 5:00 PM",2
+masked singer,US,now 7-d,2026-12-19T10:00:00+00:00,"Dec 19, 2026 at 6:00 PM",2
+masked singer,US,now 7-d,2026-12-19T11:00:00+00:00,"Dec 19, 2026 at 7:00 PM",2
+masked singer,US,now 7-d,2026-12-19T12:00:00+00:00,"Dec 19, 2026 at 8:00 PM",2
+masked singer,US,now 7-d,2026-12-19T13:00:00+00:00,"Dec 19, 2026 at 9:00 PM",2
+masked singer,US,now 7-d,2026-12-19T14:00:00+00:00,"Dec 19, 2026 at 10:00 PM",1
+masked singer,US,now 7-d,2026-12-19T15:00:00+00:00,"Dec 19, 2026 at 11:00 PM",2
+masked singer,US,now 7-d,2026-12-19T16:00:00+00:00,"Dec 20, 2026 at 12:00 AM",2
+masked singer,US,now 7-d,2026-12-19T17:00:00+00:00,"Dec 20, 2026 at 1:00 AM",1
+masked singer,US,now 7-d,2026-12-19T18:00:00+00:00,"Dec 20, 2026 at 2:00 AM",1
+masked singer,US,now 7-d,2026-12-19T19:00:00+00:00,"Dec 20, 2026 at 3:00 AM",2
+masked singer,US,now 7-d,2026-12-19T20:00:00+00:00,"Dec 20, 2026 at 4:00 AM",1
+masked singer,US,now 7-d,2026-12-19T21:00:00+00:00,"Dec 20, 2026 at 5:00 AM",2
+masked singer,US,now 7-d,2026-12-19T22:00:00+00:00,"Dec 20, 2026 at 6:00 AM",3
+masked singer,US,now 7-d,2026-12-19T23:00:00+00:00,"Dec 20, 2026 at 7:00 AM",4
+masked singer,US,now 7-d,2026-12-20T00:00:00+00:00,"Dec 20, 2026 at 8:00 AM",2
+masked singer,US,now 7-d,2026-12-20T01:00:00+00:00,"Dec 20, 2026 at 9:00 AM",2
+masked singer,US,now 7-d,2026-12-20T02:00:00+00:00,"Dec 20, 2026 at 10:00 AM",3
+masked singer,US,now 7-d,2026-12-20T03:00:00+00:00,"Dec 20, 2026 at 11:00 AM",3
+masked singer,US,now 7-d,2026-12-20T04:00:00+00:00,"Dec 20, 2026 at 12:00 PM",3
+masked singer,US,now 7-d,2026-12-20T05:00:00+00:00,"Dec 20, 2026 at 1:00 PM",3
+masked singer,US,now 7-d,2026-12-20T06:00:00+00:00,"Dec 20, 2026 at 2:00 PM",3
+masked singer,US,now 7-d,2026-12-20T07:00:00+00:00,"Dec 20, 2026 at 3:00 PM",3
+masked singer,US,now 7-d,2026-12-20T08:00:00+00:00,"Dec 20, 2026 at 4:00 PM",1
+masked singer,US,now 7-d,2026-12-20T09:00:00+00:00,"Dec 20, 2026 at 5:00 PM",2
+masked singer,US,now 7-d,2026-12-20T11:00:00+00:00,"Dec 20, 2026 at 7:00 PM",2
+masked singer,US,now 7-d,2026-12-20T12:00:00+00:00,"Dec 20, 2026 at 8:00 PM",2
+masked singer,US,now 7-d,2026-12-20T13:00:00+00:00,"Dec 20, 2026 at 9:00 PM",2
+masked singer,US,now 7-d,2026-12-20T14:00:00+00:00,"Dec 20, 2026 at 10:00 PM",2
+masked singer,US,now 7-d,2026-12-20T15:00:00+00:00,"Dec 20, 2026 at 11:00 PM",2
+masked singer,US,now 7-d,2026-12-20T16:00:00+00:00,"Dec 21, 2026 at 12:00 AM",2
+masked singer,US,now 7-d,2026-12-20T17:00:00+00:00,"Dec 21, 2026 at 1:00 AM",2
+masked singer,US,now 7-d,2026-12-20T18:00:00+00:00,"Dec 21, 2026 at 2:00 AM",3
+masked singer,US,now 7-d,2026-12-20T19:00:00+00:00,"Dec 21, 2026 at 3:00 AM",2
+masked singer,US,now 7-d,2026-12-20T20:00:00+00:00,"Dec 21, 2026 at 4:00 AM",2
+masked singer,US,now 7-d,2026-12-20T21:00:00+00:00,"Dec 21, 2026 at 5:00 AM",2
+masked singer,US,now 7-d,2026-12-20T22:00:00+00:00,"Dec 21, 2026 at 6:00 AM",2
+masked singer,US,now 7-d,2026-12-20T23:00:00+00:00,"Dec 21, 2026 at 7:00 AM",2
+masked singer,US,now 7-d,2026-12-21T00:00:00+00:00,"Dec 21, 2026 at 8:00 AM",2
+masked singer,US,now 7-d,2026-12-21T01:00:00+00:00,"Dec 21, 2026 at 9:00 AM",2
+masked singer,US,now 7-d,2026-12-21T02:00:00+00:00,"Dec 21, 2026 at 10:00 AM",3
+masked singer,US,now 7-d,2026-12-21T03:00:00+00:00,"Dec 21, 2026 at 11:00 AM",3
+masked singer,US,now 7-d,2026-12-21T04:00:00+00:00,"Dec 21, 2026 at 12:00 PM",2
+masked singer,US,now 7-d,2026-12-21T05:00:00+00:00,"Dec 21, 2026 at 1:00 PM",3
+masked singer,US,now 7-d,2026-12-21T06:00:00+00:00,"Dec 21, 2026 at 2:00 PM",2
+masked singer,US,now 7-d,2026-12-21T07:00:00+00:00,"Dec 21, 2026 at 3:00 PM",2
+masked singer,US,now 7-d,2026-12-21T08:00:00+00:00,"Dec 21, 2026 at 4:00 PM",2
+masked singer,US,now 7-d,2026-12-21T11:00:00+00:00,"Dec 21, 2026 at 7:00 PM",1
+masked singer,US,now 7-d,2026-12-21T12:00:00+00:00,"Dec 21, 2026 at 8:00 PM",1
+masked singer,US,now 7-d,2026-12-21T13:00:00+00:00,"Dec 21, 2026 at 9:00 PM",1
+masked singer,US,now 7-d,2026-12-21T14:00:00+00:00,"Dec 21, 2026 at 10:00 PM",1
+masked singer,US,now 7-d,2026-12-21T15:00:00+00:00,"Dec 21, 2026 at 11:00 PM",1
+masked singer,US,now 7-d,2026-12-21T16:00:00+00:00,"Dec 22, 2026 at 12:00 AM",1
+masked singer,US,now 7-d,2026-12-21T17:00:00+00:00,"Dec 22, 2026 at 1:00 AM",1
+masked singer,US,now 7-d,2026-12-21T18:00:00+00:00,"Dec 22, 2026 at 2:00 AM",1
+masked singer,US,now 7-d,2026-12-21T19:00:00+00:00,"Dec 22, 2026 at 3:00 AM",2
+masked singer,US,now 7-d,2026-12-21T20:00:00+00:00,"Dec 22, 2026 at 4:00 AM",1
+masked singer,US,now 7-d,2026-12-21T21:00:00+00:00,"Dec 22, 2026 at 5:00 AM",2
+masked singer,US,now 7-d,2026-12-21T22:00:00+00:00,"Dec 22, 2026 at 6:00 AM",2
+masked singer,US,now 7-d,2026-12-21T23:00:00+00:00,"Dec 22, 2026 at 7:00 AM",2
+masked singer,US,now 7-d,2026-12-22T00:00:00+00:00,"Dec 22, 2026 at 8:00 AM",3
+masked singer,US,now 7-d,2026-12-22T01:00:00+00:00,"Dec 22, 2026 at 9:00 AM",3
+masked singer,US,now 7-d,2026-12-22T02:00:00+00:00,"Dec 22, 2026 at 10:00 AM",2
+masked singer,US,now 7-d,2026-12-22T03:00:00+00:00,"Dec 22, 2026 at 11:00 AM",3
+masked singer,US,now 7-d,2026-12-22T04:00:00+00:00,"Dec 22, 2026 at 12:00 PM",3
+masked singer,US,now 7-d,2026-12-22T05:00:00+00:00,"Dec 22, 2026 at 1:00 PM",2
+masked singer,US,now 7-d,2026-12-22T06:00:00+00:00,"Dec 22, 2026 at 2:00 PM",3
+masked singer,US,now 7-d,2026-12-22T07:00:00+00:00,"Dec 22, 2026 at 3:00 PM",2
+masked singer,US,now 7-d,2026-12-22T08:00:00+00:00,"Dec 22, 2026 at 4:00 PM",2
+masked singer,US,now 7-d,2026-12-22T11:00:00+00:00,"Dec 22, 2026 at 7:00 PM",1
+masked singer,US,now 7-d,2026-12-22T12:00:00+00:00,"Dec 22, 2026 at 8:00 PM",1
+masked singer,US,now 7-d,2026-12-22T13:00:00+00:00,"Dec 22, 2026 at 9:00 PM",1
+masked singer,US,now 7-d,2026-12-22T14:00:00+00:00,"Dec 22, 2026 at 10:00 PM",1
+masked singer,US,now 7-d,2026-12-22T15:00:00+00:00,"Dec 22, 2026 at 11:00 PM",1
+masked singer,US,now 7-d,2026-12-22T16:00:00+00:00,"Dec 23, 2026 at 12:00 AM",1
+masked singer,US,now 7-d,2026-12-22T17:00:00+00:00,"Dec 23, 2026 at 1:00 AM",1
+masked singer,US,now 7-d,2026-12-22T18:00:00+00:00,"Dec 23, 2026 at 2:00 AM",1
+masked singer,US,now 7-d,2026-12-22T19:00:00+00:00,"Dec 23, 2026 at 3:00 AM",1
+masked singer,US,now 7-d,2026-12-22T20:00:00+00:00,"Dec 23, 2026 at 4:00 AM",1
+masked singer,US,now 7-d,2026-12-22T21:00:00+00:00,"Dec 23, 2026 at 5:00 AM",1
+masked singer,US,now 7-d,2026-12-22T22:00:00+00:00,"Dec 23, 2026 at 6:00 AM",2
+masked singer,US,now 7-d,2026-12-22T23:00:00+00:00,"Dec 23, 2026 at 7:00 AM",2
+masked singer,US,now 7-d,2026-12-23T00:00:00+00:00,"Dec 23, 2026 at 8:00 AM",3
+masked singer,US,now 7-d,2026-12-23T01:00:00+00:00,"Dec 23, 2026 at 9:00 AM",2
+masked singer,US,now 7-d,2026-12-23T02:00:00+00:00,"Dec 23, 2026 at 10:00 AM",3
+masked singer,US,now 7-d,2026-12-23T03:00:00+00:00,"Dec 23, 2026 at 11:00 AM",3
+masked singer,US,now 7-d,2026-12-23T04:00:00+00:00,"Dec 23, 2026 at 12:00 PM",2
+masked singer,US,now 7-d,2026-12-23T05:00:00+00:00,"Dec 23, 2026 at 1:00 PM",3
+masked singer,US,now 7-d,2026-12-23T06:00:00+00:00,"Dec 23, 2026 at 2:00 PM",3
+masked singer,US,now 7-d,2026-12-23T07:00:00+00:00,"Dec 23, 2026 at 3:00 PM",2
+masked singer,US,now 7-d,2026-12-23T08:00:00+00:00,"Dec 23, 2026 at 4:00 PM",2
+masked singer,US,now 7-d,2026-12-23T09:00:00+00:00,"Dec 23, 2026 at 5:00 PM",2
+masked singer,US,now 7-d,2026-12-23T11:00:00+00:00,"Dec 23, 2026 at 7:00 PM",1
+masked singer,US,now 7-d,2026-12-23T12:00:00+00:00,"Dec 23, 2026 at 8:00 PM",1
+masked singer,US,now 7-d,2026-12-23T13:00:00+00:00,"Dec 23, 2026 at 9:00 PM",2
+masked singer,US,now 7-d,2026-12-23T14:00:00+00:00,"Dec 23, 2026 at 10:00 PM",1
+masked singer,US,now 7-d,2026-12-23T15:00:00+00:00,"Dec 23, 2026 at 11:00 PM",1
+masked singer,US,now 7-d,2026-12-23T16:00:00+00:00,"Dec 24, 2026 at 12:00 AM",1
+masked singer,US,now 7-d,2026-12-23T17:00:00+00:00,"Dec 24, 2026 at 1:00 AM",1
+masked singer,US,now 7-d,2026-12-23T18:00:00+00:00,"Dec 24, 2026 at 2:00 AM",2
+masked singer,US,now 7-d,2026-12-23T19:00:00+00:00,"Dec 24, 2026 at 3:00 AM",2
+masked singer,US,now 7-d,2026-12-23T20:00:00+00:00,"Dec 24, 2026 at 4:00 AM",2
+masked singer,US,now 7-d,2026-12-23T21:00:00+00:00,"Dec 24, 2026 at 5:00 AM",2
+masked singer,US,now 7-d,2026-12-23T22:00:00+00:00,"Dec 24, 2026 at 6:00 AM",2
+masked singer,US,now 7-d,2026-12-23T23:00:00+00:00,"Dec 24, 2026 at 7:00 AM",3
+masked singer,US,now 7-d,2026-12-24T00:00:00+00:00,"Dec 24, 2026 at 8:00 AM",2
+masked singer,US,now 7-d,2026-12-24T01:00:00+00:00,"Dec 24, 2026 at 9:00 AM",3
+masked singer,US,now 7-d,2026-12-24T02:00:00+00:00,"Dec 24, 2026 at 10:00 AM",3
+masked singer,US,now 7-d,2026-12-24T03:00:00+00:00,"Dec 24, 2026 at 11:00 AM",3
+masked singer,US,now 7-d,2026-12-24T04:00:00+00:00,"Dec 24, 2026 at 12:00 PM",2
+masked singer,US,now 7-d,2026-12-24T05:00:00+00:00,"Dec 24, 2026 at 1:00 PM",3
+masked singer,US,now 7-d,2026-12-24T06:00:00+00:00,"Dec 24, 2026 at 2:00 PM",2
+masked singer,US,now 7-d,2026-12-24T07:00:00+00:00,"Dec 24, 2026 at 3:00 PM",3
+masked singer,US,now 7-d,2026-12-24T08:00:00+00:00,"Dec 24, 2026 at 4:00 PM",2
+masked singer,US,now 7-d,2026-12-24T09:00:00+00:00,"Dec 24, 2026 at 5:00 PM",2
+masked singer,US,now 7-d,2026-12-24T11:00:00+00:00,"Dec 24, 2026 at 7:00 PM",2
+masked singer,US,now 7-d,2026-12-24T12:00:00+00:00,"Dec 24, 2026 at 8:00 PM",1
+masked singer,US,now 7-d,2026-12-24T13:00:00+00:00,"Dec 24, 2026 at 9:00 PM",1
+masked singer,US,now 7-d,2026-12-24T14:00:00+00:00,"Dec 24, 2026 at 10:00 PM",1
+masked singer,US,now 7-d,2026-12-24T15:00:00+00:00,"Dec 24, 2026 at 11:00 PM",1
+masked singer,US,now 7-d,2026-12-24T16:00:00+00:00,"Dec 25, 2026 at 12:00 AM",1
+masked singer,US,now 7-d,2026-12-24T17:00:00+00:00,"Dec 25, 2026 at 1:00 AM",2
+masked singer,US,now 7-d,2026-12-24T18:00:00+00:00,"Dec 25, 2026 at 2:00 AM",2
+masked singer,US,now 7-d,2026-12-24T19:00:00+00:00,"Dec 25, 2026 at 3:00 AM",1
+masked singer,US,now 7-d,2026-12-24T20:00:00+00:00,"Dec 25, 2026 at 4:00 AM",2
+masked singer,US,now 7-d,2026-12-24T21:00:00+00:00,"Dec 25, 2026 at 5:00 AM",2
+masked singer,US,now 7-d,2026-12-24T22:00:00+00:00,"Dec 25, 2026 at 6:00 AM",1
+masked singer,US,now 7-d,2026-12-24T23:00:00+00:00,"Dec 25, 2026 at 7:00 AM",2
+masked singer,US,now 7-d,2026-12-25T00:00:00+00:00,"Dec 25, 2026 at 8:00 AM",2
+masked singer,US,now 7-d,2026-12-25T01:00:00+00:00,"Dec 25, 2026 at 9:00 AM",2
+masked singer,US,now 7-d,2026-12-25T02:00:00+00:00,"Dec 25, 2026 at 10:00 AM",2
+masked singer,US,now 7-d,2026-12-25T03:00:00+00:00,"Dec 25, 2026 at 11:00 AM",2
+masked singer,US,now 7-d,2026-12-25T04:00:00+00:00,"Dec 25, 2026 at 12:00 PM",2
+masked singer,US,now 7-d,2026-12-25T05:00:00+00:00,"Dec 25, 2026 at 1:00 PM",2
+masked singer,US,now 7-d,2026-12-25T06:00:00+00:00,"Dec 25, 2026 at 2:00 PM",2
+masked singer,US,now 7-d,2026-12-25T07:00:00+00:00,"Dec 25, 2026 at 3:00 PM",2
+masked singer,US,now 7-d,2026-12-25T08:00:00+00:00,"Dec 25, 2026 at 4:00 PM",1
+masked singer,US,now 7-d,2026-12-25T11:00:00+00:00,"Dec 25, 2026 at 7:00 PM",1
+masked singer,US,now 7-d,2026-12-25T12:00:00+00:00,"Dec 25, 2026 at 8:00 PM",1
+masked singer,US,now 7-d,2026-12-25T13:00:00+00:00,"Dec 25, 2026 at 9:00 PM",1
+masked singer,US,now 7-d,2026-12-25T14:00:00+00:00,"Dec 25, 2026 at 10:00 PM",1
+masked singer,US,now 7-d,2026-12-25T15:00:00+00:00,"Dec 25, 2026 at 11:00 PM",1
+masked singer,US,now 7-d,2026-12-25T16:00:00+00:00,"Dec 26, 2026 at 12:00 AM",2
+masked singer,US,now 7-d,2026-12-25T17:00:00+00:00,"Dec 26, 2026 at 1:00 AM",1
+masked singer,US,now 7-d,2026-12-25T18:00:00+00:00,"Dec 26, 2026 at 2:00 AM",1
+masked singer,US,now 7-d,2026-12-25T19:00:00+00:00,"Dec 26, 2026 at 3:00 AM",1
+masked singer,US,now 7-d,2026-12-25T20:00:00+00:00,"Dec 26, 2026 at 4:00 AM",1
+masked singer,US,now 7-d,2026-12-25T21:00:00+00:00,"Dec 26, 2026 at 5:00 AM",1
+masked singer,US,now 7-d,2026-12-25T22:00:00+00:00,"Dec 26, 2026 at 6:00 AM",1
+masked singer,US,now 7-d,2026-12-25T23:00:00+00:00,"Dec 26, 2026 at 7:00 AM",2
+masked singer,US,now 7-d,2026-12-26T00:00:00+00:00,"Dec 26, 2026 at 8:00 AM",2
+masked singer,US,now 7-d,2026-12-26T01:00:00+00:00,"Dec 26, 2026 at 9:00 AM",2
+masked singer,US,now 7-d,2026-12-26T02:00:00+00:00,"Dec 26, 2026 at 10:00 AM",2
+masked singer,US,now 7-d,2026-12-26T03:00:00+00:00,"Dec 26, 2026 at 11:00 AM",2
+masked singer,US,now 7-d,2026-12-26T04:00:00+00:00,"Dec 26, 2026 at 12:00 PM",100
+masked singer,US,now 7-d,2026-12-26T05:00:00+00:00,"Dec 26, 2026 at 1:00 PM",16
+masked singer,US,now 7-d,2026-12-26T06:00:00+00:00,"Dec 26, 2026 at 2:00 PM",5
+julian strawther,US,now 7-d,2026-12-20T03:00:00+00:00,"Dec 20, 2026 at 11:00 AM",6
+julian strawther,US,now 7-d,2026-12-20T04:00:00+00:00,"Dec 20, 2026 at 12:00 PM",6
+julian strawther,US,now 7-d,2026-12-22T04:00:00+00:00,"Dec 22, 2026 at 12:00 PM",11
+julian strawther,US,now 7-d,2026-12-22T05:00:00+00:00,"Dec 22, 2026 at 1:00 PM",22
+julian strawther,US,now 7-d,2026-12-22T06:00:00+00:00,"Dec 22, 2026 at 2:00 PM",14
+julian strawther,US,now 7-d,2026-12-24T03:00:00+00:00,"Dec 24, 2026 at 11:00 AM",16
+julian strawther,US,now 7-d,2026-12-24T04:00:00+00:00,"Dec 24, 2026 at 12:00 PM",9
+julian strawther,US,now 7-d,2026-12-24T05:00:00+00:00,"Dec 24, 2026 at 1:00 PM",24
+julian strawther,US,now 7-d,2026-12-25T21:00:00+00:00,"Dec 26, 2026 at 5:00 AM",5
+julian strawther,US,now 7-d,2026-12-26T01:00:00+00:00,"Dec 26, 2026 at 9:00 AM",10
+julian strawther,US,now 7-d,2026-12-26T02:00:00+00:00,"Dec 26, 2026 at 10:00 AM",10
+julian strawther,US,now 7-d,2026-12-26T03:00:00+00:00,"Dec 26, 2026 at 11:00 AM",43
+julian strawther,US,now 7-d,2026-12-26T04:00:00+00:00,"Dec 26, 2026 at 12:00 PM",33
+julian strawther,US,now 7-d,2026-12-26T05:00:00+00:00,"Dec 26, 2026 at 1:00 PM",100
+julian strawther,US,now 7-d,2026-12-26T06:00:00+00:00,"Dec 26, 2026 at 2:00 PM",43
+warriors game today,US,now 7-d,2026-12-19T17:00:00+00:00,"Dec 20, 2026 at 1:00 AM",4
+warriors game today,US,now 7-d,2026-12-19T19:00:00+00:00,"Dec 20, 2026 at 3:00 AM",4
+warriors game today,US,now 7-d,2026-12-19T20:00:00+00:00,"Dec 20, 2026 at 4:00 AM",4
+warriors game today,US,now 7-d,2026-12-19T21:00:00+00:00,"Dec 20, 2026 at 5:00 AM",3
+warriors game today,US,now 7-d,2026-12-19T22:00:00+00:00,"Dec 20, 2026 at 6:00 AM",4
+warriors game today,US,now 7-d,2026-12-19T23:00:00+00:00,"Dec 20, 2026 at 7:00 AM",6
+warriors game today,US,now 7-d,2026-12-20T01:00:00+00:00,"Dec 20, 2026 at 9:00 AM",7
+warriors game today,US,now 7-d,2026-12-20T02:00:00+00:00,"Dec 20, 2026 at 10:00 AM",3
+warriors game today,US,now 7-d,2026-12-20T03:00:00+00:00,"Dec 20, 2026 at 11:00 AM",5
+warriors game today,US,now 7-d,2026-12-20T04:00:00+00:00,"Dec 20, 2026 at 12:00 PM",6
+warriors game today,US,now 7-d,2026-12-20T16:00:00+00:00,"Dec 21, 2026 at 12:00 AM",7
+warriors game today,US,now 7-d,2026-12-20T17:00:00+00:00,"Dec 21, 2026 at 1:00 AM",8
+warriors game today,US,now 7-d,2026-12-20T18:00:00+00:00,"Dec 21, 2026 at 2:00 AM",7
+warriors game today,US,now 7-d,2026-12-20T19:00:00+00:00,"Dec 21, 2026 at 3:00 AM",9
+warriors game today,US,now 7-d,2026-12-20T20:00:00+00:00,"Dec 21, 2026 at 4:00 AM",8
+warriors game today,US,now 7-d,2026-12-20T21:00:00+00:00,"Dec 21, 2026 at 5:00 AM",9
+warriors game today,US,now 7-d,2026-12-20T22:00:00+00:00,"Dec 21, 2026 at 6:00 AM",8
+warriors game today,US,now 7-d,2026-12-20T23:00:00+00:00,"Dec 21, 2026 at 7:00 AM",15
+warriors game today,US,now 7-d,2026-12-21T00:00:00+00:00,"Dec 21, 2026 at 8:00 AM",22
+warriors game today,US,now 7-d,2026-12-21T01:00:00+00:00,"Dec 21, 2026 at 9:00 AM",29
+warriors game today,US,now 7-d,2026-12-21T02:00:00+00:00,"Dec 21, 2026 at 10:00 AM",21
+warriors game today,US,now 7-d,2026-12-21T03:00:00+00:00,"Dec 21, 2026 at 11:00 AM",38
+warriors game today,US,now 7-d,2026-12-21T04:00:00+00:00,"Dec 21, 2026 at 12:00 PM",27
+warriors game today,US,now 7-d,2026-12-21T05:00:00+00:00,"Dec 21, 2026 at 1:00 PM",15
+warriors game today,US,now 7-d,2026-12-21T06:00:00+00:00,"Dec 21, 2026 at 2:00 PM",14
+warriors game today,US,now 7-d,2026-12-21T07:00:00+00:00,"Dec 21, 2026 at 3:00 PM",24
+warriors game today,US,now 7-d,2026-12-21T17:00:00+00:00,"Dec 22, 2026 at 1:00 AM",4
+warriors game today,US,now 7-d,2026-12-21T22:00:00+00:00,"Dec 22, 2026 at 6:00 AM",5
+warriors game today,US,now 7-d,2026-12-21T23:00:00+00:00,"Dec 22, 2026 at 7:00 AM",3
+warriors game today,US,now 7-d,2026-12-22T00:00:00+00:00,"Dec 22, 2026 at 8:00 AM",5
+warriors game today,US,now 7-d,2026-12-22T01:00:00+00:00,"Dec 22, 2026 at 9:00 AM",7
+warriors game today,US,now 7-d,2026-12-22T02:00:00+00:00,"Dec 22, 2026 at 10:00 AM",8
+warriors game today,US,now 7-d,2026-12-22T03:00:00+00:00,"Dec 22, 2026 at 11:00 AM",6
+warriors game today,US,now 7-d,2026-12-22T14:00:00+00:00,"Dec 22, 2026 at 10:00 PM",5
+warriors game today,US,now 7-d,2026-12-22T17:00:00+00:00,"Dec 23, 2026 at 1:00 AM",6
+warriors game today,US,now 7-d,2026-12-22T18:00:00+00:00,"Dec 23, 2026 at 2:00 AM",5
+warriors game today,US,now 7-d,2026-12-22T19:00:00+00:00,"Dec 23, 2026 at 3:00 AM",5
+warriors game today,US,now 7-d,2026-12-22T20:00:00+00:00,"Dec 23, 2026 at 4:00 AM",8
+warriors game today,US,now 7-d,2026-12-22T21:00:00+00:00,"Dec 23, 2026 at 5:00 AM",9
+warriors game today,US,now 7-d,2026-12-22T22:00:00+00:00,"Dec 23, 2026 at 6:00 AM",14
+warriors game today,US,now 7-d,2026-12-22T23:00:00+00:00,"Dec 23, 2026 at 7:00 AM",16
+warriors game today,US,now 7-d,2026-12-23T00:00:00+00:00,"Dec 23, 2026 at 8:00 AM",17
+warriors game today,US,now 7-d,2026-12-23T01:00:00+00:00,"Dec 23, 2026 at 9:00 AM",26
+warriors game today,US,now 7-d,2026-12-23T02:00:00+00:00,"Dec 23, 2026 at 10:00 AM",25
+warriors game today,US,now 7-d,2026-12-23T03:00:00+00:00,"Dec 23, 2026 at 11:00 AM",50
+warriors game today,US,now 7-d,2026-12-23T04:00:00+00:00,"Dec 23, 2026 at 12:00 PM",53
+warriors game today,US,now 7-d,2026-12-23T05:00:00+00:00,"Dec 23, 2026 at 1:00 PM",57
+warriors game today,US,now 7-d,2026-12-23T06:00:00+00:00,"Dec 23, 2026 at 2:00 PM",59
+warriors game today,US,now 7-d,2026-12-23T07:00:00+00:00,"Dec 23, 2026 at 3:00 PM",31
+warriors game today,US,now 7-d,2026-12-23T09:00:00+00:00,"Dec 23, 2026 at 5:00 PM",19
+warriors game today,US,now 7-d,2026-12-23T16:00:00+00:00,"Dec 24, 2026 at 12:00 AM",4
+warriors game today,US,now 7-d,2026-12-23T17:00:00+00:00,"Dec 24, 2026 at 1:00 AM",7
+warriors game today,US,now 7-d,2026-12-23T18:00:00+00:00,"Dec 24, 2026 at 2:00 AM",5
+warriors game today,US,now 7-d,2026-12-23T19:00:00+00:00,"Dec 24, 2026 at 3:00 AM",4
+warriors game today,US,now 7-d,2026-12-23T20:00:00+00:00,"Dec 24, 2026 at 4:00 AM",4
+warriors game today,US,now 7-d,2026-12-23T21:00:00+00:00,"Dec 24, 2026 at 5:00 AM",4
+warriors game today,US,now 7-d,2026-12-23T22:00:00+00:00,"Dec 24, 2026 at 6:00 AM",6
+warriors game today,US,now 7-d,2026-12-23T23:00:00+00:00,"Dec 24, 2026 at 7:00 AM",10
+warriors game today,US,now 7-d,2026-12-24T00:00:00+00:00,"Dec 24, 2026 at 8:00 AM",10
+warriors game today,US,now 7-d,2026-12-24T01:00:00+00:00,"Dec 24, 2026 at 9:00 AM",16
+warriors game today,US,now 7-d,2026-12-24T02:00:00+00:00,"Dec 24, 2026 at 10:00 AM",16
+warriors game today,US,now 7-d,2026-12-24T03:00:00+00:00,"Dec 24, 2026 at 11:00 AM",33
+warriors game today,US,now 7-d,2026-12-24T04:00:00+00:00,"Dec 24, 2026 at 12:00 PM",36
+warriors game today,US,now 7-d,2026-12-24T05:00:00+00:00,"Dec 24, 2026 at 1:00 PM",51
+warriors game today,US,now 7-d,2026-12-24T06:00:00+00:00,"Dec 24, 2026 at 2:00 PM",44
+warriors game today,US,now 7-d,2026-12-24T07:00:00+00:00,"Dec 24, 2026 at 3:00 PM",24
+warriors game today,US,now 7-d,2026-12-24T15:00:00+00:00,"Dec 24, 2026 at 11:00 PM",5
+warriors game today,US,now 7-d,2026-12-24T16:00:00+00:00,"Dec 25, 2026 at 12:00 AM",4
+warriors game today,US,now 7-d,2026-12-24T18:00:00+00:00,"Dec 25, 2026 at 2:00 AM",4
+warriors game today,US,now 7-d,2026-12-24T20:00:00+00:00,"Dec 25, 2026 at 4:00 AM",5
+warriors game today,US,now 7-d,2026-12-24T21:00:00+00:00,"Dec 25, 2026 at 5:00 AM",6
+warriors game today,US,now 7-d,2026-12-25T03:00:00+00:00,"Dec 25, 2026 at 11:00 AM",6
+warriors game today,US,now 7-d,2026-12-25T15:00:00+00:00,"Dec 25, 2026 at 11:00 PM",7
+warriors game today,US,now 7-d,2026-12-25T16:00:00+00:00,"Dec 26, 2026 at 12:00 AM",12
+warriors game today,US,now 7-d,2026-12-25T17:00:00+00:00,"Dec 26, 2026 at 1:00 AM",12
+warriors game today,US,now 7-d,2026-12-25T18:00:00+00:00,"Dec 26, 2026 at 2:00 AM",18
+warriors game today,US,now 7-d,2026-12-25T19:00:00+00:00,"Dec 26, 2026 at 3:00 AM",21
+warriors game today,US,now 7-d,2026-12-25T20:00:00+00:00,"Dec 26, 2026 at 4:00 AM",17
+warriors game today,US,now 7-d,2026-12-25T21:00:00+00:00,"Dec 26, 2026 at 5:00 AM",23
+warriors game today,US,now 7-d,2026-12-25T22:00:00+00:00,"Dec 26, 2026 at 6:00 AM",20
+warriors game today,US,now 7-d,2026-12-25T23:00:00+00:00,"Dec 26, 2026 at 7:00 AM",20
+warriors game today,US,now 7-d,2026-12-26T00:00:00+00:00,"Dec 26, 2026 at 8:00 AM",32
+warriors game today,US,now 7-d,2026-12-26T01:00:00+00:00,"Dec 26, 2026 at 9:00 AM",30
+warriors game today,US,now 7-d,2026-12-26T02:00:00+00:00,"Dec 26, 2026 at 10:00 AM",30
+warriors game today,US,now 7-d,2026-12-26T03:00:00+00:00,"Dec 26, 2026 at 11:00 AM",56
+warriors game today,US,now 7-d,2026-12-26T04:00:00+00:00,"Dec 26, 2026 at 12:00 PM",86
+warriors game today,US,now 7-d,2026-12-26T05:00:00+00:00,"Dec 26, 2026 at 1:00 PM",100
+warriors game today,US,now 7-d,2026-12-26T06:00:00+00:00,"Dec 26, 2026 at 2:00 PM",98
