@@ -1,24 +1,24 @@
 预热首页 HTTP 200，cookies=['NID']
-HK 关键词: ['藝人', '何沛珈', '陈若思', '湯盈盈']
-explore[藝人] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 藝人: 95 点, 峰值 100
-explore[何沛珈] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 何沛珈: 97 点, 峰值 100
-explore[陈若思] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 陈若思: 7 点, 峰值 100
-explore[湯盈盈] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 湯盈盈: 8 点, 峰值 100
-写出 data/iot/HK-2026-12-27.csv (207 行)
-写出 data/iot/latest-hk.csv (207 行)
-US 关键词: ['powerball winning numbers', 'prince harry and meghan markle', 'hogwarts legacy 2 major change', 'ben stiller']
-explore[powerball winning numbers] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK powerball winning numbers: 166 点, 峰值 100
-explore[prince harry and meghan markle] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK prince harry and meghan markle: 41 点, 峰值 100
-explore[hogwarts legacy 2 major change] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK hogwarts legacy 2 major change: 3 点, 峰值 100
-explore[ben stiller] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK ben stiller: 166 点, 峰值 100
-写出 data/iot/US-2026-12-27.csv (376 行)
-写出 data/iot/latest-us.csv (376 行)
-完成，共 583 行
+HK 关键词: ['黄仁勋', '古巴', 'cuba', '智通行']
+explore[黄仁勋] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 黄仁勋: 59 点, 峰值 100
+explore[古巴] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 古巴: 47 点, 峰值 100
+explore[cuba] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK cuba: 37 点, 峰值 100
+explore[智通行] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 智通行: 2 点, 峰值 100
+写出 data/iot/HK-2026-12-28.csv (145 行)
+写出 data/iot/latest-hk.csv (145 行)
+US 关键词: ['sam elliott', 'costco anywhere visa rewards expire', 'blueface', 'joe biden']
+explore[sam elliott] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK sam elliott: 166 点, 峰值 100
+explore[costco anywhere visa rewards expire] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK costco anywhere visa rewards expire: 3 点, 峰值 100
+explore[blueface] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK blueface: 169 点, 峰值 100
+explore[joe biden] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK joe biden: 169 点, 峰值 100
+写出 data/iot/US-2026-12-28.csv (507 行)
+写出 data/iot/latest-us.csv (507 行)
+完成，共 652 行
