@@ -1,24 +1,24 @@
 预热首页 HTTP 200，cookies=['NID']
-HK 关键词: ['黄仁勋', '古巴', 'cuba', '智通行']
-explore[黄仁勋] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 黄仁勋: 59 点, 峰值 100
-explore[古巴] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 古巴: 47 点, 峰值 100
-explore[cuba] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK cuba: 37 点, 峰值 100
-explore[智通行] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 智通行: 2 点, 峰值 100
-写出 data/iot/HK-2026-12-28.csv (145 行)
-写出 data/iot/latest-hk.csv (145 行)
-US 关键词: ['sam elliott', 'costco anywhere visa rewards expire', 'blueface', 'joe biden']
-explore[sam elliott] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK sam elliott: 166 点, 峰值 100
-explore[costco anywhere visa rewards expire] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK costco anywhere visa rewards expire: 3 点, 峰值 100
-explore[blueface] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK blueface: 169 点, 峰值 100
-explore[joe biden] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK joe biden: 169 点, 峰值 100
-写出 data/iot/US-2026-12-28.csv (507 行)
-写出 data/iot/latest-us.csv (507 行)
-完成，共 652 行
+HK 关键词: ['香港寒冷天氣警告', '孙颖莎', '胆固醇', '百佳超級市場']
+explore[香港寒冷天氣警告] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 香港寒冷天氣警告: 17 点, 峰值 100
+explore[孙颖莎] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 孙颖莎: 5 点, 峰值 100
+explore[胆固醇] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 胆固醇: 20 点, 峰值 100
+explore[百佳超級市場] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 百佳超級市場: 5 点, 峰值 100
+写出 data/iot/HK-2026-12-29.csv (47 行)
+写出 data/iot/latest-hk.csv (47 行)
+US 关键词: ['blue', 'la weather', 'charlie kirk', '谭秦东']
+explore[blue] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK blue: 169 点, 峰值 100
+explore[la weather] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK la weather: 169 点, 峰值 100
+explore[charlie kirk] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK charlie kirk: 169 点, 峰值 100
+explore[谭秦东] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 谭秦东: 2 点, 峰值 100
+写出 data/iot/US-2026-12-29.csv (509 行)
+写出 data/iot/latest-us.csv (509 行)
+完成，共 556 行
