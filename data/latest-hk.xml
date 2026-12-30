@@ -6,240 +6,303 @@
 		<link>https://trends.google.com/trending/rss?geo=HK</link>
 		<atom:link href="https://trends.google.com/trending/rss?geo=HK" rel="self" type="application/rss+xml"/>
 		<item>
-			<title>百佳超級市場</title>
+			<title>鸿茅药酒</title>
 			<ht:approx_traffic>200+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=HK</link>
-			<pubDate>Mon, 28 Dec 2026 22:50:00 -0800</pubDate>
-			<ht:picture/>
-			<ht:picture_source/>
-		</item>
-		<item>
-			<title>香港寒冷天氣警告</title>
-			<ht:approx_traffic>500+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=HK</link>
-			<pubDate>Mon, 28 Dec 2026 22:10:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWrjBD7hcL_4hQl73oJ-1DgSC0bEwmcuPnhxhjxS9Y7YEfTVmH1ZYDkv27RcQ</ht:picture>
-			<ht:picture_source>香港01</ht:picture_source>
+			<pubDate>Tue, 29 Dec 2026 22:00:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMEV6LQrA290YrS6a2rJzOsdRyl1i9fb4Wj2Tg_pfke6L_gie2WaH2f6Nabe8</ht:picture>
+			<ht:picture_source>凤凰网</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>除夕夜冷鋒襲港 新一年再現寒冷天氣 天文台料下周四一區僅8度</ht:news_item_title>
+				<ht:news_item_title>鸿茅药酒，又上架了</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.hk01.com/%E5%A4%A9%E6%B0%A3/60426824/%E9%99%A4%E5%A4%95%E5%A4%9C%E5%86%B7%E9%8B%92%E8%A5%B2%E6%B8%AF-%E6%96%B0%E4%B8%80%E5%B9%B4%E5%86%8D%E7%8F%BE%E5%AF%92%E5%86%B7%E5%A4%A9%E6%B0%A3-%E5%A4%A9%E6%96%87%E5%8F%B0%E6%96%99%E4%B8%8B%E5%91%A8%E5%9B%9B%E4%B8%80%E5%8D%80%E5%83%858%E5%BA%A6</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWrjBD7hcL_4hQl73oJ-1DgSC0bEwmcuPnhxhjxS9Y7YEfTVmH1ZYDkv27RcQ</ht:news_item_picture>
-				<ht:news_item_source>香港01</ht:news_item_source>
+				<ht:news_item_url>https://news.ifeng.com/c/8zGuDfURU19</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMEV6LQrA290YrS6a2rJzOsdRyl1i9fb4Wj2Tg_pfke6L_gie2WaH2f6Nabe8</ht:news_item_picture>
+				<ht:news_item_source>凤凰网</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>今日天氣提提你｜短暫時間有陽光 氣溫進一步回升？ 即睇預測</ht:news_item_title>
+				<ht:news_item_title>我们为什么如此关注谭秦东的离世</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://news.tvb.com/tc/1214249-%E4%BB%8A%E6%97%A5%E5%A4%A9%E6%B0%A3%E6%8F%90%E6%8F%90%E4%BD%A0%E7%9F%AD%E6%9A%AB%E6%99%82%E9%96%93%E6%9C%89%E9%99%BD%E5%85%89%E6%B0%A3%E6%BA%AB%E9%80%B2%E4%B8%80%E6%AD%A5%E5%9B%9E%E5%8D%87%E5%8D%B3%E7%9D%87%E9%A0%90%E6%B8%AC</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLUSuracIglRhC_LguNjrihhDrMr_eUpBEUBIObp4DG8h5jJKM3n_9Vb3tRs4</ht:news_item_picture>
-				<ht:news_item_source>TVB</ht:news_item_source>
+				<ht:news_item_url>https://opinion.caixin.com/2026-12-30/102520366.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcmaW5nJJJO4hOydgvkJcxIWwcEpfMmAAk2gLo7K0fQwy4gMNQbCRInm0JEA</ht:news_item_picture>
+				<ht:news_item_source>财新</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>天氣丨周日早上最低13度新界寒冷 料下周四12度</ht:news_item_title>
+				<ht:news_item_title>“鸿茅药酒事件”当事人谭秦东因病去世，终年47岁</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://m.hkej.com/landing/mobarticle2/id/4602184/%E5%A4%A9%E6%B0%A3%E4%B8%A8%E5%91%A8%E6%97%A5%E6%97%A9%E4%B8%8A%E6%9C%80%E4%BD%8E13%E5%BA%A6%E6%96%B0%E7%95%8C%E5%AF%92%E5%86%B7%20%E6%96%99%E4%B8%8B%E5%91%A8%E5%9B%9B12%E5%BA%A6</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTnlIPWS6LnpZhuI06sFKv0xA93Fx1QEwAC6IBkfvAN43ybXMkHIKpy8R5ioA</ht:news_item_picture>
-				<ht:news_item_source>信報網站</ht:news_item_source>
+				<ht:news_item_url>https://www.guancha.cn/ZhengZhi/2026_12_29_914433.shtml</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSAJzAsAPkbiwo6TcXd4drLgqsU23vFniPNWG86nkskHv3gb3_yrz_V5hG2ALg</ht:news_item_picture>
+				<ht:news_item_source>观察者网</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>金塊對灰狼</title>
+			<title>饮食</title>
 			<ht:approx_traffic>100+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=HK</link>
-			<pubDate>Mon, 28 Dec 2026 21:50:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQehSV3i-Vld5BHdTeVIXZuJIONLnEOXYhgh0YRiqXhgmM-w97AaXSaaqH-1w8</ht:picture>
-			<ht:picture_source>Now Sports</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>[全部]其他運動</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://sports-qa.now.com/home/other/details?id=39893309082</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQehSV3i-Vld5BHdTeVIXZuJIONLnEOXYhgh0YRiqXhgmM-w97AaXSaaqH-1w8</ht:news_item_picture>
-				<ht:news_item_source>Now Sports</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>NBA／戈貝爾差點投進生涯首顆三分全場暴動！灰狼主帥：怎麼稱讚都不夠</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://udn.com/news/story/7002/9968742</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEw5tY863bmk8veiN8q1Hwd4QxbyzZrFBiSb5Ap6Vu_sC14kcn87rBjOCjcVI</ht:news_item_picture>
-				<ht:news_item_source>UDN</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>灰狼單場狂傳36次助攻　麥克丹尼爾斯轟25分獵殺金塊升西區第4位</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://sports.ettoday.net/news/3296534</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5JmsiHqZFYlDeDUhqCo1oycsVIrsLm-NMSI_2JBp9Lg_Gf_LYcQTq4Nnd0-c</ht:news_item_picture>
-				<ht:news_item_source>ETtoday運動雲</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>除夕</title>
-			<ht:approx_traffic>200+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=HK</link>
-			<pubDate>Mon, 28 Dec 2026 21:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7nLstJclIltcAtPLrUk0D_or6B3xfCqPZNVgSTlK_JLr8aqW3orruBHFmCy8</ht:picture>
-			<ht:picture_source>www.info.gov.hk</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>除夕特別交通及運輸安排（附圖）</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.info.gov.hk/gia/general/202612/28/P2026122800521.htm</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7nLstJclIltcAtPLrUk0D_or6B3xfCqPZNVgSTlK_JLr8aqW3orruBHFmCy8</ht:news_item_picture>
-				<ht:news_item_source>www.info.gov.hk</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>跨年倒數煙花匯演 尖沙咀4階段封路</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://orientaldaily.on.cc/content/%E8%A6%81%E8%81%9E%E6%B8%AF%E8%81%9E/odn-20261229-1229_00176_041/%E8%B7%A8%E5%B9%B4%E5%80%92%E6%95%B8%E7%85%99%E8%8A%B1%E5%8C%AF%E6%BC%94--%E5%B0%96%E6%B2%99%E5%92%804%E9%9A%8E%E6%AE%B5%E5%B0%81%E8%B7%AF</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSATf9ixtHQrr9YuCUNXlTst8Zf4NsZa3KLeJYYdgGJCbfFY0viZaTXH5GlKgk</ht:news_item_picture>
-				<ht:news_item_source>東方日報</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>除夕倒數好去處2027｜9大推介！維港煙花／AIA／迪士尼無人機</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60426468/%E9%99%A4%E5%A4%95%E5%80%92%E6%95%B8%E5%A5%BD%E5%8E%BB%E8%99%952027-9%E5%A4%A7%E6%8E%A8%E4%BB%8B-%E7%B6%AD%E6%B8%AF%E7%85%99%E8%8A%B1-aia-%E8%BF%AA%E5%A3%AB%E5%B0%BC%E7%84%A1%E4%BA%BA%E6%A9%9F</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRS_6IM0Sdt4U9d-7nK0QH0GCfJupNws6Z6wt-au8IKqZqsx9DvpvJBSA-xzwY</ht:news_item_picture>
-				<ht:news_item_source>香港01</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>馬國明</title>
-			<ht:approx_traffic>100+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=HK</link>
-			<pubDate>Mon, 28 Dec 2026 21:30:00 -0800</pubDate>
-			<ht:picture/>
-			<ht:picture_source/>
-		</item>
-		<item>
-			<title>濕度</title>
-			<ht:approx_traffic>200+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=HK</link>
-			<pubDate>Mon, 28 Dec 2026 20:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRgZX2bzN2R_No--O708DwP_0HHH8Nu1y99eg3kHmJy7PbVce8BLjDJnqPY1e4</ht:picture>
+			<pubDate>Tue, 29 Dec 2026 21:20:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwW-oMkvAgKSfsdT9SU2gxWXzzVhbzVpVdfX-hgcywFV7g4t3DpIYkUSjVzD4</ht:picture>
 			<ht:picture_source>香港01</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>冬天抽湿机干衣电费点计？实测电费低至3元 黄金湿度去噏味全攻略</ht:news_item_title>
+				<ht:news_item_title>长寿不必追捧超级食物！研究证补充4类营养就够+附配搭黄金比例</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://global.hk01.com/%E6%95%B0%E7%A0%81%E7%94%9F%E6%B4%BB/60426600/%E5%86%AC%E5%A4%A9%E6%8A%BD%E6%B9%BF%E6%9C%BA%E5%B9%B2%E8%A1%A3%E7%94%B5%E8%B4%B9%E7%82%B9%E8%AE%A1-%E5%AE%9E%E6%B5%8B%E7%94%B5%E8%B4%B9%E4%BD%8E%E8%87%B33%E5%85%83-%E9%BB%84%E9%87%91%E6%B9%BF%E5%BA%A6%E5%8E%BB%E5%99%8F%E5%91%B3%E5%85%A8%E6%94%BB%E7%95%A5</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRgZX2bzN2R_No--O708DwP_0HHH8Nu1y99eg3kHmJy7PbVce8BLjDJnqPY1e4</ht:news_item_picture>
+				<ht:news_item_url>https://global.hk01.com/%E6%95%99%E7%85%AE/60414468/%E9%95%BF%E5%AF%BF%E4%B8%8D%E5%BF%85%E8%BF%BD%E6%8D%A7%E8%B6%85%E7%BA%A7%E9%A3%9F%E7%89%A9-%E7%A0%94%E7%A9%B6%E8%AF%81%E8%A1%A5%E5%85%854%E7%B1%BB%E8%90%A5%E5%85%BB%E5%B0%B1%E5%A4%9F-%E9%99%84%E9%85%8D%E6%90%AD%E9%BB%84%E9%87%91%E6%AF%94%E4%BE%8B</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwW-oMkvAgKSfsdT9SU2gxWXzzVhbzVpVdfX-hgcywFV7g4t3DpIYkUSjVzD4</ht:news_item_picture>
 				<ht:news_item_source>香港01</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>冷冷冷！广东最低温至-6℃！深圳今天冷，明天......</ht:news_item_title>
+				<ht:news_item_title>抵抗衰老延年益寿的“压舱石”——长寿时代的膳食营养支持攻略</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>http://finance.sina.cn/2026-12-26/detail-inkfmpup6590349.d.html?cre=tianyi&amp;mod=wlocal&amp;loc=8&amp;r=0&amp;rfunc=82&amp;tj=cxvertical_wlocal&amp;tr=1047&amp;pos=362</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-yFrH5tjTM8cLOb6ZOzox9Sn8XCvlpIfY3nz018kdXLHbbbLeITJ2FDt4yow</ht:news_item_picture>
-				<ht:news_item_source>新浪财经_金融信息服务商</ht:news_item_source>
+				<ht:news_item_url>https://www.thepaper.cn/newsDetail_forward_34801107</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQY2QGJ2iRYu831j7fkEF7V5Ei6x8Jk-xwMgCIJM12ipjHjW_qNrdfWdp0eow8</ht:news_item_picture>
+				<ht:news_item_source>ThePaper.cn</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>广东大降温后气温火箭式飙升 升温进程启动</ht:news_item_title>
+				<ht:news_item_title>健康老化｜吃对食物老得慢！哈佛30年研究揭7大防老食物 轻松活过70岁 健康老化机会提高38%</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://news.china.com/socialgd/10000169/20261229/50097347.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1c14bd5bprtOQOyykndktESfc4FlLVNYUBaGEobDHfLtKMTf2OMfN6YSIdCk</ht:news_item_picture>
-				<ht:news_item_source>中华网新闻</ht:news_item_source>
+				<ht:news_item_url>https://www.mytvsuper.com/sc/scoopplus/healthcare/health/17978155350116/%E5%81%A5%E5%BA%B7%E5%8C%BB%E7%BE%8E-%E5%81%A5%E5%BA%B7%E8%80%81%E5%8C%96-%E5%90%83%E5%AF%B9%E9%A3%9F%E7%89%A9%E8%80%81%E5%BE%97%E6%85%A2-%E5%93%88%E4%BD%9B30%E5%B9%B4%E7%A0%94%E7%A9%B6%E6%8F%AD7%E5%A4%A7%E9%98%B2%E8%80%81%E9%A3%9F%E7%89%A9-%E8%BD%BB%E6%9D%BE%E6%B4%BB%E8%BF%8770%E5%B2%81-%E5%81%A5%E5%BA%B7%E8%80%81%E5%8C%96%E6%9C%BA%E4%BC%9A%E6%8F%90%E9%AB%9838-</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsbMzhNVx25ZliKoCHh8yAdXtvMD60YBk22p_wvc2AtYV2AK1GVfB7ZlYV00E</ht:news_item_picture>
+				<ht:news_item_source>myTV SUPER</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>資料洩露</title>
+			<title>渣打银行</title>
 			<ht:approx_traffic>200+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=HK</link>
-			<pubDate>Mon, 28 Dec 2026 20:30:00 -0800</pubDate>
-			<ht:picture/>
-			<ht:picture_source/>
-		</item>
-		<item>
-			<title>轉會</title>
-			<ht:approx_traffic>200+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=HK</link>
-			<pubDate>Mon, 28 Dec 2026 20:20:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXfd2bk8UcFbjxjlzMxW0-nHQ2rzaUIt_-fjtDxlPcYARC1pB88b-OF8_yHvU</ht:picture>
-			<ht:picture_source>香港01</ht:picture_source>
+			<pubDate>Tue, 29 Dec 2026 21:00:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPfOB24Ap2TXufjcBkgypDSO9p4GP-cXwnffFCsSwpc8shtbt-1eTiu2bNnF4</ht:picture>
+			<ht:picture_source>RTHK</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>英超專題｜今季轉會最佳11人兩大標王入圍 維拉眼光獨到兩將上榜</ht:news_item_title>
+				<ht:news_item_title>金管局：渣打短期内再出现多个市场服务受阻 要求彻查事故原因</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.hk01.com/%E5%8D%B3%E6%99%82%E9%AB%94%E8%82%B2/60425564/%E8%8B%B1%E8%B6%85%E5%B0%88%E9%A1%8C-%E4%BB%8A%E5%AD%A3%E8%BD%89%E6%9C%83%E6%9C%80%E4%BD%B311%E4%BA%BA%E5%85%A9%E5%A4%A7%E6%A8%99%E7%8E%8B%E5%85%A5%E5%9C%8D-%E7%B6%AD%E6%8B%89%E7%9C%BC%E5%85%89%E7%8D%A8%E5%88%B0%E5%85%A9%E5%B0%87%E4%B8%8A%E6%A6%9C</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXfd2bk8UcFbjxjlzMxW0-nHQ2rzaUIt_-fjtDxlPcYARC1pB88b-OF8_yHvU</ht:news_item_picture>
-				<ht:news_item_source>香港01</ht:news_item_source>
+				<ht:news_item_url>https://gbcode.rthk.hk/TuniS/news.rthk.hk/rthk/ch/component/k2/1883255-20261229.htm</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPfOB24Ap2TXufjcBkgypDSO9p4GP-cXwnffFCsSwpc8shtbt-1eTiu2bNnF4</ht:news_item_picture>
+				<ht:news_item_source>RTHK</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>冬窗轉會牽動豪門格局</ht:news_item_title>
+				<ht:news_item_title>渣打网上银行服务恢复 月内第二度故障</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.macaodaily.com/content/202612/29/c636698.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjyAGyP_vULaZFCMmG99SvWa593CrCbvgV6fUZauSsJ4ldPd5Dh1WRapY4vtU</ht:news_item_picture>
-				<ht:news_item_source>澳門日報</ht:news_item_source>
+				<ht:news_item_url>https://www.aastocks.com/sc/stocks/news/aafn-news/NOW.1561316/2</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSA5D39Ww5aCT8uAFIKE8ATkT-g2G5oAfRiQRDd9OvaSYJWj7Ij6W9NpIXg6Io</ht:news_item_picture>
+				<ht:news_item_source>AASTOCKS.com</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>意甲冬窗12月28日提前開啓，比原定時間早五天</ht:news_item_title>
+				<ht:news_item_title>渣打银行新加坡：数字银行服务已恢复，此前服务中断与网络安全无关</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://m.dongqiudi.com/hk/article/6785413.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKhztvCoCWKPA28RhsRmZ6M2Vw_ZrWSWwniofpWLz7XKOOBiZhzo_6LpbBT6o</ht:news_item_picture>
-				<ht:news_item_source>懂球帝</ht:news_item_source>
+				<ht:news_item_url>https://news.futunn.com/flash/1008439986/standard-chartered-bank-singapore-digital-banking-services-have-been-restored</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1gP5cVxW9sBOmA_F0kNxIzyfp26V75PW3JgAtfAN3xSdcZKZtMBfKH60MkLo</ht:news_item_picture>
+				<ht:news_item_source>富途牛牛</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>孙颖莎</title>
+			<title>定期 存款</title>
 			<ht:approx_traffic>500+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=HK</link>
-			<pubDate>Mon, 28 Dec 2026 20:10:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZraYH-2vJucZoSdFfjqj7tikiEM9QIPLolK-W8MXP9GXduaFnl-6f_5RfcG8</ht:picture>
-			<ht:picture_source>星島頭條</ht:picture_source>
+			<pubDate>Tue, 29 Dec 2026 20:20:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMrbRCTGkV1r00I_Z5W6SKbP88232vQOKURcWr1rKauvZWvBXOI7Q3ezDGet4</ht:picture>
+			<ht:picture_source>香港經濟日報HKET</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>乒乓球｜张本美和压倒颖莎夺年度最佳惹争议 网民不满吁公开评选准则</ht:news_item_title>
+				<ht:news_item_title>港元定存｜8大高息遺珠！大戶專屬隱藏優惠 3個月年利率3.7厘</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.stheadline.com/zh-hans/football-tips/3652550/%E4%B8%93%E6%A0%8F-%E4%BD%93%E5%9D%9B%E6%9D%82%E8%AE%BA%E5%BC%A0%E6%9C%AC%E7%BE%8E%E5%92%8C%E5%8E%8B%E5%AD%99%E9%A2%96%E8%8E%8E%E5%A4%BA%E5%B9%B4%E5%BA%A6%E6%9C%80%E4%BD%B3%E6%83%B9%E4%BA%89%E8%AE%AE-%E3%80%8CA%E8%B4%A7%E3%80%8D%E5%A5%96%E9%A1%B9%E4%B8%8D%E9%80%89%E4%B9%9F%E7%BD%A2</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZraYH-2vJucZoSdFfjqj7tikiEM9QIPLolK-W8MXP9GXduaFnl-6f_5RfcG8</ht:news_item_picture>
-				<ht:news_item_source>星島頭條</ht:news_item_source>
+				<ht:news_item_url>https://wealth.hket.com/article/4247648/%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98%EF%BD%9C8%E5%A4%A7%E9%AB%98%E6%81%AF%E9%81%BA%E7%8F%A0%EF%BC%81%E5%A4%A7%E6%88%B6%E5%B0%88%E5%B1%AC%E9%9A%B1%E8%97%8F%E5%84%AA%E6%83%A0%E3%80%803%E5%80%8B%E6%9C%88%E5%B9%B4%E5%88%A9%E7%8E%873.7%E5%8E%98</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMrbRCTGkV1r00I_Z5W6SKbP88232vQOKURcWr1rKauvZWvBXOI7Q3ezDGet4</ht:news_item_picture>
+				<ht:news_item_source>香港經濟日報HKET</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>新浪网·</ht:news_item_title>
+				<ht:news_item_title>定期存款｜滙豐加定存息兼推特選客3.6厘優惠 大象3年3.65厘破頂</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.sina.cn/news/detail/5381240657546131.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTj6ko2-NCwoCTlBrVAZlBu1bvKQCYGcng0BmYaajvshweofLNU443i5BV6O7Y</ht:news_item_picture>
-				<ht:news_item_source>新浪网</ht:news_item_source>
+				<ht:news_item_url>https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60424594/%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE-%E6%BB%99%E8%B1%90%E5%8A%A0%E5%AE%9A%E5%AD%98%E6%81%AF%E5%85%BC%E6%8E%A8%E7%89%B9%E9%81%B8%E5%AE%A23-6%E5%8E%98%E5%84%AA%E6%83%A0-%E5%A4%A7%E8%B1%A13%E5%B9%B43-65%E5%8E%98%E7%A0%B4%E9%A0%82</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4j6ljSjhir-HwjSCDvdQXgfy2kPPtD0PbxN5HLVg3R3ygiWudv7Gs3MSARNs</ht:news_item_picture>
+				<ht:news_item_source>香港01</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>WTT解说锐评：王楚钦张本美和年度最佳选手，孙颖莎输外战成为年度最佳爆冷</ht:news_item_title>
+				<ht:news_item_title>南商1個月港元定存享3.48厘 - 20261224 - 經濟</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.163.com/dy/article/LF3V1S3F0549HTER.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTZ4trwbpkSkoVeqoEAcAirvJoLo0vLfSyb7k1uxAC9QUiiw7N1PzFWK7Usi-k</ht:news_item_picture>
+				<ht:news_item_url>https://news.mingpao.com/pns/%E7%B6%93%E6%BF%9F/article/20261224/s00004/1798045132105/%E5%8D%97%E5%95%861%E5%80%8B%E6%9C%88%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98%E4%BA%AB3-48%E5%8E%98</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCxTR0VDdsIrvyS3r0f6nxOotccJehfXl5h4__fkug5DUsGR0sqhODEGw9nA</ht:news_item_picture>
+				<ht:news_item_source>明報新聞網</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>九龍塘</title>
+			<ht:approx_traffic>2000+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=HK</link>
+			<pubDate>Tue, 29 Dec 2026 20:00:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjUdx7opj1NR4kYzctJV49XArqYzDC7liGOUvi6aYNQBXFity-bXzzlVFCQsc</ht:picture>
+			<ht:picture_source>Yahoo</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>港鐵九龍塘站發現可疑行李 部分出入口及月台一度封閉</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://hk.news.yahoo.com/%E6%B8%AF%E9%90%B5%E4%B9%9D%E9%BE%8D%E5%A1%98%E7%AB%99%E7%99%BC%E7%8F%BE%E5%8F%AF%E7%96%91%E8%A1%8C%E6%9D%8E-%E9%83%A8%E5%88%86%E5%87%BA%E5%85%A5%E5%8F%A3%E5%8F%8A%E6%9C%88%E5%8F%B0%E4%B8%80%E5%BA%A6%E5%B0%81%E9%96%89-052018570.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjUdx7opj1NR4kYzctJV49XArqYzDC7liGOUvi6aYNQBXFity-bXzzlVFCQsc</ht:news_item_picture>
+				<ht:news_item_source>Yahoo</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>港鐵︰九龍塘站A1、A2及E出入口已重開</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://news.rthk.hk/rthk/ch/component/k2/1883383-20261230.htm</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThlAitTQ7ACr6eGiqWwUA-LZS0ZZZj4s6DTD3yxK32OZsttY4HBciooNR60qw</ht:news_item_picture>
+				<ht:news_item_source>香港電台新聞網</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>港鐵九龍塘站現可疑行李 EOD出動拆彈車 人員穿防爆衣</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.hk01.com/%E7%AA%81%E7%99%BC/60427284/%E6%B8%AF%E9%90%B5%E4%B9%9D%E9%BE%8D%E5%A1%98%E7%AB%99%E7%8F%BE%E5%8F%AF%E7%96%91%E8%A1%8C%E6%9D%8E-eod%E5%87%BA%E5%8B%95%E6%8B%86%E5%BD%88%E8%BB%8A-%E4%BA%BA%E5%93%A1%E7%A9%BF%E9%98%B2%E7%88%86%E8%A1%A3</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzpfTUBDwnxVsV5jeczkahS_h79x4oJAIb4I5qlBSjrRlCGJnlZKuv8vWQPs4</ht:news_item_picture>
+				<ht:news_item_source>香港01</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>湖人對火箭</title>
+			<ht:approx_traffic>500+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=HK</link>
+			<pubDate>Tue, 29 Dec 2026 20:00:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSahDR-B_yWkKgUH8Drj1_4w2--V5dK5viCxYXWboUZqWxtMZPpdWxii-oYJK4</ht:picture>
+			<ht:picture_source>Sina Sports</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>半斤八两！湖人23次犯规25次罚球 火箭25次犯规26次罚球</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://sports.sina.cn/nba/other/2026-12-30/detail-inkfwyun1347468.d.html?vt=4</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSahDR-B_yWkKgUH8Drj1_4w2--V5dK5viCxYXWboUZqWxtMZPpdWxii-oYJK4</ht:news_item_picture>
+				<ht:news_item_source>Sina Sports</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>[流言板]湖人官方：东契奇在明日对阵火箭的比赛中列为出战成疑</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://voice.hupu.com/bbs/644999261</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgBEzgWvNbabZK4BQq4tKdeMpaep_ReC7RarBZNsuD2ydpG_Kae2SxOc4dL88</ht:news_item_picture>
+				<ht:news_item_source>虎扑</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>湖人迎战火箭！ESPN预测火箭60.8%占优，火媒称不夺冠即失败</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.163.com/dy/article/LFASDR6J0556BUZH.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCw9iEFsBaWdvme3NtF-uLzs47wHLcJi6gPK3CGUix6GyJvI-E3LH6LduP5ZQ</ht:news_item_picture>
 				<ht:news_item_source>手机网易网</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>胆固醇</title>
+			<title>lakers vs rockets</title>
+			<ht:approx_traffic>200+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=HK</link>
+			<pubDate>Tue, 29 Dec 2026 20:00:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtEjNI-016iH8VyGVbUdVS17viDIZ25rrDShBzox9BYcJrvG3Fsa3mPFpsB2I</ht:picture>
+			<ht:picture_source>巴士的報</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Luka Doncic drops 40 in his return from injury, leading Lakers past Rockets 131-113</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.bastillepost.com/global/article/6494662-luka-doncic-drops-40-in-his-return-from-injury-leading-lakers-past-rockets-131-113</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtEjNI-016iH8VyGVbUdVS17viDIZ25rrDShBzox9BYcJrvG3Fsa3mPFpsB2I</ht:news_item_picture>
+				<ht:news_item_source>巴士的報</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Austin Reaves drops 40 points and 9 assists as Lakers host Rockets on Tuesday</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://m.dongqiudi.com/en/news/546404</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT4jpXCodV6Vnhiv63-obh2ctyC6vj4wP1csvEPVzzwn03QVo8-EVMzMCiXQoo</ht:news_item_picture>
+				<ht:news_item_source>懂球帝</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Lakers vs. Rockets Player Grades: Houston, the Lakers are a problem</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.silverscreenandroll.com/lakers-analysis/130831/lakers-rockets-stats-box-score-recap-luka-doncic-austin-reaves</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFt4y-Nyzqr1dk64_6sD-iHULzZdbNtwY-7ddE6kzjT05_BO0YAiDEAYGdm14</ht:news_item_picture>
+				<ht:news_item_source>Silver Screen and Roll</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>李純恩</title>
+			<ht:approx_traffic>100+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=HK</link>
+			<pubDate>Tue, 29 Dec 2026 20:00:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRK587ywoFYuQ27_1qCK4MdXsgambD7VdB8IfpUJd5AUrlIwJ27UCwPlPs32Hg</ht:picture>
+			<ht:picture_source>星島頭條</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>李純恩 - 古稀啦 | 好好過日子</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.stheadline.com/opinion/3653187/%E6%9D%8E%E7%B4%94%E6%81%A9-%E5%8F%A4%E7%A8%80%E5%95%A6-%E5%A5%BD%E5%A5%BD%E9%81%8E%E6%97%A5%E5%AD%90</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRK587ywoFYuQ27_1qCK4MdXsgambD7VdB8IfpUJd5AUrlIwJ27UCwPlPs32Hg</ht:news_item_picture>
+				<ht:news_item_source>星島頭條</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>李純恩 - 聖誕前夕 | 好好過日子</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.stheadline.com/opinion/3652465/%E6%9D%8E%E7%B4%94%E6%81%A9-%E8%81%96%E8%AA%95%E5%89%8D%E5%A4%95-%E5%A5%BD%E5%A5%BD%E9%81%8E%E6%97%A5%E5%AD%90</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRK587ywoFYuQ27_1qCK4MdXsgambD7VdB8IfpUJd5AUrlIwJ27UCwPlPs32Hg</ht:news_item_picture>
+				<ht:news_item_source>星島頭條</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>祝福大家，聖誕快樂喔🎅🎄</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.mobile01.com/topicdetail.php?f=604&amp;t=7326364</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRXcDjp5qHnqjshqQ4BDFeQgWB0hfQ2o9KY1s7Bk_oVNIMDq_z6624ZBmEl8OQ</ht:news_item_picture>
+				<ht:news_item_source>Mobile01</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>大家樂</title>
 			<ht:approx_traffic>500+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=HK</link>
-			<pubDate>Mon, 28 Dec 2026 20:00:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGc70na59Y9hMoEE0PBy0NqxuF_AJwHFqcMPg9_FamcSRaCv7ixvNHIH9_ic0</ht:picture>
-			<ht:picture_source>香港01</ht:picture_source>
+			<pubDate>Tue, 29 Dec 2026 19:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0mXC0gIKLsia7CLMzomAAoYdngwtjVqUttoOimLR6pIhU3wvTylCFNvDPW5c</ht:picture>
+			<ht:picture_source>香港經濟日報HKET</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>每日一把核桃降坏胆固醇？研究实测3指标显著改善 医生教两款吃法</ht:news_item_title>
+				<ht:news_item_title>大家樂茶市外賣快閃優惠– 蛇羹‧臘味飯套餐大家樂$99滋補蛇羹及足料臘味飯2人套餐載譽歸來！</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://global.hk01.com/%E5%81%A5%E5%BA%B7Easy/60395824/%E6%AF%8F%E6%97%A5%E4%B8%80%E6%8A%8A%E6%A0%B8%E6%A1%83%E9%99%8D%E5%9D%8F%E8%83%86%E5%9B%BA%E9%86%87-%E7%A0%94%E7%A9%B6%E5%AE%9E%E6%B5%8B3%E6%8C%87%E6%A0%87%E6%98%BE%E8%91%97%E6%94%B9%E5%96%84-%E5%8C%BB%E7%94%9F%E6%95%99%E4%B8%A4%E6%AC%BE%E5%90%83%E6%B3%95</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGc70na59Y9hMoEE0PBy0NqxuF_AJwHFqcMPg9_FamcSRaCv7ixvNHIH9_ic0</ht:news_item_picture>
+				<ht:news_item_url>https://inews.hket.com/article/4247672/%E5%A4%A7%E5%AE%B6%E6%A8%82%20%E8%8C%B6%E5%B8%82%E5%A4%96%E8%B3%A3%E5%BF%AB%E9%96%83%E5%84%AA%E6%83%A0%20%E2%80%93%20%E8%9B%87%E7%BE%B9%E2%80%A7%E8%87%98%E5%91%B3%E9%A3%AF%E5%A5%97%E9%A4%90%E3%80%80%E5%A4%A7%E5%AE%B6%E6%A8%82%20-99%E6%BB%8B%E8%A3%9C%E8%9B%87%E7%BE%B9%E5%8F%8A%E8%B6%B3%E6%96%99%E8%87%98%E5%91%B3%E9%A3%AF2%E4%BA%BA%E5%A5%97%E9%A4%90%E8%BC%89%E8%AD%BD%E6%AD%B8%E4%BE%86%EF%BC%81</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0mXC0gIKLsia7CLMzomAAoYdngwtjVqUttoOimLR6pIhU3wvTylCFNvDPW5c</ht:news_item_picture>
+				<ht:news_item_source>香港經濟日報HKET</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>大家樂快餐優惠｜滿$50減$10+回贈$15 蛇羹臘味飯/煲仔飯2人餐$99</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60426773/%E5%A4%A7%E5%AE%B6%E6%A8%82%E5%BF%AB%E9%A4%90%E5%84%AA%E6%83%A0-%E6%BB%BF-50%E6%B8%9B-10-%E5%9B%9E%E8%B4%88-15-%E8%9B%87%E7%BE%B9%E8%87%98%E5%91%B3%E9%A3%AF-%E7%85%B2%E4%BB%94%E9%A3%AF2%E4%BA%BA%E9%A4%90-99</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQcPSFXzlbz5GSNkdIC1sJg0GJ4tzXtyRrvsOJKS7g0YMoa9knFVJ-QGU3BPwc</ht:news_item_picture>
 				<ht:news_item_source>香港01</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>最新研究：樹堅果能降低糖尿病風險</ht:news_item_title>
+				<ht:news_item_title>7-Eleven快閃優惠 買指定點心即送500ml淳茶舍 只限5天</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.epochtimes.com/gb/26/12/25/n14913705.htm</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWKTG56aGOWESGopRi2EG1I3IthRKyDHaCZgm-_JDrw13XRd37mnqsQJNMvVg</ht:news_item_picture>
-				<ht:news_item_source>大紀元</ht:news_item_source>
+				<ht:news_item_url>https://www.wenweipo.com/a/202612/28/AP6b31fe30e4b0ab208cdde352.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOZHHfEpe3mA9031-YdIYMFQuj7fs54CHVe_sTorhgIk_lsnjbISVlZHqTq2A</ht:news_item_picture>
+				<ht:news_item_source>香港文匯報</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>愛華頓 對 曼城</title>
+			<ht:approx_traffic>100+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=HK</link>
+			<pubDate>Tue, 29 Dec 2026 19:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTuHuvnSOVx1SxxgwbNKEc_4hHTc8sng43vwcRElEmeiv2r_UZ7OGm40o0fhQc</ht:picture>
+			<ht:picture_source>Yahoo體育：新聞</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>曼城悶和愛華頓今年收爐</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://hk.sports.yahoo.com/news/%E6%9B%BC%E5%9F%8E%E6%82%B6%E5%92%8C%E6%84%9B%E8%8F%AF%E9%A0%93%E4%BB%8A%E5%B9%B4%E6%94%B6%E7%88%90-231510521.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTuHuvnSOVx1SxxgwbNKEc_4hHTc8sng43vwcRElEmeiv2r_UZ7OGm40o0fhQc</ht:news_item_picture>
+				<ht:news_item_source>Yahoo體育：新聞</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>细菌碱性磷酸酶PhoA的代偿效应恢复酶活性</ht:news_item_title>
+				<ht:news_item_title>賀蘭衫都爛埋搶Fo</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://m.ebiotrade.com/newsf/2026-12/20261229084022072.htm</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRF2s0BHnrrNVQhhCJ6v9bHvaiXjm3z2vrUhWd2UI4RCDZjUta_nSfGkZykp8M</ht:news_item_picture>
-				<ht:news_item_source>生物通</ht:news_item_source>
+				<ht:news_item_url>https://sports.now.com/home/news/details?id=39906362751</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKIQsBmVONKCfWORXFJ5VvTCPYyRJuTDadw6GDGwsq_ebh8kOFfBpToZJtBHM</ht:news_item_picture>
+				<ht:news_item_source>Now Sports</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>英超曼城遭愛華頓迫和0:0 熱刺1:1白禮頓</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://news.rthk.hk/rthk/ch/component/k2/1883327-20261230.htm</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQZ3rYcR6d86LKfAI9YZnptWysAy45WxpXl1KaTuNdDDRABLmLe5wf_Z2I-068</ht:news_item_picture>
+				<ht:news_item_source>香港電台新聞網</ht:news_item_source>
 			</ht:news_item>
 		</item>
 	</channel>

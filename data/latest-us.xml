@@ -6,170 +6,223 @@
 		<link>https://trends.google.com/trending/rss?geo=US</link>
 		<atom:link href="https://trends.google.com/trending/rss?geo=US" rel="self" type="application/rss+xml"/>
 		<item>
-			<title>blue</title>
-			<ht:approx_traffic>500+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 28 Dec 2026 23:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVCJeQfq_U3rZKo-51hFqzIJtiAFGBNfSAxfxs4w5mZwI0t-57NlTmWg_N2ko</ht:picture>
-			<ht:picture_source>KGW</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Blue Star Donuts closes all four Portland locations after 14 years</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.kgw.com/article/money/business/blue-star-donuts-closes-four-portland-locations/283-b55f4cc1-e3d3-45be-a1f2-d5eaaaf9f0fd</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVCJeQfq_U3rZKo-51hFqzIJtiAFGBNfSAxfxs4w5mZwI0t-57NlTmWg_N2ko</ht:news_item_picture>
-				<ht:news_item_source>KGW</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Blue Star Donuts closes after 14 years of hand-making donuts</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://katu.com/news/local/blue-star-donuts-closes-after-14-years-of-hand-making-donuts-coffee-portland-oregon-instagram</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRD19diIGDyQLjEkmKLDNBqgjlaZVXex_2Rxnpzn63kjehYCu-tEkpBIxKM9E</ht:news_item_picture>
-				<ht:news_item_source>KATU</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Popular donut chain closes all stores after 14 years</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://finance.yahoo.com/small-business/articles/popular-donut-chain-closes-stores-210000919.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdPhVkOSKkZU-tdNziuoPTV8C9rr8s57eEr5kJC7vffOhy6ipPKLk9nvqNAgk</ht:news_item_picture>
-				<ht:news_item_source>Yahoo Finance</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>ali larter</title>
+			<title>911</title>
 			<ht:approx_traffic>100+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 28 Dec 2026 23:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1252s9Sbs5KHHMpvn7vRlJx16kmH2gJHje8hr8Q_i_7HJ1HvNfCcfHL1Q5zk</ht:picture>
-			<ht:picture_source>Decider</ht:picture_source>
+			<pubDate>Tue, 29 Dec 2026 23:00:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMDdyE1fO5tXe-vHDO1eiD0sHyql7sApczKGygdLI3n5D667Buvok1JD5KU1E</ht:picture>
+			<ht:picture_source>NewsBreak: Local News &amp; Alerts</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>When does Season 3 of ‘Landman’ start? New season release date update</ht:news_item_title>
+				<ht:news_item_title>Open-line 911 call with no response, Sacramento CA</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://decider.com/2026/12/26/landman-season-3-release-date-start-new-season-return/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1252s9Sbs5KHHMpvn7vRlJx16kmH2gJHje8hr8Q_i_7HJ1HvNfCcfHL1Q5zk</ht:news_item_picture>
-				<ht:news_item_source>Decider</ht:news_item_source>
+				<ht:news_item_url>https://www.newsbreak.com/sacramento-ca/crime/5688_1798611770_dlewlofk-open-line-911-call-with-no-response</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMDdyE1fO5tXe-vHDO1eiD0sHyql7sApczKGygdLI3n5D667Buvok1JD5KU1E</ht:news_item_picture>
+				<ht:news_item_source>NewsBreak: Local News &amp; Alerts</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Landman Season 3 First-Look Photos Show Tommy Norris’ Return</ht:news_item_title>
+				<ht:news_item_title>Suspicious 911 open line with noises at apartment, Sacramento CA</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.yahoo.com/entertainment/tv/articles/landman-season-3-first-look-202852850.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTOg5HfwWwCTbmUNPKbrp7ToMUI33wQRALpTCIhsvJM2XLsG80UvoEs3NOp3A</ht:news_item_picture>
+				<ht:news_item_url>https://www.newsbreak.com/sacramento-ca/crime/7702-3769_1798582929_ipptyjhp-suspicious-911-open-line-with-noises-at-apartment</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMDdyE1fO5tXe-vHDO1eiD0sHyql7sApczKGygdLI3n5D667Buvok1JD5KU1E</ht:news_item_picture>
+				<ht:news_item_source>NewsBreak: Local News &amp; Alerts</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Two dead after Monday morning shooting</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://ourdavie.com/2026/12/28/two-dead-after-monday-morning-shooting/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRh0wKw_K1rC-cJ9jPupCnSZkMcVp5FKJtsmKVcAd8qdNEJDSguXMSUn4mwibY</ht:news_item_picture>
+				<ht:news_item_source>Davie County Enterprise Record</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>countdown nye</title>
+			<ht:approx_traffic>100+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Tue, 29 Dec 2026 22:50:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLVeNCtiVnQuZ2NXz98ClADssq94PrBu0RuizW4O-KxMmlbv2Uh9hHpNbKNS8</ht:picture>
+			<ht:picture_source>EDM Identity</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>R3HAB Curates Energetic Tunes Ahead Of Countdown NYE 2026 [Playlist]</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://edmidentity.com/2026/12/26/r3hab-countdown-nye-2026-playlist/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLVeNCtiVnQuZ2NXz98ClADssq94PrBu0RuizW4O-KxMmlbv2Uh9hHpNbKNS8</ht:news_item_picture>
+				<ht:news_item_source>EDM Identity</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Countdown NYE 2026 Set Times Released</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://thedailyfrequency.com/2026/12/29/countdown-nye-2026-set-times/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTIFtIjpw7r2IQOT18Xa8nxF9put7CxN83Fwzu_qFS_FzNpd6yZjv8wcfm9oAE</ht:news_item_picture>
+				<ht:news_item_source>The Daily Frequency</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Countdown NYE 2026 Set Times And Essential Info</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://edmidentity.com/2026/12/24/countdown-nye-2026-set-times-essentials/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSITIuyCyHrc__K06aLALbRsJgH7kKa0xzZuC3K4z1oQwzYB0B9EqVqueYZh_I</ht:news_item_picture>
+				<ht:news_item_source>EDM Identity</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>fresno weather</title>
+			<ht:approx_traffic>100+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Tue, 29 Dec 2026 22:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1qB-jNGDBTSAO-ZR6MtZY0xSuqIEfu4vH06JkG_dNXiGTEJo_ZSatoO5u-os</ht:picture>
+			<ht:picture_source>SFGATE</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>SF: Zoo To Close Saturday Because Of Stormy Weather</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.sfgate.com/news/bayarea/article/sf-zoo-to-close-saturday-because-of-stormy-22597748.php</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1qB-jNGDBTSAO-ZR6MtZY0xSuqIEfu4vH06JkG_dNXiGTEJo_ZSatoO5u-os</ht:news_item_picture>
+				<ht:news_item_source>SFGATE</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Zoo animals hunker down as powerful storm batters Bay Area</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://nypost.com/2026/12/27/us-news/zoo-animals-huddle-for-shelter-as-powerful-storm-batters-bay-area/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCAY_gh9tXjvuR7CH-cy8u-mmSRhIYJ4HacXJj6fi-Q4EXGUFwwWO6ROtBsBI</ht:news_item_picture>
+				<ht:news_item_source>New York Post</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>San Francisco Zoolights canceled Sunday due to weather</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.yahoo.com/news/weather-news/articles/san-francisco-zoolights-canceled-sunday-174313789.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9n9S9UcdiYO7cvl5lYnUlQFJqAWFQeXNMxJfAfPBYxA0XOsyYhMMQ-JJUZ5o</ht:news_item_picture>
 				<ht:news_item_source>Yahoo</ht:news_item_source>
 			</ht:news_item>
+		</item>
+		<item>
+			<title>a24</title>
+			<ht:approx_traffic>200+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=US</link>
+			<pubDate>Tue, 29 Dec 2026 22:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDTXtYp2CM_B0w0AmSKM6PrZMucL2GBy5b09O_yeOEGqQQO3IU0A9fWXQH-oo</ht:picture>
+			<ht:picture_source>MovieWeb</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Billy Bob Thornton Officially Reunites With Ali Larter in New Look at Taylor Sheridan’s ‘Landman’ Season 3</ht:news_item_title>
+				<ht:news_item_title>A24&apos;s Biggest Movie Ever Officially Described as a &quot;Lynchian&quot; Fantasy Action Epic</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.imdb.com/news/ni66168037/?ref_=ttnw_art_perm</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0-8M3LzUltCfnfvww2EnBNnTJI8HkQMzd2m5E-FhkhBWXNulKtXPwxmbe6bE</ht:news_item_picture>
-				<ht:news_item_source>IMDb</ht:news_item_source>
+				<ht:news_item_url>https://movieweb.com/elden-ring-movie-cailee-spaeny-lynchian-a24/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDTXtYp2CM_B0w0AmSKM6PrZMucL2GBy5b09O_yeOEGqQQO3IU0A9fWXQH-oo</ht:news_item_picture>
+				<ht:news_item_source>MovieWeb</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Alex Garland invited his Elden Ring cast over to watch him play Elden Ring</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.avclub.com/alex-garland-played-elden-ring-for-cailee-spaeny-a24-fromsoftware</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRldfisUx999c9HiDo69wMTOPpNclWo6iETU6hi7LO8_kmnu5rh7Ggs70gvlgg</ht:news_item_picture>
+				<ht:news_item_source>A.V. Club</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>A24&apos;s New George R.R. Martin Adaptation Gets Glowing Tease From Star After Filming Wrap</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://screenrant.com/a24-elden-ring-movie-cailee-spaeny-tease/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5mmt3GqH8ANou8ruIbYK8b_RSlEDV26dfgYWNLAXiTCdd9sDHt4Cz23yLp8E</ht:news_item_picture>
+				<ht:news_item_source>ScreenRant</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>sf weather</title>
-			<ht:approx_traffic>100+</ht:approx_traffic>
+			<title>lakers standings</title>
+			<ht:approx_traffic>1000+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 28 Dec 2026 23:30:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSgTZhk-DuPRuA_uIfQl-oIfUwzA-4fawftRzkYiAUIPYFnB4-21NC_q4SjJ6A</ht:picture>
-			<ht:picture_source>ABC7 Bay Area</ht:picture_source>
+			<pubDate>Tue, 29 Dec 2026 22:30:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_qEG-bg-a55fN9dnquTnZzKFfw2pUUB83zyN2l_p635EwBZnr-QYxfj3KFvw</ht:picture>
+			<ht:picture_source>ESPN</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Storm live updates: Flood Watch in effect for entire Bay Area; Blizzard Warning for Sierra Nevada</ht:news_item_title>
+				<ht:news_item_title>NBA MVP tiers: What coaches, execs say about eight players leading the race</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://abc7news.com/live-updates/bay-area-weather-live-updates-flood-watch-effect-entire-region-storm-dump-several-feet-snow-sierra-nevada/20202007/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSgTZhk-DuPRuA_uIfQl-oIfUwzA-4fawftRzkYiAUIPYFnB4-21NC_q4SjJ6A</ht:news_item_picture>
-				<ht:news_item_source>ABC7 Bay Area</ht:news_item_source>
+				<ht:news_item_url>https://www.espn.com/nba/story/_/id/50900926/nba-mvp-race-tiers-luka-wemby-giannis</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_qEG-bg-a55fN9dnquTnZzKFfw2pUUB83zyN2l_p635EwBZnr-QYxfj3KFvw</ht:news_item_picture>
+				<ht:news_item_source>ESPN</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Bay Area braces for week of damaging winds, heavy rain and more flooding</ht:news_item_title>
+				<ht:news_item_title>And-Ones: MVP Race, All-Stars, Davis, Deadline Needs</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.nbcbayarea.com/news/local/new-bay-area-storm-series-flooding-monday-tuesday/4196329/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEyCn9hkXBHSex20rQs1dKuTSrWP0KtMFTLdudSa_5pX7HEE07rZ_TWtfUjgk</ht:news_item_picture>
-				<ht:news_item_source>NBC Bay Area</ht:news_item_source>
+				<ht:news_item_url>https://www.hoopsrumors.com/2026/12/and-ones-mvp-race-all-stars-davis-deadline-needs.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_qoxXTqUVrse1KxCC9vG-hd2myb6R_9ZyAj26Lae7Hu-n95AFZDnQiX9l6-A</ht:news_item_picture>
+				<ht:news_item_source>Hoops Rumors</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Bay Area storm updates: Heavy rain expected through New Year’s Day</ht:news_item_title>
+				<ht:news_item_title>Luka Doncic vs. Wemby MVP Race Addressed by NBA Execs and More on Giannis, Flagg, Top Contenders</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.ktvu.com/live-blog/news/live-updates-heavy-storm-bay-area-through-new-years-day</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyrg2TNQiDt3AUuqhHbM0qz9sq7NWDRLhH3yJZSZjHMhNZ4zDfHAvvwEDDQSc</ht:news_item_picture>
-				<ht:news_item_source>KTVU</ht:news_item_source>
+				<ht:news_item_url>https://bleacherreport.com/articles/25550165-luka-doncic-vs-wemby-mvp-race-addressed-nba-execs-and-more-giannis-flagg-top-contenders</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF9kvQg3yeU6Klf-IxdEAfn0UQdeTXQBHAyWm1xPY2bjn3UQESdr3tFKhobjU</ht:news_item_picture>
+				<ht:news_item_source>Bleacher Report</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>tom felton</title>
+			<title>sfgate</title>
 			<ht:approx_traffic>100+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 28 Dec 2026 23:20:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrtavQjJ2k4DEtpv3-Z6r6jzDmVeZVjBlKDG9i8RVMgM7isEXY6QpUkC_D5iI</ht:picture>
-			<ht:picture_source>USA Today</ht:picture_source>
+			<pubDate>Tue, 29 Dec 2026 22:20:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMQXOVMIdbWuQDqBaNCu8gDdBz6TPXS9a4WJdYTY1pWIbS9VLw534IBN8EyfA</ht:picture>
+			<ht:picture_source>ABC10</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Draco Malfoy gets a stylish makeover in HBO&apos;s &apos;Harry Potter&apos; series</ht:news_item_title>
+				<ht:news_item_title>Chevys in Roseville says goodbye after more than 30 years</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.usatoday.com/story/entertainment/style/2026/12/28/lox-pratt-style-hbo-harry-potter-draco-malfoy/93395996007/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrtavQjJ2k4DEtpv3-Z6r6jzDmVeZVjBlKDG9i8RVMgM7isEXY6QpUkC_D5iI</ht:news_item_picture>
-				<ht:news_item_source>USA Today</ht:news_item_source>
+				<ht:news_item_url>https://www.abc10.com/article/money/business/chevys-in-roseville-says-goodbye-after-more-than-30-years/103-17dc030a-483f-4dee-9c2a-d72b7b27b385</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMQXOVMIdbWuQDqBaNCu8gDdBz6TPXS9a4WJdYTY1pWIbS9VLw534IBN8EyfA</ht:news_item_picture>
+				<ht:news_item_source>ABC10</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Tom Felton Advises New Draco Malfoy Actor Lox Pratt</ht:news_item_title>
+				<ht:news_item_title>Elk Grove Chevys, last in Sacramento region, abruptly closes month ahead of schedule</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://beritajejaring.co.id/en/tom-felton-lox-pratt-draco-advice</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLFxqXKzwiXZgfUzQ_08Qxbnzg6dA-3D0oGGMnfpEpEJQBguww5x_EcwiFgVk</ht:news_item_picture>
-				<ht:news_item_source>BeritaJejaring.co.id</ht:news_item_source>
+				<ht:news_item_url>https://www.sacbee.com/news/local/article318767501.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzQ5wBoqMbER4MQkk8_qLYE5uHgojD-Mx4DpUQ320z6JUZd3zSbechMBe2ZEM</ht:news_item_picture>
+				<ht:news_item_source>Sacramento Bee</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>&apos;Draco Woke Up And Chose Paris Fashion Week&apos;: &apos;Harry Potter&apos; Fans Say It&apos;s Hard To Hate HBO&apos;s Malfoy Who &apos;Aura Frames&apos;</ht:news_item_title>
+				<ht:news_item_title>Bay Area-born Mexican chain closes 5 NorCal restaurants in 2 months</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.fashiontimes.co.uk/lox-pratt-draco-malfoy-paris-fashion-week-comparisons-1770453</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQe8xyEzdKSd47Mc9cHH7qAdxIvUdAk72lWsmDA0947RFjGoJMpVpG5dL2ZjKQ</ht:news_item_picture>
-				<ht:news_item_source>Fashion Times UK</ht:news_item_source>
+				<ht:news_item_url>https://www.sfgate.com/food/article/chevys-fresh-mex-closures-22601671.php</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLuiv3hnB-vndHsledmLchI8vHQ2sOAVXF4ZiOOPGtQUdlnJPRJKFJghTN4ZA</ht:news_item_picture>
+				<ht:news_item_source>SFGATE</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>el chapo</title>
-			<ht:approx_traffic>100+</ht:approx_traffic>
+			<title>louisville vs auburn prediction</title>
+			<ht:approx_traffic>2000+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 28 Dec 2026 23:20:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTr4u60eoCP7aLsQPwlisDB4dLDrYqniDAfxdcJHbb6kUl_v37KLvczlaRk3c</ht:picture>
-			<ht:picture_source>Dallas News</ht:picture_source>
+			<pubDate>Tue, 29 Dec 2026 22:10:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2lbXMSl4bD85RlTXVgFtpFEscEafpXjyLhVIQntdZR4SgmJXK1puBbzklZpk</ht:picture>
+			<ht:picture_source>News4JAX</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Kate del Castillo sigue con su defensa luego de ganar un fallo en el caso del Chapo Guzmán</ht:news_item_title>
+				<ht:news_item_title>A glance at Wednesday’s TaxSlayer Gator Bowl at EverBank Stadium</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.dallasnews.com/espanol/al-dia/espectaculos/article/kate-castillo-victima-chapo-guzman-22600299.php</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTr4u60eoCP7aLsQPwlisDB4dLDrYqniDAfxdcJHbb6kUl_v37KLvczlaRk3c</ht:news_item_picture>
-				<ht:news_item_source>Dallas News</ht:news_item_source>
+				<ht:news_item_url>https://www.news4jax.com/sports/2026/12/29/a-glance-at-wednesdays-taxslayer-gator-bowl-at-everbank-stadium/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2lbXMSl4bD85RlTXVgFtpFEscEafpXjyLhVIQntdZR4SgmJXK1puBbzklZpk</ht:news_item_picture>
+				<ht:news_item_source>News4JAX</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Kate del Castillo gana amparo tras 10 años de litigio</ht:news_item_title>
+				<ht:news_item_title>CardinalAuthority Predictions: Louisville vs. Auburn in the Gator Bowl</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://laexpresion.com.mx/2026/12/27/kate-del-castillo-gana-amparo/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHk7UxQC2SiPPNXkp1S9_T8VXtLQT_vBzaXPGquFqVxhoCaaMoKxYB8R8XEnY</ht:news_item_picture>
-				<ht:news_item_source>La Expresión - Periódico Digital</ht:news_item_source>
+				<ht:news_item_url>https://247sports.com/college/louisville/article/cardinalauthority-predictions-louisville-vs-auburn-in-the-gator-bowl-294989595/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9mHnDhPsJAmZpxfojzHmafPml-Y7P5DEjVWwg1QzAyE0X2jBvday5NHpgnBc</ht:news_item_picture>
+				<ht:news_item_source>247Sports</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Kate del Castillo obtiene amparo tras 10 años de conflicto legal</ht:news_item_title>
+				<ht:news_item_title>Who will be Louisville&apos;s starting QB for Gator Bowl? A look at the position</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://laverdad.com.mx/2026/12/kate-del-castillo-obtiene-amparo-tras-10-anos-de-conflicto-legal/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSO2JQS9KNk6svxLqGGO1UEMeG3KR-VueFMtMcFrTG7do1dXbN5PhuA4il7f8Q</ht:news_item_picture>
-				<ht:news_item_source>La Verdad de Tamaulipas</ht:news_item_source>
+				<ht:news_item_url>https://www.courier-journal.com/story/sports/college/louisville/2026/12/28/louisville-football-gator-bowl-auburn-starting-quarterback-davin-wydner-briggs-cherry/93267387007/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQZB3BYX22YVICIHDaxndjJiFoiDvw39ipYC2ob1r-N4Y1EuGmPKTME_3vX8Ec</ht:news_item_picture>
+				<ht:news_item_source>The Courier-Journal</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>2026 movies</title>
+			<title>ryan gosling movies</title>
 			<ht:approx_traffic>100+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 28 Dec 2026 23:20:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiomSNjRrP9_N2lZ-_Ic0U1zKX1v0xlwiE7eQWZsoCzQw7GYOy3Mr4FE2Wj6M</ht:picture>
-			<ht:picture_source>The Guardian</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>The best films of 2026 … you might not have seen</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.theguardian.com/culture/2026/dec/28/best-films-2026-you-might-not-have-seen</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiomSNjRrP9_N2lZ-_Ic0U1zKX1v0xlwiE7eQWZsoCzQw7GYOy3Mr4FE2Wj6M</ht:news_item_picture>
-				<ht:news_item_source>The Guardian</ht:news_item_source>
-			</ht:news_item>
+			<pubDate>Tue, 29 Dec 2026 22:10:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyyLzfsctFselMLIG_BJaJgOXQkLOg5UiB0WW5UCy2XiF6FspESkm7HcdTtUs</ht:picture>
+			<ht:picture_source>Slate</ht:picture_source>
 			<ht:news_item>
 				<ht:news_item_title>The Ryan Gosling Hit That Showed That Old-Fashioned Stardom Could Still Launch a Movie Into the Stratosphere</ht:news_item_title>
 				<ht:news_item_snippet/>
@@ -178,131 +231,78 @@
 				<ht:news_item_source>Slate</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>The year in review: 2026&apos;s most popular movies, music, and more</ht:news_item_title>
+				<ht:news_item_title>&apos;Project Hail Mary&apos; Script: Read The Screenplay By Drew Goddard</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.cbsnews.com/news/the-year-in-review-2026-most-popular-movies-music-and-more/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSm7CybQvymrMX5ige43Mx7F6W3URtNE8nGRxUYDnQrXqAcLMVLy5yRFYh5ybU</ht:news_item_picture>
-				<ht:news_item_source>CBS News</ht:news_item_source>
+				<ht:news_item_url>https://deadline.com/2026/12/project-hail-mary-script-read-the-screenplay-1237255646/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRogv0yGtUxzyBF8DwoLsTzTBdWNTXgZ7i4BINafzKp2oYUFrp-9jDKHA36bYs</ht:news_item_picture>
+				<ht:news_item_source>Deadline</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>10 Biggest Takeaways Of Rewatching Project Hail Mary On Streaming</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://screenrant.com/project-hail-mary-movie-biggest-takeaways-rewatching/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbulGte3rQTmKdh1WL-RwnisGe19lGiLwXlRPP6fJf4yUOw3R-LOM-ECCnZjk</ht:news_item_picture>
+				<ht:news_item_source>ScreenRant</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>la weather</title>
-			<ht:approx_traffic>500+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 28 Dec 2026 23:10:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9U8SWbAvbYdUELyJQ2KVLpfBcOcyPsXplgOh2SNaicVVrsqKHFUDFUZiofak</ht:picture>
-			<ht:picture_source>The New York Times</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>California Storms Bring Heavy Rain, Snow and Winds This Week</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.nytimes.com/2026/12/28/weather/california-atmospheric-river-rain-snow-storm-tahoe.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9U8SWbAvbYdUELyJQ2KVLpfBcOcyPsXplgOh2SNaicVVrsqKHFUDFUZiofak</ht:news_item_picture>
-				<ht:news_item_source>The New York Times</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Atmospheric river to soak SoCal for days, threatening New Year&apos;s plans and raising flood concerns</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSa7R9GbaiasgxE338jh_AQYYVFgG_2sbwlLpEfDKdfzPKV0lAolsXrYE-sNzc</ht:news_item_picture>
-				<ht:news_item_source>ABC7 Los Angeles</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Strong atmospheric rivers to pummel California with ‘relentless’ stormy weather</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.theguardian.com/us-news/2026/dec/28/atmospheric-rivers-california-weather-storms</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQH4cDYnEjNSlz9q8Hkmrzof1obq8FSuiJID-d3XKFDXW4ODbf-RoYM7HP1Lg4</ht:news_item_picture>
-				<ht:news_item_source>The Guardian</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>charlie kirk</title>
+			<title>rebecca ferguson</title>
 			<ht:approx_traffic>200+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 28 Dec 2026 23:10:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZyDRegkBo0PvWmdPeusWrLSGkqmjJOCbhln9NtvlkA7aoTi8MqL9PaUjSy8c</ht:picture>
-			<ht:picture_source>New York Post</ht:picture_source>
+			<pubDate>Tue, 29 Dec 2026 22:10:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnjrMWAx8rtUMikECiWPyhAZFKGDudcCHKZPnGIqv24IGe3YtwccLJSlUcKTk</ht:picture>
+			<ht:picture_source>Comic Book Resources</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>Heed Charlie Kirk’s warning, GOP: Even a big tent needs four walls</ht:news_item_title>
+				<ht:news_item_title>Apple TV Is Changing Silo&apos;s Genre for Its Final Season</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://nypost.com/2026/12/28/opinion/heed-charlie-kirks-warning-gop-even-a-big-tent-needs-four-walls/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZyDRegkBo0PvWmdPeusWrLSGkqmjJOCbhln9NtvlkA7aoTi8MqL9PaUjSy8c</ht:news_item_picture>
-				<ht:news_item_source>New York Post</ht:news_item_source>
+				<ht:news_item_url>https://www.cbr.com/apple-tv-changing-silo-genre-final-season/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnjrMWAx8rtUMikECiWPyhAZFKGDudcCHKZPnGIqv24IGe3YtwccLJSlUcKTk</ht:news_item_picture>
+				<ht:news_item_source>Comic Book Resources</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Charlie Kirk drew the line. Draw it again</ht:news_item_title>
+				<ht:news_item_title>One of Apple TV’s Most-Watched Sci-Fi Series Officially Ends in 2027</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.washingtonexaminer.com/op-eds/4844574/turning-point-usa-charlie-kirk-nick-fuentes-racism/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNelQxOB4BA2E4ZSqLWeyHfBYKNDqRcDw-5KH0tFVDZQ-pnkd1D12lP_FTvEQ</ht:news_item_picture>
-				<ht:news_item_source>Washington Examiner</ht:news_item_source>
+				<ht:news_item_url>https://collider.com/silo-series-finale-apple-tv-most-watched-sci-fi-series/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSm4LrY6Nvp4ODXw1aZVN8p5MzhLo-fLxNTr_ErERGD9ZQZkDgdSwz_l4JHWeM</ht:news_item_picture>
+				<ht:news_item_source>Collider</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>Nick Fuentes Clip Sparks Debate on Groyper Appeal to Youn...</ht:news_item_title>
+				<ht:news_item_title>Apple TV Sets Silo Final Season Premiere for July 2027</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://x.com/i/trending/2136212213027541141</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-fldeJ6jmscVKcHk1EKN5WV83YUQRJk7-GIcD7GZJlRoCBOs7bw0U4BDzljs</ht:news_item_picture>
-				<ht:news_item_source>X</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>christian bale</title>
-			<ht:approx_traffic>100+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 28 Dec 2026 23:00:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRo24uiNkc7NHsJTpH-WNuEWhAsfcmIpvb7lLHcNmEsoxoQfAEJo1b3_6xSXNM</ht:picture>
-			<ht:picture_source>Screen Magazine</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Leonardo DiCaprio, Christian Bale to Lead Michael Mann’s ‘Heat 2’ Filming in Chicago in January</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://screenmag.com/leonardo-dicaprio-christian-bale-to-lead-michael-manns-heat-2-filming-in-chicago-in-january/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRo24uiNkc7NHsJTpH-WNuEWhAsfcmIpvb7lLHcNmEsoxoQfAEJo1b3_6xSXNM</ht:news_item_picture>
-				<ht:news_item_source>Screen Magazine</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Leonardo DiCaprio&apos;s Long-Awaited Action Thriller Sequel Officially Hits Major Milestone With New Image</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://movieweb.com/heat-2-michael-mann-filming-locations-image/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqNVzJbbe96AIt9RkioFh8qBAYc-FiPJztFWr9aB4ZrexiUPigvEMCn3wswxk</ht:news_item_picture>
-				<ht:news_item_source>MovieWeb</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>‘Heat 2&apos; Delayed, Again: Michael Mann Now Shooting March 22</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.worldofreel.com/blog/2026/12/23/heat-2-delayed-to-march</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxypRXvRYICEdgeB6NS3eSVEclVqHOLaQCfPWU-NGq0R62MKo-EoeX8aSklbE</ht:news_item_picture>
-				<ht:news_item_source>World of Reel</ht:news_item_source>
+				<ht:news_item_url>https://www.limapagi.id/en/apple-tv-silo-final-season-premiere</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlbLnJTHIxMb7rh26ys5LUugDkoUvYMH-k7muJ67_h9Xla0fpBATieek9wPao</ht:news_item_picture>
+				<ht:news_item_source>Limapagi</ht:news_item_source>
 			</ht:news_item>
 		</item>
 		<item>
-			<title>谭秦东</title>
-			<ht:approx_traffic>200+</ht:approx_traffic>
+			<title>lakers schedule</title>
+			<ht:approx_traffic>1000+</ht:approx_traffic>
 			<description/>
 			<link>https://trends.google.com/trending/rss?geo=US</link>
-			<pubDate>Mon, 28 Dec 2026 22:50:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgFg6XCPxOUh1S4XQj1ZiHXEuqtwdG_QEZoBi5fmJ_8vsvz6ErCiJ-G3P57_E</ht:picture>
-			<ht:picture_source>Jiemian.com</ht:picture_source>
+			<pubDate>Tue, 29 Dec 2026 22:00:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSm7ugcqy8F6ZO-iSgJ3ZFgGjH0oGOd_nKCQyhoawPoxPVcXjEtLfS0OV6H4Vo</ht:picture>
+			<ht:picture_source>NBA.com</ht:picture_source>
 			<ht:news_item>
-				<ht:news_item_title>“鸿茅药酒事件”当事人谭秦东因病去世，终年47岁</ht:news_item_title>
+				<ht:news_item_title>Starting 5: Austin Reaves headlines standout performances across the league</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.jiemian.com/article/15500267.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgFg6XCPxOUh1S4XQj1ZiHXEuqtwdG_QEZoBi5fmJ_8vsvz6ErCiJ-G3P57_E</ht:news_item_picture>
-				<ht:news_item_source>Jiemian.com</ht:news_item_source>
+				<ht:news_item_url>https://www.nba.com/news/starting-5-december-28-2026</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSm7ugcqy8F6ZO-iSgJ3ZFgGjH0oGOd_nKCQyhoawPoxPVcXjEtLfS0OV6H4Vo</ht:news_item_picture>
+				<ht:news_item_source>NBA.com</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>鸿茅药酒案当事人谭秦东医生去世 心衰离世终年47岁</ht:news_item_title>
+				<ht:news_item_title>Austin Reaves sheds fever, authors &apos;gutsy performance&apos; in Lakers&apos; victory</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://news.china.com/socialgd/10000169/20261229/50099032.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS74XRiHjeeLOD8Jk-XcP7JRlgTfvjDrorjMseSkcKJXssVnX8C0W-gllaKvnI</ht:news_item_picture>
-				<ht:news_item_source>中华网新闻</ht:news_item_source>
+				<ht:news_item_url>https://www.espn.com/nba/story/_/id/50898420/austin-reaves-sheds-fever-sparks-lakers-win-grizzlies</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTRoMl3H5wPXFuqk3-S74JLbwGAqvebRGQ84KugvjbuGahYHw1PNIgjcwMKK8</ht:news_item_picture>
+				<ht:news_item_source>ESPN</ht:news_item_source>
 			</ht:news_item>
 			<ht:news_item>
-				<ht:news_item_title>“鸿茅药酒事件”当事人谭秦东去世</ht:news_item_title>
+				<ht:news_item_title>Austin Reaves’ girlfriend Jenna Barber swoons over epic bobblehead</ht:news_item_title>
 				<ht:news_item_snippet/>
-				<ht:news_item_url>https://news.ifeng.com/c/8zFakBc38Ep</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRizwNnjfgbo2VVWTVtQwRo4GSl85qr1U20MCzXYK2MenZoBXl41ArCHtxU-1A</ht:news_item_picture>
-				<ht:news_item_source>凤凰网</ht:news_item_source>
+				<ht:news_item_url>https://sports.yahoo.com/nba/articles/austin-reaves-girlfriend-jenna-barber-193253895.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS4-Jk9Np4NW9wj1iA3iRahVJe5clabqmuIPr5NLxSX0KOi0v-TND1t8eEofN4</ht:news_item_picture>
+				<ht:news_item_source>Yahoo Sports</ht:news_item_source>
 			</ht:news_item>
 		</item>
 	</channel>

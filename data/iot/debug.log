@@ -1,24 +1,24 @@
 预热首页 HTTP 200，cookies=['NID']
-HK 关键词: ['香港寒冷天氣警告', '孙颖莎', '胆固醇', '百佳超級市場']
-explore[香港寒冷天氣警告] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 香港寒冷天氣警告: 17 点, 峰值 100
-explore[孙颖莎] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 孙颖莎: 5 点, 峰值 100
-explore[胆固醇] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 胆固醇: 20 点, 峰值 100
-explore[百佳超級市場] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 百佳超級市場: 5 点, 峰值 100
-写出 data/iot/HK-2026-12-29.csv (47 行)
-写出 data/iot/latest-hk.csv (47 行)
-US 关键词: ['blue', 'la weather', 'charlie kirk', '谭秦东']
-explore[blue] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK blue: 169 点, 峰值 100
-explore[la weather] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK la weather: 169 点, 峰值 100
-explore[charlie kirk] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK charlie kirk: 169 点, 峰值 100
-explore[谭秦东] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 谭秦东: 2 点, 峰值 100
-写出 data/iot/US-2026-12-29.csv (509 行)
-写出 data/iot/latest-us.csv (509 行)
-完成，共 556 行
+HK 关键词: ['九龍塘', '定期 存款', '湖人對火箭', '大家樂']
+explore[九龍塘] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 九龍塘: 123 点, 峰值 100
+explore[定期 存款] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 定期 存款: 131 点, 峰值 100
+explore[湖人對火箭] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 湖人對火箭: 4 点, 峰值 100
+explore[大家樂] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 大家樂: 121 点, 峰值 100
+写出 data/iot/HK-2026-12-30.csv (379 行)
+写出 data/iot/latest-hk.csv (379 行)
+US 关键词: ['louisville vs auburn prediction', 'lakers standings', 'lakers schedule', 'a24']
+explore[louisville vs auburn prediction] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK louisville vs auburn prediction: 11 点, 峰值 100
+explore[lakers standings] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK lakers standings: 155 点, 峰值 100
+explore[lakers schedule] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK lakers schedule: 163 点, 峰值 100
+explore[a24] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK a24: 169 点, 峰值 100
+写出 data/iot/US-2026-12-30.csv (498 行)
+写出 data/iot/latest-us.csv (498 行)
+完成，共 877 行
