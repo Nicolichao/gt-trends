@@ -1,24 +1,24 @@
 预热首页 HTTP 200，cookies=['NID']
-HK 关键词: ['九龍塘', '定期 存款', '湖人對火箭', '大家樂']
-explore[九龍塘] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 九龍塘: 123 点, 峰值 100
-explore[定期 存款] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 定期 存款: 131 点, 峰值 100
-explore[湖人對火箭] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 湖人對火箭: 4 点, 峰值 100
-explore[大家樂] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 大家樂: 121 点, 峰值 100
-写出 data/iot/HK-2026-12-30.csv (379 行)
-写出 data/iot/latest-hk.csv (379 行)
-US 关键词: ['louisville vs auburn prediction', 'lakers standings', 'lakers schedule', 'a24']
-explore[louisville vs auburn prediction] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK louisville vs auburn prediction: 11 点, 峰值 100
-explore[lakers standings] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK lakers standings: 155 点, 峰值 100
-explore[lakers schedule] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK lakers schedule: 163 点, 峰值 100
-explore[a24] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK a24: 169 点, 峰值 100
-写出 data/iot/US-2026-12-30.csv (498 行)
-写出 data/iot/latest-us.csv (498 行)
-完成，共 877 行
+HK 关键词: ['娜 然', '勇士對火箭', '新潟', '新瀉']
+explore[娜 然] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 娜 然: 7 点, 峰值 100
+explore[勇士對火箭] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 勇士對火箭: 6 点, 峰值 100
+explore[新潟] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 新潟: 6 点, 峰值 100
+explore[新瀉] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 新瀉: 6 点, 峰值 100
+写出 data/iot/HK-2026-12-31.csv (25 行)
+写出 data/iot/latest-hk.csv (25 行)
+US 关键词: ['from tv series', 'adam driver', 'paul rudd', 'australian open']
+explore[from tv series] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK from tv series: 168 点, 峰值 100
+explore[adam driver] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK adam driver: 168 点, 峰值 100
+explore[paul rudd] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK paul rudd: 169 点, 峰值 100
+explore[australian open] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK australian open: 152 点, 峰值 100
+写出 data/iot/US-2026-12-31.csv (657 行)
+写出 data/iot/latest-us.csv (657 行)
+完成，共 682 行
