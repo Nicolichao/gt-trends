@@ -1,24 +1,24 @@
 预热首页 HTTP 200，cookies=['NID']
-HK 关键词: ['娜 然', '勇士對火箭', '新潟', '新瀉']
-explore[娜 然] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 娜 然: 7 点, 峰值 100
-explore[勇士對火箭] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 勇士對火箭: 6 点, 峰值 100
-explore[新潟] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 新潟: 6 点, 峰值 100
-explore[新瀉] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 新瀉: 6 点, 峰值 100
-写出 data/iot/HK-2026-12-31.csv (25 行)
-写出 data/iot/latest-hk.csv (25 行)
-US 关键词: ['from tv series', 'adam driver', 'paul rudd', 'australian open']
-explore[from tv series] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK from tv series: 168 点, 峰值 100
-explore[adam driver] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK adam driver: 168 点, 峰值 100
-explore[paul rudd] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK paul rudd: 169 点, 峰值 100
-explore[australian open] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK australian open: 152 点, 峰值 100
-写出 data/iot/US-2026-12-31.csv (657 行)
-写出 data/iot/latest-us.csv (657 行)
-完成，共 682 行
+HK 关键词: ['灣仔', '叱咤', 'hkjc', '李泳豪']
+explore[灣仔] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 灣仔: 169 点, 峰值 100
+explore[叱咤] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 叱咤: 88 点, 峰值 100
+explore[hkjc] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK hkjc: 159 点, 峰值 100
+explore[李泳豪] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 李泳豪: 6 点, 峰值 100
+写出 data/iot/HK-2027-01-01.csv (422 行)
+写出 data/iot/latest-hk.csv (422 行)
+US 关键词: ['ryan gosling', 'willem dafoe', 'stranger things', 'elle fanning']
+explore[ryan gosling] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK ryan gosling: 169 点, 峰值 100
+explore[willem dafoe] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK willem dafoe: 168 点, 峰值 100
+explore[stranger things] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK stranger things: 169 点, 峰值 100
+explore[elle fanning] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK elle fanning: 165 点, 峰值 100
+写出 data/iot/US-2027-01-01.csv (671 行)
+写出 data/iot/latest-us.csv (671 行)
+完成，共 1093 行
