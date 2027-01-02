@@ -1,24 +1,24 @@
 预热首页 HTTP 200，cookies=['NID']
-HK 关键词: ['灣仔', '叱咤', 'hkjc', '李泳豪']
-explore[灣仔] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 灣仔: 169 点, 峰值 100
-explore[叱咤] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 叱咤: 88 点, 峰值 100
-explore[hkjc] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK hkjc: 159 点, 峰值 100
-explore[李泳豪] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK 李泳豪: 6 点, 峰值 100
-写出 data/iot/HK-2027-01-01.csv (422 行)
-写出 data/iot/latest-hk.csv (422 行)
-US 关键词: ['ryan gosling', 'willem dafoe', 'stranger things', 'elle fanning']
-explore[ryan gosling] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK ryan gosling: 169 点, 峰值 100
-explore[willem dafoe] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK willem dafoe: 168 点, 峰值 100
-explore[stranger things] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK stranger things: 169 点, 峰值 100
-explore[elle fanning] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
-OK elle fanning: 165 点, 峰值 100
-写出 data/iot/US-2027-01-01.csv (671 行)
-写出 data/iot/latest-us.csv (671 行)
-完成，共 1093 行
+HK 关键词: ['八达通', '綾瀨遙', '麥當勞 優惠', '何依婷']
+explore[八达通] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 八达通: 67 点, 峰值 100
+explore[綾瀨遙] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 綾瀨遙: 4 点, 峰值 100
+explore[麥當勞 優惠] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 麥當勞 優惠: 55 点, 峰值 100
+explore[何依婷] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK 何依婷: 6 点, 峰值 100
+写出 data/iot/HK-2027-01-02.csv (132 行)
+写出 data/iot/latest-hk.csv (132 行)
+US 关键词: ['how many episodes in season 3 of p valley', 'cuban drones', 'rosario dawson', "in a world full of zombies i'm the only one who doesn't get attacked"]
+explore[how many episodes in season 3 of p valley] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK how many episodes in season 3 of p valley: 16 点, 峰值 100
+explore[cuban drones] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK cuban drones: 120 点, 峰值 100
+explore[rosario dawson] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK rosario dawson: 155 点, 峰值 100
+explore[in a world full of zombies i'm the only one who doesn't get attacked] widgets=['TIMESERIES', 'GEO_MAP', 'RELATED_TOPICS', 'RELATED_QUERIES']
+OK in a world full of zombies i'm the only one who doesn't get attacked: 15 点, 峰值 100
+写出 data/iot/US-2027-01-02.csv (306 行)
+写出 data/iot/latest-us.csv (306 行)
+完成，共 438 行
